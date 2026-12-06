@@ -1,0 +1,22 @@
+--- a/drivers/staging/samsung/sec_reboot.c
++++ b/drivers/staging/samsung/sec_reboot.c
+@@ -163,12 +163,19 @@
+ 	}
+ }
+ 
++extern bool evo_diag_force_recovery;
++
+ static void sec_reboot(enum reboot_mode reboot_mode, const char *cmd)
+ {
+ 	local_irq_disable();
+ 
+ 	pr_emerg("%s (%d, %s)\n", __func__, reboot_mode, cmd ? cmd : "(null)");
+ 
++	if (evo_diag_force_recovery && !(cmd && !strncmp(cmd, "recovery", 8))) {
++		pr_emerg("%s: evo-diag sends this restart to recovery\n", __func__);
++		cmd = "recovery";
++	}
++
+ 	/* LPM mode prevention */
+ 	exynos_pmu_write(EXYNOS_PMU_INFORM2, SEC_POWER_RESET);
+ 

@@ -1,0 +1,153 @@
+{
+  "community_kernel_revision": "03c5c9aa790ef39b88b25f37182404b64dc64246",
+  "boot_headers": {
+    "AP-boot.img": {
+      "image_size": 33554432,
+      "header_version": 1,
+      "header_size": 1648,
+      "page_size": 2048,
+      "kernel_size": 27892344,
+      "kernel_address": "0x10008000",
+      "arm64_image_magic": "41524d64",
+      "kernel_sha256": "26e3103c5c3cb60c796bc76c0684e22a55a16681ff5019095c62700740724863",
+      "kernel_banner": "Linux version 4.4.177-22626479 (dpi@21DK7916) (gcc version 4.9.x 20150123 (prerelease) (GCC) ) #1 SMP PREEMPT Wed Dec 7 20:15:47 KST 2022",
+      "ramdisk_size": 0,
+      "ramdisk_address": "0x0",
+      "kernel_tags_address": "0x10000100",
+      "recovery_dtbo_size": 0,
+      "recovery_dtbo_offset": 0
+    },
+    "AP-recovery.img": {
+      "image_size": 47185920,
+      "header_version": 1,
+      "header_size": 1648,
+      "page_size": 2048,
+      "kernel_size": 27892344,
+      "kernel_address": "0x10008000",
+      "arm64_image_magic": "41524d64",
+      "kernel_sha256": "26e3103c5c3cb60c796bc76c0684e22a55a16681ff5019095c62700740724863",
+      "kernel_banner": "Linux version 4.4.177-22626479 (dpi@21DK7916) (gcc version 4.9.x 20150123 (prerelease) (GCC) ) #1 SMP PREEMPT Wed Dec 7 20:15:47 KST 2022",
+      "ramdisk_size": 11243119,
+      "ramdisk_address": "0x11000000",
+      "kernel_tags_address": "0x10000100",
+      "recovery_dtbo_size": 178140,
+      "recovery_dtbo_offset": 39139328
+    }
+  },
+  "device_tree_tables": {
+    "AP-dt.img": {
+      "image_size": 8388608,
+      "table_size": 90364,
+      "header_size": 32,
+      "page_size": 2048,
+      "version": 0,
+      "entries": [
+        {
+          "offset": 64,
+          "size": 90300,
+          "id": 0,
+          "revision": 0,
+          "custom_words": [
+            0,
+            255,
+            0,
+            0
+          ],
+          "sha256": "bea53cb69955d22e7f5924354e1339d0eb63c9b140d147f766b25ab9ec58fdd9"
+        }
+      ]
+    },
+    "AP-dtbo.img": {
+      "image_size": 8388608,
+      "table_size": 178140,
+      "header_size": 32,
+      "page_size": 2048,
+      "version": 0,
+      "entries": [
+        {
+          "offset": 96,
+          "size": 89332,
+          "id": 0,
+          "revision": 0,
+          "custom_words": [
+            3,
+            3,
+            0,
+            0
+          ],
+          "sha256": "37ae8ea3f39a575f01115e2740b2e76b2131f23e5b741b9b1b64d512bdd50846"
+        },
+        {
+          "offset": 89428,
+          "size": 88712,
+          "id": 0,
+          "revision": 0,
+          "custom_words": [
+            4,
+            255,
+            0,
+            0
+          ],
+          "sha256": "cc1790121c604f2669c6acc07e2df68b88d6ba502777248143e0cb45546c1196"
+        }
+      ]
+    },
+    "stock-recovery/recovery_dtbo": {
+      "image_size": 178140,
+      "table_size": 178140,
+      "header_size": 32,
+      "page_size": 2048,
+      "version": 0,
+      "entries": [
+        {
+          "offset": 96,
+          "size": 89332,
+          "id": 0,
+          "revision": 0,
+          "custom_words": [
+            3,
+            3,
+            0,
+            0
+          ],
+          "sha256": "37ae8ea3f39a575f01115e2740b2e76b2131f23e5b741b9b1b64d512bdd50846"
+        },
+        {
+          "offset": 89428,
+          "size": 88712,
+          "id": 0,
+          "revision": 0,
+          "custom_words": [
+            4,
+            255,
+            0,
+            0
+          ],
+          "sha256": "cc1790121c604f2669c6acc07e2df68b88d6ba502777248143e0cb45546c1196"
+        }
+      ]
+    }
+  },
+  "merged_models": {
+    "combined-rev3": [
+      "Samsung GTA3XL EUR OPEN 02 board based on EXYNOS7904"
+    ],
+    "combined-rev4-plus": [
+      "Samsung GTA3XL EUR OPEN 03 board based on EXYNOS7904"
+    ]
+  },
+  "compatible_strings": 146,
+  "compatible_strings_with_source_matches": 128,
+  "view_node_counts": {
+    "AP-dt-0": 436,
+    "AP-dtbo-0": 584,
+    "AP-dtbo-1": 580,
+    "combined-rev3": 811,
+    "combined-rev4-plus": 809
+  },
+  "kernel_config_builtin_symbols": 1551,
+  "kernel_config_module_symbols": [
+    "CONFIG_MALI_KUTF=m",
+    "CONFIG_GATOR=m"
+  ]
+}

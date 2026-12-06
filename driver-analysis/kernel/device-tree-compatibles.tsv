@@ -1,0 +1,758 @@
+view	node	local_status	effective_status_in_view	compatible	community_source_string_matches
+AP-dt-0	/		okay	samsung,armv8	
+AP-dt-0	/		okay	samsung,exynos7885	
+AP-dt-0	/BIG@10070000		okay	samsung,exynos7885-tmu	drivers/thermal/samsung/exynos_tmu.c
+AP-dt-0	/G3D@10074000		okay	samsung,exynos7885-tmu	drivers/thermal/samsung/exynos_tmu.c
+AP-dt-0	/ITMON@0		okay	samsung,exynos-itmon	drivers/trace/exynos7872-itmon.c;drivers/trace/exynos7885-itmon.c;drivers/trace/exynos8895-itmon.c
+AP-dt-0	/LITTLE@10070000		okay	samsung,exynos7885-tmu	drivers/thermal/samsung/exynos_tmu.c
+AP-dt-0	/abox@0x14A50000		okay	samsung,abox	drivers/media/radio/s610/radio-s610.c;sound/soc/samsung/abox/abox.c
+AP-dt-0	/abox@0x14A50000/abox_debug@0		okay	samsung,abox-debug	sound/soc/samsung/abox/abox_dbg.c
+AP-dt-0	/abox@0x14A50000/abox_rdma@0x14A51000		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+AP-dt-0	/abox@0x14A50000/abox_rdma@0x14A51100		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+AP-dt-0	/abox@0x14A50000/abox_rdma@0x14A51200		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+AP-dt-0	/abox@0x14A50000/abox_rdma@0x14A51300		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+AP-dt-0	/abox@0x14A50000/abox_rdma@0x14A51400		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+AP-dt-0	/abox@0x14A50000/abox_rdma@0x14A51500		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+AP-dt-0	/abox@0x14A50000/abox_rdma@0x14A51600		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+AP-dt-0	/abox@0x14A50000/abox_rdma@0x14A51700		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+AP-dt-0	/abox@0x14A50000/abox_vss@0		okay	samsung,abox-vss	sound/soc/samsung/abox/abox_vss.c
+AP-dt-0	/abox@0x14A50000/abox_wdma@0x14A52000		okay	samsung,abox-wdma	sound/soc/samsung/abox/abox_wdma.c
+AP-dt-0	/abox@0x14A50000/abox_wdma@0x14A52100		okay	samsung,abox-wdma	sound/soc/samsung/abox/abox_wdma.c
+AP-dt-0	/abox@0x14A50000/abox_wdma@0x14A52200		okay	samsung,abox-wdma	sound/soc/samsung/abox/abox_wdma.c
+AP-dt-0	/abox@0x14A50000/abox_wdma@0x14A52300		okay	samsung,abox-wdma	sound/soc/samsung/abox/abox_wdma.c
+AP-dt-0	/abox@0x14A50000/abox_wdma@0x14A52400		okay	samsung,abox-wdma	sound/soc/samsung/abox/abox_wdma.c
+AP-dt-0	/abox_gic@0x14AF0000		okay	samsung,abox_gic	sound/soc/samsung/abox/abox_gic.c
+AP-dt-0	/acpm		okay	samsung,exynos-acpm	drivers/soc/samsung/acpm/acpm.c
+AP-dt-0	/acpm_dvfs		okay	samsung,exynos-acpm-dvfs	drivers/soc/samsung/cal-if/acpm_dvfs.c
+AP-dt-0	/acpm_ipc		okay	samsung,exynos-acpm-ipc	drivers/soc/samsung/acpm/acpm_ipc.c
+AP-dt-0	/adc@120A0000		okay	samsung,exynos-adc-v3	drivers/iio/adc/exynos_adc.c
+AP-dt-0	/amba		okay	arm,amba-bus	drivers/of/platform.c
+AP-dt-0	/amba/pdma0@12020000		okay	arm,pl330	drivers/fingerprint/et5xx-spi.c
+AP-dt-0	/amba/pdma0@12020000		okay	arm,primecell	drivers/of/platform.c
+AP-dt-0	/arm-pmu		okay	arm,armv8-pmuv3	arch/arm64/kernel/perf_event.c
+AP-dt-0	/chipid@10000000		okay	samsung,exynos7885-chipid	drivers/soc/samsung/exynos-chipid.c
+AP-dt-0	/clock-controller@0x12060000		okay	samsung,exynos7885-clock	drivers/clk/samsung/clk-exynos7885.c
+AP-dt-0	/cpus/cpu@0		okay	arm,cortex-a73	arch/arm64/kernel/topology.c;drivers/soc/samsung/exynos-reboot.c
+AP-dt-0	/cpus/cpu@0		okay	arm,armv8	
+AP-dt-0	/cpus/cpu@1		okay	arm,cortex-a73	arch/arm64/kernel/topology.c;drivers/soc/samsung/exynos-reboot.c
+AP-dt-0	/cpus/cpu@1		okay	arm,armv8	
+AP-dt-0	/cpus/cpu@100		okay	arm,cortex-a53	arch/arm64/kernel/topology.c
+AP-dt-0	/cpus/cpu@100		okay	arm,armv8	
+AP-dt-0	/cpus/cpu@101		okay	arm,cortex-a53	arch/arm64/kernel/topology.c
+AP-dt-0	/cpus/cpu@101		okay	arm,armv8	
+AP-dt-0	/cpus/cpu@102		okay	arm,cortex-a53	arch/arm64/kernel/topology.c
+AP-dt-0	/cpus/cpu@102		okay	arm,armv8	
+AP-dt-0	/cpus/cpu@103		okay	arm,cortex-a53	arch/arm64/kernel/topology.c
+AP-dt-0	/cpus/cpu@103		okay	arm,armv8	
+AP-dt-0	/cpus/cpu@200		okay	arm,cortex-a53	arch/arm64/kernel/topology.c
+AP-dt-0	/cpus/cpu@200		okay	arm,armv8	
+AP-dt-0	/cpus/cpu@201		okay	arm,cortex-a53	arch/arm64/kernel/topology.c
+AP-dt-0	/cpus/cpu@201		okay	arm,armv8	
+AP-dt-0	/cpus/idle-states/bootcl-cpu-sleep	okay	okay	exynos,idle-state	drivers/cpuidle/cpuidle-exynos64.c
+AP-dt-0	/cpus/idle-states/nobootcl-cpu-sleep	okay	okay	exynos,idle-state	drivers/cpuidle/cpuidle-exynos64.c
+AP-dt-0	/dbgdev-pd-cam		okay	samsung,exynos-pd-dbg	drivers/soc/samsung/exynos-pd-dbg.c
+AP-dt-0	/dbgdev-pd-dispaud		okay	samsung,exynos-pd-dbg	drivers/soc/samsung/exynos-pd-dbg.c
+AP-dt-0	/dbgdev-pd-g3d		okay	samsung,exynos-pd-dbg	drivers/soc/samsung/exynos-pd-dbg.c
+AP-dt-0	/dbgdev-pd-isp		okay	samsung,exynos-pd-dbg	drivers/soc/samsung/exynos-pd-dbg.c
+AP-dt-0	/dbgdev-pd-mfcmscl		okay	samsung,exynos-pd-dbg	drivers/soc/samsung/exynos-pd-dbg.c
+AP-dt-0	/decon_f@0x14860000		okay	samsung,exynos7885-decon	drivers/video/fbdev/exynos/dpu_7885/decon_core.c
+AP-dt-0	/devfreq_aud@17000060		okay	samsung,exynos-devfreq	drivers/devfreq/exynos/exynos-devfreq.c
+AP-dt-0	/devfreq_cam@17000050		okay	samsung,exynos-devfreq	drivers/devfreq/exynos/exynos-devfreq.c
+AP-dt-0	/devfreq_disp@17000040		okay	samsung,exynos-devfreq	drivers/devfreq/exynos/exynos-devfreq.c
+AP-dt-0	/devfreq_fsys@17000070		okay	samsung,exynos-devfreq	drivers/devfreq/exynos/exynos-devfreq.c
+AP-dt-0	/devfreq_int@17000020		okay	samsung,exynos-devfreq	drivers/devfreq/exynos/exynos-devfreq.c
+AP-dt-0	/devfreq_mif@17000010		okay	samsung,exynos-devfreq	drivers/devfreq/exynos/exynos-devfreq.c
+AP-dt-0	/disp_ss@0x14820000		okay	samsung,exynos7885-disp_ss	drivers/video/fbdev/exynos/dpu_7885/decon_core.c;drivers/video/fbdev/exynos/dpu_7885/helper.c
+AP-dt-0	/dpp@0x148B1000		okay	samsung,exynos7885-dpp	drivers/video/fbdev/exynos/dpu_7885/dpp_drv.c
+AP-dt-0	/dpp@0x148B2000		okay	samsung,exynos7885-dpp	drivers/video/fbdev/exynos/dpu_7885/dpp_drv.c
+AP-dt-0	/dpp@0x148B3000		okay	samsung,exynos7885-dpp	drivers/video/fbdev/exynos/dpu_7885/dpp_drv.c
+AP-dt-0	/dpp@0x148B4000		okay	samsung,exynos7885-dpp	drivers/video/fbdev/exynos/dpu_7885/dpp_drv.c
+AP-dt-0	/dsim@0x14870000		okay	samsung,exynos7885-dsim	drivers/video/fbdev/exynos/dpu_7885/dsim_drv.c
+AP-dt-0	/dwmmc0@13500000	disabled	disabled	samsung,exynos-dw-mshc	drivers/mmc/host/dw_mmc-exynos.c
+AP-dt-0	/dwmmc1@13510000	disabled	disabled	samsung,exynos-dw-mshc	drivers/mmc/host/dw_mmc-exynos.c
+AP-dt-0	/dwmmc2@13550000	disabled	disabled	samsung,exynos-dw-mshc	drivers/mmc/host/dw_mmc-exynos.c
+AP-dt-0	/exynos-dm@17000000		okay	samsung,exynos-dvfs-manager	drivers/soc/samsung/exynos-dm.c
+AP-dt-0	/exynos-pm		okay	samsung,exynos-pm	drivers/soc/samsung/exynos-pm.c
+AP-dt-0	/exynos-pm-extra		okay	samsung,exynos-pm-extra	drivers/soc/samsung/exynos-pm.c
+AP-dt-0	/exynos-pmu		okay	samsung,exynos-pmu	drivers/soc/samsung/exynos-pmu.c
+AP-dt-0	/exynos-snapshot		okay	samsung,exynos-snapshot	drivers/trace/exynos-ss.c
+AP-dt-0	/fimc_is@14450000	ok	okay	samsung,exynos5-fimc-is	drivers/media/platform/exynos/fimc-is2/fimc-is-core.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-core.c
+AP-dt-0	/fimc_is_sensor@14400000		okay	samsung,exynos5-fimc-is-sensor	drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor_v2.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor_v2.c
+AP-dt-0	/fimc_is_sensor@14410000		okay	samsung,exynos5-fimc-is-sensor	drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor_v2.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor_v2.c
+AP-dt-0	/fimc_is_sensor@14420000		okay	samsung,exynos5-fimc-is-sensor	drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor_v2.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor_v2.c
+AP-dt-0	/fimc_is_sensor@14430000		okay	samsung,exynos5-fimc-is-sensor	drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor_v2.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor_v2.c
+AP-dt-0	/fimg2d@12C20000		okay	samsung,s5p-fimg2d	drivers/media/platform/exynos/g2d1shot/g2d1shot_drv.c
+AP-dt-0	/fm@14840000	okay	okay	samsung,exynos7885-fm	drivers/media/radio/s610/radio-s610.c
+AP-dt-0	/fmp		okay	samsung,exynos-fmp	drivers/crypto/fmp/fmp_dev.c;drivers/md/dm-crypt.c
+AP-dt-0	/gdc@0x14630000		okay	samsung,exynos5-camerapp-gdc	drivers/media/platform/exynos/camera-pp/gdc/camerapp-gdc-core.c
+AP-dt-0	/hsi2c@138A0000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+AP-dt-0	/hsi2c@138B0000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+AP-dt-0	/hsi2c@138C0000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+AP-dt-0	/hsi2c@138D0000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+AP-dt-0	/hsi2c@13920000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+AP-dt-0	/hsi2c@13930000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+AP-dt-0	/hsi2c@13940000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+AP-dt-0	/hsi2c@13950000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+AP-dt-0	/hsi2c@13980000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+AP-dt-0	/hsi2c@13990000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+AP-dt-0	/i2c@11CD0000	disabled	disabled	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+AP-dt-0	/i2c@13830000	disabled	disabled	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+AP-dt-0	/i2c@13840000	disabled	disabled	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+AP-dt-0	/i2c@13850000	disabled	disabled	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+AP-dt-0	/i2c@13860000	disabled	disabled	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+AP-dt-0	/i2c@13870000	disabled	disabled	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+AP-dt-0	/i2c@13880000	disabled	disabled	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+AP-dt-0	/i2c@13890000	disabled	disabled	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+AP-dt-0	/input_booster	okay	okay	input_booster	drivers/input/input.c
+AP-dt-0	/interrupt-controller@123001000		okay	arm,cortex-a15-gic	drivers/irqchip/irq-gic.c
+AP-dt-0	/interrupt-controller@123001000		okay	arm,cortex-a9-gic	drivers/irqchip/irq-gic.c;drivers/staging/board/armadillo800eva.c;drivers/staging/board/kzm9d.c
+AP-dt-0	/iommu-domain_aud		okay	samsung,exynos-iommu-bus	drivers/iommu/exynos-iommu.c
+AP-dt-0	/iommu-domain_disp		okay	samsung,exynos-iommu-bus	drivers/iommu/exynos-iommu.c
+AP-dt-0	/iommu-domain_is		okay	samsung,exynos-iommu-bus	drivers/iommu/exynos-iommu.c
+AP-dt-0	/iommu-domain_mfcmscl		okay	samsung,exynos-iommu-bus	drivers/iommu/exynos-iommu.c
+AP-dt-0	/mali@11500000		okay	arm,mali	drivers/gpu/arm/b_r19p0/mali_kbase_core_linux.c;drivers/gpu/arm/b_r25p1/mali_kbase_core_linux.c;drivers/gpu/arm/b_r26p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/b_r16p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/r0p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/r10p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/r2p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/r3p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/r8p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/r9p0/mali_kbase_core_linux.c
+AP-dt-0	/mct@10040000		okay	samsung,exynos4210-mct	drivers/clocksource/exynos_mct.c
+AP-dt-0	/mfc0@12C30000	ok	okay	samsung,mfc-v6	drivers/media/platform/exynos/mfc/s5p_mfc.c;drivers/media/platform/s5p-mfc/s5p_mfc.c
+AP-dt-0	/mmc-srpmb		okay	samsung,mmc-srpmb	drivers/mmc/host/dw_mmc-srpmb-teegris.c;drivers/mmc/host/dw_mmc-srpmb.c
+AP-dt-0	/pd-cam@11c84080	okay	okay	samsung,exynos-pd	drivers/gpu/arm/b_r19p0/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r25p1/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r26p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r0p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r10p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r2p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r3p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r8p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r9p0/platform/exynos/gpu_control.c;drivers/soc/samsung/exynos-pd.c
+AP-dt-0	/pd-dispaud@11c84020	okay	okay	samsung,exynos-pd	drivers/gpu/arm/b_r19p0/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r25p1/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r26p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r0p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r10p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r2p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r3p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r8p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r9p0/platform/exynos/gpu_control.c;drivers/soc/samsung/exynos-pd.c
+AP-dt-0	/pd-g3d@11c840a0	okay	okay	samsung,exynos-pd	drivers/gpu/arm/b_r19p0/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r25p1/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r26p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r0p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r10p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r2p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r3p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r8p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r9p0/platform/exynos/gpu_control.c;drivers/soc/samsung/exynos-pd.c
+AP-dt-0	/pd-isp@11c84060	okay	okay	samsung,exynos-pd	drivers/gpu/arm/b_r19p0/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r25p1/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r26p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r0p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r10p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r2p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r3p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r8p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r9p0/platform/exynos/gpu_control.c;drivers/soc/samsung/exynos-pd.c
+AP-dt-0	/pd-mfcmscl@11c84040	okay	okay	samsung,exynos-pd	drivers/gpu/arm/b_r19p0/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r25p1/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r26p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r0p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r10p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r2p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r3p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r8p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r9p0/platform/exynos/gpu_control.c;drivers/soc/samsung/exynos-pd.c
+AP-dt-0	/phy@135D0000	disabled	disabled	samsung,exynos-usbdrd-phy	drivers/phy/phy-exynos-usbdrd.c;drivers/phy/phy-exynos-usbdrd3.c
+AP-dt-0	/phy_isp_csis0@14510840		okay	samsung,mipi-phy-s4	drivers/phy/phy-exynos-mipi.c
+AP-dt-0	/phy_isp_csis1@14510840		okay	samsung,mipi-phy-s4	drivers/phy/phy-exynos-mipi.c
+AP-dt-0	/phy_isp_csis2@14510840		okay	samsung,mipi-phy-s4	drivers/phy/phy-exynos-mipi.c
+AP-dt-0	/phy_isp_csis3@14510840		okay	samsung,mipi-phy-csis	drivers/phy/phy-exynos-mipi.c
+AP-dt-0	/phy_m4s4_dsi@0x11c80000		okay	samsung,mipi-phy-dsim	drivers/phy/phy-exynos-mipi.c
+AP-dt-0	/pinctrl@11CB0000		okay	samsung,exynos7885-pinctrl	drivers/pinctrl/samsung/pinctrl-samsung.c
+AP-dt-0	/pinctrl@11CB0000/wakeup-interrupt-controller		okay	samsung,exynos7-wakeup-eint	drivers/pinctrl/samsung/pinctrl-exynos.c
+AP-dt-0	/pinctrl@13430000		okay	samsung,exynos7885-pinctrl	drivers/pinctrl/samsung/pinctrl-samsung.c
+AP-dt-0	/pinctrl@139B0000		okay	samsung,exynos7885-pinctrl	drivers/pinctrl/samsung/pinctrl-samsung.c
+AP-dt-0	/pinctrl@148F0000		okay	samsung,exynos7885-pinctrl	drivers/pinctrl/samsung/pinctrl-samsung.c
+AP-dt-0	/psci		okay	arm,psci	drivers/firmware/psci.c
+AP-dt-0	/pwm-clock-controller@13970000		okay	samsung,exynos-pwm-clock	drivers/clk/samsung/clk-exynos-pwm.c
+AP-dt-0	/pwm@13970000	ok	okay	samsung,s3c6400-pwm	drivers/clocksource/samsung_pwm_timer.c;drivers/pwm/pwm-samsung.c
+AP-dt-0	/reboot		okay	exynos,reboot	drivers/soc/samsung/exynos-reboot.c
+AP-dt-0	/reserved-memory/abox_rmem@0xE9400000		okay	exynos,abox_rmem	sound/soc/samsung/abox/abox_dbg.c
+AP-dt-0	/reserved-memory/btabox_rmem		okay	exynos,btabox_rmem	drivers/misc/samsung/scsc/platform_mif.c
+AP-dt-0	/reserved-memory/cp_ram_logging		okay	exynos,cp_ram_logging	drivers/misc/mcu_ipc/shm_ipc.c
+AP-dt-0	/reserved-memory/crypto		okay	exynos8890-ion,crypto	
+AP-dt-0	/reserved-memory/framebuffer@0xEC000000		okay	exynos,dpu_fb_handover	drivers/video/fbdev/exynos/dpu_7885/dpp_drv.c
+AP-dt-0	/reserved-memory/gnss_if		okay	exynos,gnss_if	drivers/misc/gnss_if/gnss_main.c
+AP-dt-0	/reserved-memory/modem_if		okay	exynos,modem_if	drivers/misc/mcu_ipc/shm_ipc.c
+AP-dt-0	/reserved-memory/sec_debug_magic		okay	exynos,sec_debug_magic	drivers/staging/samsung/sec_debug.c
+AP-dt-0	/reserved-memory/seclog_mem		okay	exynos,seclog	drivers/soc/samsung/exynos-seclog.c
+AP-dt-0	/reserved-memory/tima_region@0xB8000000		okay	removed-dma-pool	
+AP-dt-0	/reserved-memory/video_stream		okay	exynos8890-ion,vstream	
+AP-dt-0	/reserved-memory/wifibt_if		okay	exynos,wifibt_if	drivers/misc/samsung/scsc/platform_mif.c
+AP-dt-0	/rtc@11C90000		okay	samsung,exynos8-rtc	drivers/rtc/rtc-s3c.c
+AP-dt-0	/scaler@12C10000		okay	samsung,exynos5-scaler	drivers/media/platform/exynos/scaler/scaler-core.c
+AP-dt-0	/scsc_wifibt@120c0000		okay	samsung,scsc_wifibt	drivers/misc/samsung/scsc/platform_mif_module.c
+AP-dt-0	/seclog		okay	samsung,exynos-seclog	drivers/soc/samsung/exynos-seclog.c
+AP-dt-0	/smfc@12C00000		okay	samsung,exynos8890-jpeg	drivers/media/platform/exynos/smfc/smfc.c
+AP-dt-0	/smu		okay	samsung,exynos-smu	drivers/crypto/fmp/smu_dev.c
+AP-dt-0	/speedy@11CE0000	disabled	disabled	samsung,exynos-speedy	drivers/i2c/busses/i2c-speedy.c
+AP-dt-0	/spi@13900000	disabled	disabled	samsung,exynos-spi	drivers/spi/spi-s3c64xx.c
+AP-dt-0	/spi@13910000	disabled	disabled	samsung,exynos-spi	drivers/spi/spi-s3c64xx.c
+AP-dt-0	/spi@13920000	disabled	disabled	samsung,exynos-spi	drivers/spi/spi-s3c64xx.c
+AP-dt-0	/spi@13940000	disabled	disabled	samsung,exynos-spi	drivers/spi/spi-s3c64xx.c
+AP-dt-0	/spi@13980000	disabled	disabled	samsung,exynos-spi	drivers/spi/spi-s3c64xx.c
+AP-dt-0	/sysmmu@12C50000		okay	samsung,exynos-sysmmu	drivers/iommu/exynos-iommu.c
+AP-dt-0	/sysmmu@14540000		okay	samsung,exynos-sysmmu	drivers/iommu/exynos-iommu.c
+AP-dt-0	/sysmmu@14730000		okay	samsung,exynos-sysmmu	drivers/iommu/exynos-iommu.c
+AP-dt-0	/sysmmu@14760000		okay	samsung,exynos-sysmmu	drivers/iommu/exynos-iommu.c
+AP-dt-0	/sysmmu@148C0000		okay	samsung,exynos-sysmmu	drivers/iommu/exynos-iommu.c
+AP-dt-0	/sysmmu_abox@14A30000		okay	samsung,exynos-sysmmu	drivers/iommu/exynos-iommu.c
+AP-dt-0	/system-controller@11c80000		okay	samsung,exynos7885-pmu	
+AP-dt-0	/system-controller@11c80000		okay	syscon	drivers/fpga/zynq-fpga.c;drivers/hwspinlock/qcom_hwspinlock.c;drivers/irqchip/irq-digicolor.c;drivers/media/platform/omap3isp/isp.c;drivers/mfd/syscon.c;drivers/mfd/vexpress-sysreg.c;drivers/net/ethernet/ti/cpsw-common.c;drivers/phy/phy-dm816x-usb.c;drivers/phy/phy-exynos-mipi-video.c;drivers/pinctrl/pinctrl-zynq.c;drivers/power/reset/axxia-reset.c;drivers/power/reset/brcmstb-reboot.c;drivers/regulator/pbias-regulator.c;drivers/reset/reset-zynq.c;drivers/staging/media/omap4iss/iss.c;drivers/tty/serial/clps711x.c
+AP-dt-0	/tee		okay	samsung,exynos-tee	drivers/gud/gud-exynos7872/MobiCoreDriver/main.c;drivers/gud/gud-exynos7885/MobiCoreDriver/main.c;drivers/gud/gud-exynos8890/MobiCoreDriver/main.c;drivers/gud/gud-exynos8895/MobiCoreDriver/main.c
+AP-dt-0	/teegris		okay	samsung,teegris	drivers/misc/tzdev/3.0/tzdev.c
+AP-dt-0	/timer		okay	arm,armv8-timer	drivers/clocksource/arm_arch_timer.c
+AP-dt-0	/uart@13800000	disabled	disabled	samsung,exynos-uart	drivers/tty/serial/samsung.c
+AP-dt-0	/uart@13810000	disabled	disabled	samsung,exynos-uart	drivers/tty/serial/samsung.c
+AP-dt-0	/uart@13820000	disabled	disabled	samsung,exynos-uart	drivers/tty/serial/samsung.c
+AP-dt-0	/uart@13920000	disabled	disabled	samsung,exynos-uart	drivers/tty/serial/samsung.c
+AP-dt-0	/uart@13940000	disabled	disabled	samsung,exynos-uart	drivers/tty/serial/samsung.c
+AP-dt-0	/uart@13980000	disabled	disabled	samsung,exynos-uart	drivers/tty/serial/samsung.c
+AP-dt-0	/usb@13600000	disabled	disabled	samsung,exynos-dwusb	drivers/usb/dwc3/dwc3-exynos.c
+AP-dt-0	/usb@13600000/dwc3		disabled	synopsys,dwc3	drivers/usb/dwc3/core.c
+AP-dt-0	/usi@10032000	disabled	disabled	samsung,exynos-usi	drivers/soc/samsung/usi.c
+AP-dt-0	/usi@10032004	disabled	disabled	samsung,exynos-usi	drivers/soc/samsung/usi.c
+AP-dt-0	/usi@10032008	disabled	disabled	samsung,exynos-usi	drivers/soc/samsung/usi.c
+AP-dt-0	/usim_det		okay	samsung,exynos-usim-detect	drivers/misc/usim_det/usim_detect.c
+AP-dt-0	/watchdog@10060000		okay	samsung,exynos8-wdt	drivers/watchdog/s3c2410_wdt.c
+AP-dtbo-0	/		okay	samsung,GTA3XL EUR OPEN 02	
+AP-dtbo-0	/		okay	samsung,EXYNOS7904	
+AP-dtbo-0	/fragment@0/__overlay__/abox_rmem@0xE9400000		okay	exynos,abox_rmem	sound/soc/samsung/abox/abox_dbg.c
+AP-dtbo-0	/fragment@0/__overlay__/video_frame		okay	exynos8890-ion,vframe	
+AP-dtbo-0	/fragment@11/__overlay__/fimc-is-5e9@2d		okay	samsung,exynos5-fimc-is-cis-5e9	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/cis/fimc-is-cis-5e9.c;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/cis/fimc-is-cis-5e9.c
+AP-dtbo-0	/fragment@12/__overlay__/fimc-is-4ha@10		okay	samsung,exynos5-fimc-is-cis-4ha	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/cis/fimc-is-cis-4ha.c;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/cis/fimc-is-cis-4ha.c
+AP-dtbo-0	/fragment@13/__overlay__/fimc-is-actuator@18		okay	samsung,exynos5-fimc-is-actuator-dw9808	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/actuator/fimc-is-actuator-dw9808.c;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/actuator/fimc-is-actuator-dw9808.c
+AP-dtbo-0	/fragment@13/__overlay__/rear_eeprom@B0		okay	samsung,rear-eeprom-i2c	drivers/media/platform/exynos/fimc-is2/vendor/mcd/fimc-is-device-eeprom.c;drivers/media/platform/exynos/fimc-is2/vendor/mcd_v2/fimc-is-device-eeprom.c;drivers/media/platform/exynos/fimc-legacy/vendor/mcd/fimc-is-device-eeprom.c
+AP-dtbo-0	/fragment@23/__overlay__/touchscreen@49		okay	stm,fts_touch	drivers/input/touchscreen/stm/fts_ts.c;drivers/input/touchscreen/stm_fts1ba90a/fts_ts.c
+AP-dtbo-0	/fragment@28/__overlay__/s2mu005@3D	okay	okay	samsung,s2mu005mfd	drivers/mfd/s2mu005_core.c
+AP-dtbo-0	/fragment@3/__overlay__/cp_ram_logging		okay	exynos,cp_ram_logging	drivers/misc/mcu_ipc/shm_ipc.c
+AP-dtbo-0	/fragment@3/__overlay__/modem_if		okay	exynos,modem_if	drivers/misc/mcu_ipc/shm_ipc.c
+AP-dtbo-0	/fragment@30/__overlay__/tfa98xx@34		okay	nxp,tfa98xx	sound/soc/codecs/tfa9872/tfa98xx.c;sound/soc/codecs/tfa9896/tfa98xx.c
+AP-dtbo-0	/fragment@30/__overlay__/tfa98xx@35		okay	nxp,tfa98xx	sound/soc/codecs/tfa9872/tfa98xx.c;sound/soc/codecs/tfa9896/tfa98xx.c
+AP-dtbo-0	/fragment@35/__overlay__/lis2ds@1D		okay	st,lis2ds	drivers/sensors/lis2ds_i2c.c;drivers/sensors/lis2ds_spi.c
+AP-dtbo-0	/fragment@36/__overlay__/video_frame		okay	exynos8890-ion,vframe	
+AP-dtbo-0	/fragment@36/__overlay__/video_scaler		okay	exynos8890-ion,vscaler	
+AP-dtbo-0	/fragment@43/__overlay__/usbpd-s2mm005@33		okay	sec-s2mm005,i2c	drivers/ccic/s2mm005.c;drivers/ccic/s2mm005_cc.c
+AP-dtbo-0	/fragment@44/__overlay__/sma1301@1e		okay	siliconmitus,sma1301	sound/soc/codecs/sma1301.c
+AP-dtbo-0	/fragment@44/__overlay__/sma1301@3e		okay	siliconmitus,sma1301	sound/soc/codecs/sma1301.c
+AP-dtbo-0	/fragment@45/__overlay__/sx9330-i2c@28		okay	sx9330	drivers/sensors/sx9330.c
+AP-dtbo-0	/fragment@5/__overlay__/s2mu005-fuelgauge@3b		okay	samsung,s2mu005-fuelgauge	drivers/battery_v2/s2mu005_fuelgauge.c
+AP-dtbo-0	/fragment@battery/__overlay__/battery	okay	okay	samsung,sec-battery	drivers/battery/sec_battery.c;drivers/battery_v2/sec_battery.c
+AP-dtbo-0	/fragment@battery/__overlay__/s2mu005-charger	disable	disable	samsung,s2mu005-charger	drivers/battery_v2/s2mu005_charger.c
+AP-dtbo-0	/fragment@camera/__overlay__/fimc-is_sensor_4ha@2d	okay	okay	samsung,sensor-module-4ha	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/modules/fimc-is-device-module-4ha.c;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/modules/fimc-is-device-module-4ha.c
+AP-dtbo-0	/fragment@camera/__overlay__/fimc-is_sensor_5e9@10	okay	okay	samsung,sensor-module-5e9	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/modules/fimc-is-device-module-5e9.c;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/modules/fimc-is-device-module-5e9.c
+AP-dtbo-0	/fragment@model/__overlay__/abc_hub	okay	okay	samsung,abc_hub	drivers/staging/sti/abc/abc_hub.c
+AP-dtbo-0	/fragment@model/__overlay__/argos		okay	samsung,argos	drivers/staging/samsung/sec_argos.c
+AP-dtbo-0	/fragment@model/__overlay__/audio_codec_dummy	okay	okay	snd-soc-dummy	sound/soc/fsl/fsl-asoc-card.c;sound/soc/fsl/imx-spdif.c;sound/soc/intel/boards/broadwell.c;sound/soc/intel/boards/bytcr_rt5640.c;sound/soc/intel/boards/cht_bsw_max98090_ti.c;sound/soc/intel/boards/cht_bsw_rt5645.c;sound/soc/intel/boards/cht_bsw_rt5672.c;sound/soc/intel/boards/haswell.c;sound/soc/intel/boards/skl_rt286.c;sound/soc/mediatek/mt8173-max98090.c;sound/soc/mediatek/mt8173-rt5650-rt5676.c;sound/soc/omap/omap-hdmi-audio.c;sound/soc/samsung/abox/abox_dump.c;sound/soc/samsung/espresso8890_wm1840.c;sound/soc/samsung/espresso8890_wm5110.c;sound/soc/samsung/exynos7885_cod3035.c;sound/soc/samsung/exynos7885_cod3035_multi.c;sound/soc/samsung/exynos8895_madera.c;sound/soc/samsung/exynos8895_sound.c;sound/soc/samsung/exynos8895_vts_sound.c;sound/soc/samsung/lucky_arizona_lsi.c;sound/soc/samsung/pacific_arizona_318.c;sound/soc/samsung/smdk7872_cod3034.c;sound/soc/samsung/universal8890_dummy.c;sound/soc/sh/rcar/rsrc-card.c;sound/soc/soc-core.c;sound/soc/soc-utils.c
+AP-dtbo-0	/fragment@model/__overlay__/exynos_rgt		okay	samsung,exynos-rgt	drivers/soc/samsung/exynos-rgt.c
+AP-dtbo-0	/fragment@model/__overlay__/firmware/android		okay	android,firmware	
+AP-dtbo-0	/fragment@model/__overlay__/firmware/android/fstab		okay	android,fstab	
+AP-dtbo-0	/fragment@model/__overlay__/firmware/android/fstab/product		okay	android,product	
+AP-dtbo-0	/fragment@model/__overlay__/firmware/android/fstab/vendor		okay	android,vendor	
+AP-dtbo-0	/fragment@model/__overlay__/firmware/android/vbmeta		okay	android,vbmeta	
+AP-dtbo-0	/fragment@model/__overlay__/fixed-rate-clocks/oscclk		okay	samsung,exynos7885-oscclk	drivers/clk/samsung/clk-exynos7885.c
+AP-dtbo-0	/fragment@model/__overlay__/gnss_pdata	okay	okay	samsung,gnss_shdmem_if	drivers/misc/gnss_if/gnss_main.c
+AP-dtbo-0	/fragment@model/__overlay__/gpio_keys	okay	okay	gpio-keys	drivers/input/keyboard/gpio_keys.c;drivers/input/misc/soc_button_array.c;drivers/mfd/ucb1x00-assabet.c
+AP-dtbo-0	/fragment@model/__overlay__/i2c@20	okay	okay	i2c-gpio	drivers/i2c/busses/i2c-gpio.c;drivers/mfd/sm501.c;drivers/video/fbdev/bfin_adv7393fb.c
+AP-dtbo-0	/fragment@model/__overlay__/i2c@20/sx9330_wifi-i2c@28		okay	sx9330_wifi	drivers/sensors/sx9330_wifi.c
+AP-dtbo-0	/fragment@model/__overlay__/mcu_ipc@12080000		okay	samsung,exynos-shd-ipc-mailbox	drivers/misc/mcu_ipc/mcu_ipc.c
+AP-dtbo-0	/fragment@model/__overlay__/mcu_ipc@120D0000		okay	samsung,exynos-shd-ipc-mailbox	drivers/misc/mcu_ipc/mcu_ipc.c
+AP-dtbo-0	/fragment@model/__overlay__/sec_abc	okay	okay	samsung,sec_abc	drivers/staging/sti/abc/abc_common.c
+AP-dtbo-0	/fragment@model/__overlay__/sec_detect_conn		okay	samsung,sec_detect_conn	drivers/gpio/sec-detect-conn.c
+AP-dtbo-0	/fragment@model/__overlay__/sec_thermistor@0	okay	okay	samsung,sec-ap-thermistor	drivers/hwmon/sec_thermistor.c
+AP-dtbo-0	/fragment@model/__overlay__/sec_thermistor@4	okay	okay	samsung,sec-pa-thermistor	drivers/hwmon/sec_thermistor.c
+AP-dtbo-0	/fragment@model/__overlay__/sec_thermistor@6	okay	okay	samsung,sec-bk-thermistor	drivers/hwmon/sec_thermistor.c
+AP-dtbo-0	/fragment@model/__overlay__/secgpio_dvs	okay	okay	samsung,exynos7885-secgpio-dvs	drivers/pinctrl/samsung/secgpio_dvs.c
+AP-dtbo-0	/fragment@model/__overlay__/sound	okay	okay	samsung,exynos7885-cod3035	
+AP-dtbo-0	/fragment@model/__overlay__/speedy@11CE0000/cod3035x@03		okay	codec,cod3035x	sound/soc/codecs/cod3035x.c
+AP-dtbo-0	/fragment@model/__overlay__/speedy@11CE0000/s2mpu08mfd@00		okay	samsung,s2mpu08mfd	drivers/mfd/s2mpu08_core.c
+AP-dtbo-0	/fragment@model/__overlay__/tsp_avdd		okay	regulator-fixed	drivers/regulator/fixed.c
+AP-dtbo-0	/fragment@model/__overlay__/tsp_dvdd		okay	regulator-fixed	drivers/regulator/fixed.c
+AP-dtbo-0	/fragment@model/__overlay__/usb_notifier		okay	samsung,usb-notifier	drivers/ccic/ccic_sysfs.c;drivers/usb/notify/usb_notifier.c
+AP-dtbo-0	/fragment@modemif/__overlay__/mif_pdata	okay	okay	sec_modem,modem_pdata	drivers/misc/modem_if/modem_main.c;drivers/misc/modem_v1/modem_main.c
+AP-dtbo-0	/fragment@modemif/__overlay__/shmem@F6E00000		okay	samsung,exynos-shm_ipc	drivers/misc/mcu_ipc/shm_ipc.c
+AP-dtbo-1	/		okay	samsung,GTA3XL EUR OPEN 03	
+AP-dtbo-1	/		okay	samsung,EXYNOS7904	
+AP-dtbo-1	/fragment@0/__overlay__/abox_rmem@0xE9400000		okay	exynos,abox_rmem	sound/soc/samsung/abox/abox_dbg.c
+AP-dtbo-1	/fragment@0/__overlay__/video_frame		okay	exynos8890-ion,vframe	
+AP-dtbo-1	/fragment@11/__overlay__/fimc-is-5e9@2d		okay	samsung,exynos5-fimc-is-cis-5e9	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/cis/fimc-is-cis-5e9.c;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/cis/fimc-is-cis-5e9.c
+AP-dtbo-1	/fragment@12/__overlay__/fimc-is-4ha@10		okay	samsung,exynos5-fimc-is-cis-4ha	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/cis/fimc-is-cis-4ha.c;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/cis/fimc-is-cis-4ha.c
+AP-dtbo-1	/fragment@13/__overlay__/fimc-is-actuator@18		okay	samsung,exynos5-fimc-is-actuator-dw9808	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/actuator/fimc-is-actuator-dw9808.c;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/actuator/fimc-is-actuator-dw9808.c
+AP-dtbo-1	/fragment@13/__overlay__/rear_eeprom@B0		okay	samsung,rear-eeprom-i2c	drivers/media/platform/exynos/fimc-is2/vendor/mcd/fimc-is-device-eeprom.c;drivers/media/platform/exynos/fimc-is2/vendor/mcd_v2/fimc-is-device-eeprom.c;drivers/media/platform/exynos/fimc-legacy/vendor/mcd/fimc-is-device-eeprom.c
+AP-dtbo-1	/fragment@23/__overlay__/touchscreen@49		okay	stm,fts_touch	drivers/input/touchscreen/stm/fts_ts.c;drivers/input/touchscreen/stm_fts1ba90a/fts_ts.c
+AP-dtbo-1	/fragment@28/__overlay__/s2mu005@3D	okay	okay	samsung,s2mu005mfd	drivers/mfd/s2mu005_core.c
+AP-dtbo-1	/fragment@3/__overlay__/cp_ram_logging		okay	exynos,cp_ram_logging	drivers/misc/mcu_ipc/shm_ipc.c
+AP-dtbo-1	/fragment@3/__overlay__/modem_if		okay	exynos,modem_if	drivers/misc/mcu_ipc/shm_ipc.c
+AP-dtbo-1	/fragment@30/__overlay__/tfa98xx@34		okay	nxp,tfa98xx	sound/soc/codecs/tfa9872/tfa98xx.c;sound/soc/codecs/tfa9896/tfa98xx.c
+AP-dtbo-1	/fragment@30/__overlay__/tfa98xx@35		okay	nxp,tfa98xx	sound/soc/codecs/tfa9872/tfa98xx.c;sound/soc/codecs/tfa9896/tfa98xx.c
+AP-dtbo-1	/fragment@35/__overlay__/lis2ds@1D		okay	st,lis2ds	drivers/sensors/lis2ds_i2c.c;drivers/sensors/lis2ds_spi.c
+AP-dtbo-1	/fragment@36/__overlay__/video_frame		okay	exynos8890-ion,vframe	
+AP-dtbo-1	/fragment@36/__overlay__/video_scaler		okay	exynos8890-ion,vscaler	
+AP-dtbo-1	/fragment@43/__overlay__/usbpd-s2mm005@33		okay	sec-s2mm005,i2c	drivers/ccic/s2mm005.c;drivers/ccic/s2mm005_cc.c
+AP-dtbo-1	/fragment@44/__overlay__/sx9360-i2c@28		okay	sx9360	drivers/sensors/sx9360.c
+AP-dtbo-1	/fragment@5/__overlay__/s2mu005-fuelgauge@3b		okay	samsung,s2mu005-fuelgauge	drivers/battery_v2/s2mu005_fuelgauge.c
+AP-dtbo-1	/fragment@battery/__overlay__/battery	okay	okay	samsung,sec-battery	drivers/battery/sec_battery.c;drivers/battery_v2/sec_battery.c
+AP-dtbo-1	/fragment@battery/__overlay__/s2mu005-charger	disable	disable	samsung,s2mu005-charger	drivers/battery_v2/s2mu005_charger.c
+AP-dtbo-1	/fragment@camera/__overlay__/fimc-is_sensor_4ha@2d	okay	okay	samsung,sensor-module-4ha	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/modules/fimc-is-device-module-4ha.c;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/modules/fimc-is-device-module-4ha.c
+AP-dtbo-1	/fragment@camera/__overlay__/fimc-is_sensor_5e9@10	okay	okay	samsung,sensor-module-5e9	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/modules/fimc-is-device-module-5e9.c;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/modules/fimc-is-device-module-5e9.c
+AP-dtbo-1	/fragment@model/__overlay__/abc_hub	okay	okay	samsung,abc_hub	drivers/staging/sti/abc/abc_hub.c
+AP-dtbo-1	/fragment@model/__overlay__/argos		okay	samsung,argos	drivers/staging/samsung/sec_argos.c
+AP-dtbo-1	/fragment@model/__overlay__/audio_codec_dummy	okay	okay	snd-soc-dummy	sound/soc/fsl/fsl-asoc-card.c;sound/soc/fsl/imx-spdif.c;sound/soc/intel/boards/broadwell.c;sound/soc/intel/boards/bytcr_rt5640.c;sound/soc/intel/boards/cht_bsw_max98090_ti.c;sound/soc/intel/boards/cht_bsw_rt5645.c;sound/soc/intel/boards/cht_bsw_rt5672.c;sound/soc/intel/boards/haswell.c;sound/soc/intel/boards/skl_rt286.c;sound/soc/mediatek/mt8173-max98090.c;sound/soc/mediatek/mt8173-rt5650-rt5676.c;sound/soc/omap/omap-hdmi-audio.c;sound/soc/samsung/abox/abox_dump.c;sound/soc/samsung/espresso8890_wm1840.c;sound/soc/samsung/espresso8890_wm5110.c;sound/soc/samsung/exynos7885_cod3035.c;sound/soc/samsung/exynos7885_cod3035_multi.c;sound/soc/samsung/exynos8895_madera.c;sound/soc/samsung/exynos8895_sound.c;sound/soc/samsung/exynos8895_vts_sound.c;sound/soc/samsung/lucky_arizona_lsi.c;sound/soc/samsung/pacific_arizona_318.c;sound/soc/samsung/smdk7872_cod3034.c;sound/soc/samsung/universal8890_dummy.c;sound/soc/sh/rcar/rsrc-card.c;sound/soc/soc-core.c;sound/soc/soc-utils.c
+AP-dtbo-1	/fragment@model/__overlay__/exynos_rgt		okay	samsung,exynos-rgt	drivers/soc/samsung/exynos-rgt.c
+AP-dtbo-1	/fragment@model/__overlay__/firmware/android		okay	android,firmware	
+AP-dtbo-1	/fragment@model/__overlay__/firmware/android/fstab		okay	android,fstab	
+AP-dtbo-1	/fragment@model/__overlay__/firmware/android/fstab/product		okay	android,product	
+AP-dtbo-1	/fragment@model/__overlay__/firmware/android/fstab/vendor		okay	android,vendor	
+AP-dtbo-1	/fragment@model/__overlay__/firmware/android/vbmeta		okay	android,vbmeta	
+AP-dtbo-1	/fragment@model/__overlay__/fixed-rate-clocks/oscclk		okay	samsung,exynos7885-oscclk	drivers/clk/samsung/clk-exynos7885.c
+AP-dtbo-1	/fragment@model/__overlay__/gnss_pdata	okay	okay	samsung,gnss_shdmem_if	drivers/misc/gnss_if/gnss_main.c
+AP-dtbo-1	/fragment@model/__overlay__/gpio_keys	okay	okay	gpio-keys	drivers/input/keyboard/gpio_keys.c;drivers/input/misc/soc_button_array.c;drivers/mfd/ucb1x00-assabet.c
+AP-dtbo-1	/fragment@model/__overlay__/i2c@20	okay	okay	i2c-gpio	drivers/i2c/busses/i2c-gpio.c;drivers/mfd/sm501.c;drivers/video/fbdev/bfin_adv7393fb.c
+AP-dtbo-1	/fragment@model/__overlay__/i2c@20/sx9360_wifi-i2c@28		okay	sx9360_wifi	drivers/sensors/sx9360_wifi.c
+AP-dtbo-1	/fragment@model/__overlay__/mcu_ipc@12080000		okay	samsung,exynos-shd-ipc-mailbox	drivers/misc/mcu_ipc/mcu_ipc.c
+AP-dtbo-1	/fragment@model/__overlay__/mcu_ipc@120D0000		okay	samsung,exynos-shd-ipc-mailbox	drivers/misc/mcu_ipc/mcu_ipc.c
+AP-dtbo-1	/fragment@model/__overlay__/sec_abc	okay	okay	samsung,sec_abc	drivers/staging/sti/abc/abc_common.c
+AP-dtbo-1	/fragment@model/__overlay__/sec_detect_conn		okay	samsung,sec_detect_conn	drivers/gpio/sec-detect-conn.c
+AP-dtbo-1	/fragment@model/__overlay__/sec_thermistor@0	okay	okay	samsung,sec-ap-thermistor	drivers/hwmon/sec_thermistor.c
+AP-dtbo-1	/fragment@model/__overlay__/sec_thermistor@4	okay	okay	samsung,sec-pa-thermistor	drivers/hwmon/sec_thermistor.c
+AP-dtbo-1	/fragment@model/__overlay__/sec_thermistor@6	okay	okay	samsung,sec-bk-thermistor	drivers/hwmon/sec_thermistor.c
+AP-dtbo-1	/fragment@model/__overlay__/secgpio_dvs	okay	okay	samsung,exynos7885-secgpio-dvs	drivers/pinctrl/samsung/secgpio_dvs.c
+AP-dtbo-1	/fragment@model/__overlay__/sound	okay	okay	samsung,exynos7885-cod3035	
+AP-dtbo-1	/fragment@model/__overlay__/speedy@11CE0000/cod3035x@03		okay	codec,cod3035x	sound/soc/codecs/cod3035x.c
+AP-dtbo-1	/fragment@model/__overlay__/speedy@11CE0000/s2mpu08mfd@00		okay	samsung,s2mpu08mfd	drivers/mfd/s2mpu08_core.c
+AP-dtbo-1	/fragment@model/__overlay__/tsp_avdd		okay	regulator-fixed	drivers/regulator/fixed.c
+AP-dtbo-1	/fragment@model/__overlay__/tsp_dvdd		okay	regulator-fixed	drivers/regulator/fixed.c
+AP-dtbo-1	/fragment@model/__overlay__/usb_notifier		okay	samsung,usb-notifier	drivers/ccic/ccic_sysfs.c;drivers/usb/notify/usb_notifier.c
+AP-dtbo-1	/fragment@modemif/__overlay__/mif_pdata	okay	okay	sec_modem,modem_pdata	drivers/misc/modem_if/modem_main.c;drivers/misc/modem_v1/modem_main.c
+AP-dtbo-1	/fragment@modemif/__overlay__/shmem@F6E00000		okay	samsung,exynos-shm_ipc	drivers/misc/mcu_ipc/shm_ipc.c
+combined-rev3	/		okay	samsung,armv8	
+combined-rev3	/		okay	samsung,exynos7885	
+combined-rev3	/BIG@10070000		okay	samsung,exynos7885-tmu	drivers/thermal/samsung/exynos_tmu.c
+combined-rev3	/G3D@10074000		okay	samsung,exynos7885-tmu	drivers/thermal/samsung/exynos_tmu.c
+combined-rev3	/ITMON@0		okay	samsung,exynos-itmon	drivers/trace/exynos7872-itmon.c;drivers/trace/exynos7885-itmon.c;drivers/trace/exynos8895-itmon.c
+combined-rev3	/LITTLE@10070000		okay	samsung,exynos7885-tmu	drivers/thermal/samsung/exynos_tmu.c
+combined-rev3	/abc_hub	okay	okay	samsung,abc_hub	drivers/staging/sti/abc/abc_hub.c
+combined-rev3	/abox@0x14A50000	okay	okay	samsung,abox	drivers/media/radio/s610/radio-s610.c;sound/soc/samsung/abox/abox.c
+combined-rev3	/abox@0x14A50000/abox_debug@0		okay	samsung,abox-debug	sound/soc/samsung/abox/abox_dbg.c
+combined-rev3	/abox@0x14A50000/abox_rdma@0x14A51000		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+combined-rev3	/abox@0x14A50000/abox_rdma@0x14A51100		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+combined-rev3	/abox@0x14A50000/abox_rdma@0x14A51200		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+combined-rev3	/abox@0x14A50000/abox_rdma@0x14A51300		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+combined-rev3	/abox@0x14A50000/abox_rdma@0x14A51400		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+combined-rev3	/abox@0x14A50000/abox_rdma@0x14A51500		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+combined-rev3	/abox@0x14A50000/abox_rdma@0x14A51600		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+combined-rev3	/abox@0x14A50000/abox_rdma@0x14A51700		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+combined-rev3	/abox@0x14A50000/abox_vss@0		okay	samsung,abox-vss	sound/soc/samsung/abox/abox_vss.c
+combined-rev3	/abox@0x14A50000/abox_wdma@0x14A52000		okay	samsung,abox-wdma	sound/soc/samsung/abox/abox_wdma.c
+combined-rev3	/abox@0x14A50000/abox_wdma@0x14A52100		okay	samsung,abox-wdma	sound/soc/samsung/abox/abox_wdma.c
+combined-rev3	/abox@0x14A50000/abox_wdma@0x14A52200		okay	samsung,abox-wdma	sound/soc/samsung/abox/abox_wdma.c
+combined-rev3	/abox@0x14A50000/abox_wdma@0x14A52300		okay	samsung,abox-wdma	sound/soc/samsung/abox/abox_wdma.c
+combined-rev3	/abox@0x14A50000/abox_wdma@0x14A52400		okay	samsung,abox-wdma	sound/soc/samsung/abox/abox_wdma.c
+combined-rev3	/abox_gic@0x14AF0000	okay	okay	samsung,abox_gic	sound/soc/samsung/abox/abox_gic.c
+combined-rev3	/acpm		okay	samsung,exynos-acpm	drivers/soc/samsung/acpm/acpm.c
+combined-rev3	/acpm_dvfs		okay	samsung,exynos-acpm-dvfs	drivers/soc/samsung/cal-if/acpm_dvfs.c
+combined-rev3	/acpm_ipc		okay	samsung,exynos-acpm-ipc	drivers/soc/samsung/acpm/acpm_ipc.c
+combined-rev3	/adc@120A0000		okay	samsung,exynos-adc-v3	drivers/iio/adc/exynos_adc.c
+combined-rev3	/amba		okay	arm,amba-bus	drivers/of/platform.c
+combined-rev3	/amba/pdma0@12020000		okay	arm,pl330	drivers/fingerprint/et5xx-spi.c
+combined-rev3	/amba/pdma0@12020000		okay	arm,primecell	drivers/of/platform.c
+combined-rev3	/argos		okay	samsung,argos	drivers/staging/samsung/sec_argos.c
+combined-rev3	/arm-pmu		okay	arm,armv8-pmuv3	arch/arm64/kernel/perf_event.c
+combined-rev3	/audio_codec_dummy	okay	okay	snd-soc-dummy	sound/soc/fsl/fsl-asoc-card.c;sound/soc/fsl/imx-spdif.c;sound/soc/intel/boards/broadwell.c;sound/soc/intel/boards/bytcr_rt5640.c;sound/soc/intel/boards/cht_bsw_max98090_ti.c;sound/soc/intel/boards/cht_bsw_rt5645.c;sound/soc/intel/boards/cht_bsw_rt5672.c;sound/soc/intel/boards/haswell.c;sound/soc/intel/boards/skl_rt286.c;sound/soc/mediatek/mt8173-max98090.c;sound/soc/mediatek/mt8173-rt5650-rt5676.c;sound/soc/omap/omap-hdmi-audio.c;sound/soc/samsung/abox/abox_dump.c;sound/soc/samsung/espresso8890_wm1840.c;sound/soc/samsung/espresso8890_wm5110.c;sound/soc/samsung/exynos7885_cod3035.c;sound/soc/samsung/exynos7885_cod3035_multi.c;sound/soc/samsung/exynos8895_madera.c;sound/soc/samsung/exynos8895_sound.c;sound/soc/samsung/exynos8895_vts_sound.c;sound/soc/samsung/lucky_arizona_lsi.c;sound/soc/samsung/pacific_arizona_318.c;sound/soc/samsung/smdk7872_cod3034.c;sound/soc/samsung/universal8890_dummy.c;sound/soc/sh/rcar/rsrc-card.c;sound/soc/soc-core.c;sound/soc/soc-utils.c
+combined-rev3	/battery	okay	okay	samsung,sec-battery	drivers/battery/sec_battery.c;drivers/battery_v2/sec_battery.c
+combined-rev3	/chipid@10000000		okay	samsung,exynos7885-chipid	drivers/soc/samsung/exynos-chipid.c
+combined-rev3	/clock-controller@0x12060000		okay	samsung,exynos7885-clock	drivers/clk/samsung/clk-exynos7885.c
+combined-rev3	/cpus/cpu@0		okay	arm,cortex-a73	arch/arm64/kernel/topology.c;drivers/soc/samsung/exynos-reboot.c
+combined-rev3	/cpus/cpu@0		okay	arm,armv8	
+combined-rev3	/cpus/cpu@1		okay	arm,cortex-a73	arch/arm64/kernel/topology.c;drivers/soc/samsung/exynos-reboot.c
+combined-rev3	/cpus/cpu@1		okay	arm,armv8	
+combined-rev3	/cpus/cpu@100		okay	arm,cortex-a53	arch/arm64/kernel/topology.c
+combined-rev3	/cpus/cpu@100		okay	arm,armv8	
+combined-rev3	/cpus/cpu@101		okay	arm,cortex-a53	arch/arm64/kernel/topology.c
+combined-rev3	/cpus/cpu@101		okay	arm,armv8	
+combined-rev3	/cpus/cpu@102		okay	arm,cortex-a53	arch/arm64/kernel/topology.c
+combined-rev3	/cpus/cpu@102		okay	arm,armv8	
+combined-rev3	/cpus/cpu@103		okay	arm,cortex-a53	arch/arm64/kernel/topology.c
+combined-rev3	/cpus/cpu@103		okay	arm,armv8	
+combined-rev3	/cpus/cpu@200		okay	arm,cortex-a53	arch/arm64/kernel/topology.c
+combined-rev3	/cpus/cpu@200		okay	arm,armv8	
+combined-rev3	/cpus/cpu@201		okay	arm,cortex-a53	arch/arm64/kernel/topology.c
+combined-rev3	/cpus/cpu@201		okay	arm,armv8	
+combined-rev3	/cpus/idle-states/bootcl-cpu-sleep	okay	okay	exynos,idle-state	drivers/cpuidle/cpuidle-exynos64.c
+combined-rev3	/cpus/idle-states/nobootcl-cpu-sleep	okay	okay	exynos,idle-state	drivers/cpuidle/cpuidle-exynos64.c
+combined-rev3	/dbgdev-pd-cam		okay	samsung,exynos-pd-dbg	drivers/soc/samsung/exynos-pd-dbg.c
+combined-rev3	/dbgdev-pd-dispaud		okay	samsung,exynos-pd-dbg	drivers/soc/samsung/exynos-pd-dbg.c
+combined-rev3	/dbgdev-pd-g3d		okay	samsung,exynos-pd-dbg	drivers/soc/samsung/exynos-pd-dbg.c
+combined-rev3	/dbgdev-pd-isp		okay	samsung,exynos-pd-dbg	drivers/soc/samsung/exynos-pd-dbg.c
+combined-rev3	/dbgdev-pd-mfcmscl		okay	samsung,exynos-pd-dbg	drivers/soc/samsung/exynos-pd-dbg.c
+combined-rev3	/decon_f@0x14860000		okay	samsung,exynos7885-decon	drivers/video/fbdev/exynos/dpu_7885/decon_core.c
+combined-rev3	/devfreq_aud@17000060		okay	samsung,exynos-devfreq	drivers/devfreq/exynos/exynos-devfreq.c
+combined-rev3	/devfreq_cam@17000050		okay	samsung,exynos-devfreq	drivers/devfreq/exynos/exynos-devfreq.c
+combined-rev3	/devfreq_disp@17000040		okay	samsung,exynos-devfreq	drivers/devfreq/exynos/exynos-devfreq.c
+combined-rev3	/devfreq_fsys@17000070		okay	samsung,exynos-devfreq	drivers/devfreq/exynos/exynos-devfreq.c
+combined-rev3	/devfreq_int@17000020		okay	samsung,exynos-devfreq	drivers/devfreq/exynos/exynos-devfreq.c
+combined-rev3	/devfreq_mif@17000010		okay	samsung,exynos-devfreq	drivers/devfreq/exynos/exynos-devfreq.c
+combined-rev3	/disp_ss@0x14820000		okay	samsung,exynos7885-disp_ss	drivers/video/fbdev/exynos/dpu_7885/decon_core.c;drivers/video/fbdev/exynos/dpu_7885/helper.c
+combined-rev3	/dpp@0x148B1000		okay	samsung,exynos7885-dpp	drivers/video/fbdev/exynos/dpu_7885/dpp_drv.c
+combined-rev3	/dpp@0x148B2000		okay	samsung,exynos7885-dpp	drivers/video/fbdev/exynos/dpu_7885/dpp_drv.c
+combined-rev3	/dpp@0x148B3000		okay	samsung,exynos7885-dpp	drivers/video/fbdev/exynos/dpu_7885/dpp_drv.c
+combined-rev3	/dpp@0x148B4000		okay	samsung,exynos7885-dpp	drivers/video/fbdev/exynos/dpu_7885/dpp_drv.c
+combined-rev3	/dsim@0x14870000		okay	samsung,exynos7885-dsim	drivers/video/fbdev/exynos/dpu_7885/dsim_drv.c
+combined-rev3	/dwmmc0@13500000	okay	okay	samsung,exynos-dw-mshc	drivers/mmc/host/dw_mmc-exynos.c
+combined-rev3	/dwmmc1@13510000	disabled	disabled	samsung,exynos-dw-mshc	drivers/mmc/host/dw_mmc-exynos.c
+combined-rev3	/dwmmc2@13550000	okay	okay	samsung,exynos-dw-mshc	drivers/mmc/host/dw_mmc-exynos.c
+combined-rev3	/exynos-dm@17000000		okay	samsung,exynos-dvfs-manager	drivers/soc/samsung/exynos-dm.c
+combined-rev3	/exynos-pm		okay	samsung,exynos-pm	drivers/soc/samsung/exynos-pm.c
+combined-rev3	/exynos-pm-extra		okay	samsung,exynos-pm-extra	drivers/soc/samsung/exynos-pm.c
+combined-rev3	/exynos-pmu		okay	samsung,exynos-pmu	drivers/soc/samsung/exynos-pmu.c
+combined-rev3	/exynos-snapshot		okay	samsung,exynos-snapshot	drivers/trace/exynos-ss.c
+combined-rev3	/exynos_rgt		okay	samsung,exynos-rgt	drivers/soc/samsung/exynos-rgt.c
+combined-rev3	/fimc-is_sensor_4ha@2d	okay	okay	samsung,sensor-module-4ha	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/modules/fimc-is-device-module-4ha.c;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/modules/fimc-is-device-module-4ha.c
+combined-rev3	/fimc-is_sensor_5e9@10	okay	okay	samsung,sensor-module-5e9	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/modules/fimc-is-device-module-5e9.c;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/modules/fimc-is-device-module-5e9.c
+combined-rev3	/fimc_is@14450000	ok	okay	samsung,exynos5-fimc-is	drivers/media/platform/exynos/fimc-is2/fimc-is-core.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-core.c
+combined-rev3	/fimc_is_sensor@14400000	okay	okay	samsung,exynos5-fimc-is-sensor	drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor_v2.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor_v2.c
+combined-rev3	/fimc_is_sensor@14410000	okay	okay	samsung,exynos5-fimc-is-sensor	drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor_v2.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor_v2.c
+combined-rev3	/fimc_is_sensor@14420000	disabled	disabled	samsung,exynos5-fimc-is-sensor	drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor_v2.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor_v2.c
+combined-rev3	/fimc_is_sensor@14430000	disabled	disabled	samsung,exynos5-fimc-is-sensor	drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor_v2.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor_v2.c
+combined-rev3	/fimg2d@12C20000		okay	samsung,s5p-fimg2d	drivers/media/platform/exynos/g2d1shot/g2d1shot_drv.c
+combined-rev3	/firmware/android		okay	android,firmware	
+combined-rev3	/firmware/android/fstab		okay	android,fstab	
+combined-rev3	/firmware/android/fstab/product		okay	android,product	
+combined-rev3	/firmware/android/fstab/vendor		okay	android,vendor	
+combined-rev3	/firmware/android/vbmeta		okay	android,vbmeta	
+combined-rev3	/fixed-rate-clocks/oscclk		okay	samsung,exynos7885-oscclk	drivers/clk/samsung/clk-exynos7885.c
+combined-rev3	/fm@14840000	disabled	disabled	samsung,exynos7885-fm	drivers/media/radio/s610/radio-s610.c
+combined-rev3	/fmp		okay	samsung,exynos-fmp	drivers/crypto/fmp/fmp_dev.c;drivers/md/dm-crypt.c
+combined-rev3	/gdc@0x14630000		okay	samsung,exynos5-camerapp-gdc	drivers/media/platform/exynos/camera-pp/gdc/camerapp-gdc-core.c
+combined-rev3	/gnss_pdata	okay	okay	samsung,gnss_shdmem_if	drivers/misc/gnss_if/gnss_main.c
+combined-rev3	/gpio_keys	okay	okay	gpio-keys	drivers/input/keyboard/gpio_keys.c;drivers/input/misc/soc_button_array.c;drivers/mfd/ucb1x00-assabet.c
+combined-rev3	/hsi2c@138A0000	okay	okay	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+combined-rev3	/hsi2c@138A0000/fimc-is-5e9@2d		okay	samsung,exynos5-fimc-is-cis-5e9	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/cis/fimc-is-cis-5e9.c;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/cis/fimc-is-cis-5e9.c
+combined-rev3	/hsi2c@138B0000	okay	okay	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+combined-rev3	/hsi2c@138B0000/fimc-is-4ha@10		okay	samsung,exynos5-fimc-is-cis-4ha	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/cis/fimc-is-cis-4ha.c;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/cis/fimc-is-cis-4ha.c
+combined-rev3	/hsi2c@138C0000	okay	okay	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+combined-rev3	/hsi2c@138C0000/fimc-is-actuator@18		okay	samsung,exynos5-fimc-is-actuator-dw9808	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/actuator/fimc-is-actuator-dw9808.c;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/actuator/fimc-is-actuator-dw9808.c
+combined-rev3	/hsi2c@138C0000/rear_eeprom@B0		okay	samsung,rear-eeprom-i2c	drivers/media/platform/exynos/fimc-is2/vendor/mcd/fimc-is-device-eeprom.c;drivers/media/platform/exynos/fimc-is2/vendor/mcd_v2/fimc-is-device-eeprom.c;drivers/media/platform/exynos/fimc-legacy/vendor/mcd/fimc-is-device-eeprom.c
+combined-rev3	/hsi2c@138D0000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+combined-rev3	/hsi2c@13920000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+combined-rev3	/hsi2c@13930000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+combined-rev3	/hsi2c@13940000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+combined-rev3	/hsi2c@13950000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+combined-rev3	/hsi2c@13980000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+combined-rev3	/hsi2c@13990000	okay	okay	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+combined-rev3	/hsi2c@13990000/lis2ds@1D		okay	st,lis2ds	drivers/sensors/lis2ds_i2c.c;drivers/sensors/lis2ds_spi.c
+combined-rev3	/i2c@11CD0000	disabled	disabled	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+combined-rev3	/i2c@13830000	okay	okay	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+combined-rev3	/i2c@13830000/s2mu005-fuelgauge@3b		okay	samsung,s2mu005-fuelgauge	drivers/battery_v2/s2mu005_fuelgauge.c
+combined-rev3	/i2c@13840000	okay	okay	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+combined-rev3	/i2c@13840000/s2mu005@3D	okay	okay	samsung,s2mu005mfd	drivers/mfd/s2mu005_core.c
+combined-rev3	/i2c@13850000	disabled	disabled	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+combined-rev3	/i2c@13860000	okay	okay	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+combined-rev3	/i2c@13860000/sma1301@1e		okay	siliconmitus,sma1301	sound/soc/codecs/sma1301.c
+combined-rev3	/i2c@13860000/sma1301@3e		okay	siliconmitus,sma1301	sound/soc/codecs/sma1301.c
+combined-rev3	/i2c@13860000/tfa98xx@34		okay	nxp,tfa98xx	sound/soc/codecs/tfa9872/tfa98xx.c;sound/soc/codecs/tfa9896/tfa98xx.c
+combined-rev3	/i2c@13860000/tfa98xx@35		okay	nxp,tfa98xx	sound/soc/codecs/tfa9872/tfa98xx.c;sound/soc/codecs/tfa9896/tfa98xx.c
+combined-rev3	/i2c@13870000	okay	okay	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+combined-rev3	/i2c@13870000/touchscreen@49		okay	stm,fts_touch	drivers/input/touchscreen/stm/fts_ts.c;drivers/input/touchscreen/stm_fts1ba90a/fts_ts.c
+combined-rev3	/i2c@13880000	okay	okay	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+combined-rev3	/i2c@13880000/sx9330-i2c@28		okay	sx9330	drivers/sensors/sx9330.c
+combined-rev3	/i2c@13890000	okay	okay	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+combined-rev3	/i2c@13890000/usbpd-s2mm005@33		okay	sec-s2mm005,i2c	drivers/ccic/s2mm005.c;drivers/ccic/s2mm005_cc.c
+combined-rev3	/i2c@20	okay	okay	i2c-gpio	drivers/i2c/busses/i2c-gpio.c;drivers/mfd/sm501.c;drivers/video/fbdev/bfin_adv7393fb.c
+combined-rev3	/i2c@20/sx9330_wifi-i2c@28		okay	sx9330_wifi	drivers/sensors/sx9330_wifi.c
+combined-rev3	/input_booster	okay	okay	input_booster	drivers/input/input.c
+combined-rev3	/interrupt-controller@123001000		okay	arm,cortex-a15-gic	drivers/irqchip/irq-gic.c
+combined-rev3	/interrupt-controller@123001000		okay	arm,cortex-a9-gic	drivers/irqchip/irq-gic.c;drivers/staging/board/armadillo800eva.c;drivers/staging/board/kzm9d.c
+combined-rev3	/iommu-domain_aud		okay	samsung,exynos-iommu-bus	drivers/iommu/exynos-iommu.c
+combined-rev3	/iommu-domain_disp		okay	samsung,exynos-iommu-bus	drivers/iommu/exynos-iommu.c
+combined-rev3	/iommu-domain_is		okay	samsung,exynos-iommu-bus	drivers/iommu/exynos-iommu.c
+combined-rev3	/iommu-domain_mfcmscl		okay	samsung,exynos-iommu-bus	drivers/iommu/exynos-iommu.c
+combined-rev3	/mali@11500000		okay	arm,mali	drivers/gpu/arm/b_r19p0/mali_kbase_core_linux.c;drivers/gpu/arm/b_r25p1/mali_kbase_core_linux.c;drivers/gpu/arm/b_r26p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/b_r16p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/r0p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/r10p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/r2p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/r3p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/r8p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/r9p0/mali_kbase_core_linux.c
+combined-rev3	/mct@10040000		okay	samsung,exynos4210-mct	drivers/clocksource/exynos_mct.c
+combined-rev3	/mcu_ipc@12080000		okay	samsung,exynos-shd-ipc-mailbox	drivers/misc/mcu_ipc/mcu_ipc.c
+combined-rev3	/mcu_ipc@120D0000		okay	samsung,exynos-shd-ipc-mailbox	drivers/misc/mcu_ipc/mcu_ipc.c
+combined-rev3	/mfc0@12C30000	ok	okay	samsung,mfc-v6	drivers/media/platform/exynos/mfc/s5p_mfc.c;drivers/media/platform/s5p-mfc/s5p_mfc.c
+combined-rev3	/mif_pdata	okay	okay	sec_modem,modem_pdata	drivers/misc/modem_if/modem_main.c;drivers/misc/modem_v1/modem_main.c
+combined-rev3	/mmc-srpmb		okay	samsung,mmc-srpmb	drivers/mmc/host/dw_mmc-srpmb-teegris.c;drivers/mmc/host/dw_mmc-srpmb.c
+combined-rev3	/pd-cam@11c84080	okay	okay	samsung,exynos-pd	drivers/gpu/arm/b_r19p0/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r25p1/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r26p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r0p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r10p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r2p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r3p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r8p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r9p0/platform/exynos/gpu_control.c;drivers/soc/samsung/exynos-pd.c
+combined-rev3	/pd-dispaud@11c84020	okay	okay	samsung,exynos-pd	drivers/gpu/arm/b_r19p0/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r25p1/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r26p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r0p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r10p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r2p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r3p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r8p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r9p0/platform/exynos/gpu_control.c;drivers/soc/samsung/exynos-pd.c
+combined-rev3	/pd-g3d@11c840a0	okay	okay	samsung,exynos-pd	drivers/gpu/arm/b_r19p0/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r25p1/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r26p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r0p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r10p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r2p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r3p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r8p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r9p0/platform/exynos/gpu_control.c;drivers/soc/samsung/exynos-pd.c
+combined-rev3	/pd-isp@11c84060	okay	okay	samsung,exynos-pd	drivers/gpu/arm/b_r19p0/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r25p1/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r26p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r0p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r10p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r2p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r3p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r8p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r9p0/platform/exynos/gpu_control.c;drivers/soc/samsung/exynos-pd.c
+combined-rev3	/pd-mfcmscl@11c84040	okay	okay	samsung,exynos-pd	drivers/gpu/arm/b_r19p0/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r25p1/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r26p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r0p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r10p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r2p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r3p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r8p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r9p0/platform/exynos/gpu_control.c;drivers/soc/samsung/exynos-pd.c
+combined-rev3	/phy@135D0000	okay	okay	samsung,exynos-usbdrd-phy	drivers/phy/phy-exynos-usbdrd.c;drivers/phy/phy-exynos-usbdrd3.c
+combined-rev3	/phy_isp_csis0@14510840		okay	samsung,mipi-phy-s4	drivers/phy/phy-exynos-mipi.c
+combined-rev3	/phy_isp_csis1@14510840		okay	samsung,mipi-phy-s4	drivers/phy/phy-exynos-mipi.c
+combined-rev3	/phy_isp_csis2@14510840		okay	samsung,mipi-phy-s4	drivers/phy/phy-exynos-mipi.c
+combined-rev3	/phy_isp_csis3@14510840		okay	samsung,mipi-phy-csis	drivers/phy/phy-exynos-mipi.c
+combined-rev3	/phy_m4s4_dsi@0x11c80000		okay	samsung,mipi-phy-dsim	drivers/phy/phy-exynos-mipi.c
+combined-rev3	/pinctrl@11CB0000		okay	samsung,exynos7885-pinctrl	drivers/pinctrl/samsung/pinctrl-samsung.c
+combined-rev3	/pinctrl@11CB0000/wakeup-interrupt-controller		okay	samsung,exynos7-wakeup-eint	drivers/pinctrl/samsung/pinctrl-exynos.c
+combined-rev3	/pinctrl@13430000		okay	samsung,exynos7885-pinctrl	drivers/pinctrl/samsung/pinctrl-samsung.c
+combined-rev3	/pinctrl@139B0000		okay	samsung,exynos7885-pinctrl	drivers/pinctrl/samsung/pinctrl-samsung.c
+combined-rev3	/pinctrl@148F0000		okay	samsung,exynos7885-pinctrl	drivers/pinctrl/samsung/pinctrl-samsung.c
+combined-rev3	/psci		okay	arm,psci	drivers/firmware/psci.c
+combined-rev3	/pwm-clock-controller@13970000		okay	samsung,exynos-pwm-clock	drivers/clk/samsung/clk-exynos-pwm.c
+combined-rev3	/pwm@13970000	ok	okay	samsung,s3c6400-pwm	drivers/clocksource/samsung_pwm_timer.c;drivers/pwm/pwm-samsung.c
+combined-rev3	/reboot		okay	exynos,reboot	drivers/soc/samsung/exynos-reboot.c
+combined-rev3	/reserved-memory/abox_rmem@0xE9400000		okay	exynos,abox_rmem	sound/soc/samsung/abox/abox_dbg.c
+combined-rev3	/reserved-memory/btabox_rmem		okay	exynos,btabox_rmem	drivers/misc/samsung/scsc/platform_mif.c
+combined-rev3	/reserved-memory/cp_ram_logging		okay	exynos,cp_ram_logging	drivers/misc/mcu_ipc/shm_ipc.c
+combined-rev3	/reserved-memory/crypto		okay	exynos8890-ion,crypto	
+combined-rev3	/reserved-memory/framebuffer@0xEC000000		okay	exynos,dpu_fb_handover	drivers/video/fbdev/exynos/dpu_7885/dpp_drv.c
+combined-rev3	/reserved-memory/gnss_if		okay	exynos,gnss_if	drivers/misc/gnss_if/gnss_main.c
+combined-rev3	/reserved-memory/modem_if		okay	exynos,modem_if	drivers/misc/mcu_ipc/shm_ipc.c
+combined-rev3	/reserved-memory/sec_debug_magic		okay	exynos,sec_debug_magic	drivers/staging/samsung/sec_debug.c
+combined-rev3	/reserved-memory/seclog_mem		okay	exynos,seclog	drivers/soc/samsung/exynos-seclog.c
+combined-rev3	/reserved-memory/tima_region@0xB8000000		okay	removed-dma-pool	
+combined-rev3	/reserved-memory/video_frame		okay	exynos8890-ion,vframe	
+combined-rev3	/reserved-memory/video_scaler		okay	exynos8890-ion,vscaler	
+combined-rev3	/reserved-memory/video_stream		okay	exynos8890-ion,vstream	
+combined-rev3	/reserved-memory/wifibt_if		okay	exynos,wifibt_if	drivers/misc/samsung/scsc/platform_mif.c
+combined-rev3	/rtc@11C90000		okay	samsung,exynos8-rtc	drivers/rtc/rtc-s3c.c
+combined-rev3	/s2mu005-charger	disable	disable	samsung,s2mu005-charger	drivers/battery_v2/s2mu005_charger.c
+combined-rev3	/scaler@12C10000		okay	samsung,exynos5-scaler	drivers/media/platform/exynos/scaler/scaler-core.c
+combined-rev3	/scsc_wifibt@120c0000		okay	samsung,scsc_wifibt	drivers/misc/samsung/scsc/platform_mif_module.c
+combined-rev3	/sec_abc	okay	okay	samsung,sec_abc	drivers/staging/sti/abc/abc_common.c
+combined-rev3	/sec_detect_conn		okay	samsung,sec_detect_conn	drivers/gpio/sec-detect-conn.c
+combined-rev3	/sec_thermistor@0	okay	okay	samsung,sec-ap-thermistor	drivers/hwmon/sec_thermistor.c
+combined-rev3	/sec_thermistor@4	okay	okay	samsung,sec-pa-thermistor	drivers/hwmon/sec_thermistor.c
+combined-rev3	/sec_thermistor@6	okay	okay	samsung,sec-bk-thermistor	drivers/hwmon/sec_thermistor.c
+combined-rev3	/secgpio_dvs	okay	okay	samsung,exynos7885-secgpio-dvs	drivers/pinctrl/samsung/secgpio_dvs.c
+combined-rev3	/seclog		okay	samsung,exynos-seclog	drivers/soc/samsung/exynos-seclog.c
+combined-rev3	/shmem@F6E00000		okay	samsung,exynos-shm_ipc	drivers/misc/mcu_ipc/shm_ipc.c
+combined-rev3	/smfc@12C00000		okay	samsung,exynos8890-jpeg	drivers/media/platform/exynos/smfc/smfc.c
+combined-rev3	/smu		okay	samsung,exynos-smu	drivers/crypto/fmp/smu_dev.c
+combined-rev3	/sound	okay	okay	samsung,exynos7885-cod3035	
+combined-rev3	/speedy@11CE0000	okay	okay	samsung,exynos-speedy	drivers/i2c/busses/i2c-speedy.c
+combined-rev3	/speedy@11CE0000/cod3035x@03		okay	codec,cod3035x	sound/soc/codecs/cod3035x.c
+combined-rev3	/speedy@11CE0000/s2mpu08mfd@00		okay	samsung,s2mpu08mfd	drivers/mfd/s2mpu08_core.c
+combined-rev3	/spi@13900000	disabled	disabled	samsung,exynos-spi	drivers/spi/spi-s3c64xx.c
+combined-rev3	/spi@13910000	disabled	disabled	samsung,exynos-spi	drivers/spi/spi-s3c64xx.c
+combined-rev3	/spi@13920000	disabled	disabled	samsung,exynos-spi	drivers/spi/spi-s3c64xx.c
+combined-rev3	/spi@13940000	disabled	disabled	samsung,exynos-spi	drivers/spi/spi-s3c64xx.c
+combined-rev3	/spi@13980000	disabled	disabled	samsung,exynos-spi	drivers/spi/spi-s3c64xx.c
+combined-rev3	/sysmmu@12C50000		okay	samsung,exynos-sysmmu	drivers/iommu/exynos-iommu.c
+combined-rev3	/sysmmu@14540000		okay	samsung,exynos-sysmmu	drivers/iommu/exynos-iommu.c
+combined-rev3	/sysmmu@14730000		okay	samsung,exynos-sysmmu	drivers/iommu/exynos-iommu.c
+combined-rev3	/sysmmu@14760000		okay	samsung,exynos-sysmmu	drivers/iommu/exynos-iommu.c
+combined-rev3	/sysmmu@148C0000		okay	samsung,exynos-sysmmu	drivers/iommu/exynos-iommu.c
+combined-rev3	/sysmmu_abox@14A30000		okay	samsung,exynos-sysmmu	drivers/iommu/exynos-iommu.c
+combined-rev3	/system-controller@11c80000		okay	samsung,exynos7885-pmu	
+combined-rev3	/system-controller@11c80000		okay	syscon	drivers/fpga/zynq-fpga.c;drivers/hwspinlock/qcom_hwspinlock.c;drivers/irqchip/irq-digicolor.c;drivers/media/platform/omap3isp/isp.c;drivers/mfd/syscon.c;drivers/mfd/vexpress-sysreg.c;drivers/net/ethernet/ti/cpsw-common.c;drivers/phy/phy-dm816x-usb.c;drivers/phy/phy-exynos-mipi-video.c;drivers/pinctrl/pinctrl-zynq.c;drivers/power/reset/axxia-reset.c;drivers/power/reset/brcmstb-reboot.c;drivers/regulator/pbias-regulator.c;drivers/reset/reset-zynq.c;drivers/staging/media/omap4iss/iss.c;drivers/tty/serial/clps711x.c
+combined-rev3	/tee		okay	samsung,exynos-tee	drivers/gud/gud-exynos7872/MobiCoreDriver/main.c;drivers/gud/gud-exynos7885/MobiCoreDriver/main.c;drivers/gud/gud-exynos8890/MobiCoreDriver/main.c;drivers/gud/gud-exynos8895/MobiCoreDriver/main.c
+combined-rev3	/teegris		okay	samsung,teegris	drivers/misc/tzdev/3.0/tzdev.c
+combined-rev3	/timer		okay	arm,armv8-timer	drivers/clocksource/arm_arch_timer.c
+combined-rev3	/tsp_avdd		okay	regulator-fixed	drivers/regulator/fixed.c
+combined-rev3	/tsp_dvdd		okay	regulator-fixed	drivers/regulator/fixed.c
+combined-rev3	/uart@13800000	disabled	disabled	samsung,exynos-uart	drivers/tty/serial/samsung.c
+combined-rev3	/uart@13810000	okay	okay	samsung,exynos-uart	drivers/tty/serial/samsung.c
+combined-rev3	/uart@13820000	okay	okay	samsung,exynos-uart	drivers/tty/serial/samsung.c
+combined-rev3	/uart@13920000	disabled	disabled	samsung,exynos-uart	drivers/tty/serial/samsung.c
+combined-rev3	/uart@13940000	disabled	disabled	samsung,exynos-uart	drivers/tty/serial/samsung.c
+combined-rev3	/uart@13980000	disabled	disabled	samsung,exynos-uart	drivers/tty/serial/samsung.c
+combined-rev3	/usb@13600000	okay	okay	samsung,exynos-dwusb	drivers/usb/dwc3/dwc3-exynos.c
+combined-rev3	/usb@13600000/dwc3		okay	synopsys,dwc3	drivers/usb/dwc3/core.c
+combined-rev3	/usb_notifier		okay	samsung,usb-notifier	drivers/ccic/ccic_sysfs.c;drivers/usb/notify/usb_notifier.c
+combined-rev3	/usi@10032000	okay	okay	samsung,exynos-usi	drivers/soc/samsung/usi.c
+combined-rev3	/usi@10032004	okay	okay	samsung,exynos-usi	drivers/soc/samsung/usi.c
+combined-rev3	/usi@10032008	okay	okay	samsung,exynos-usi	drivers/soc/samsung/usi.c
+combined-rev3	/usim_det		okay	samsung,exynos-usim-detect	drivers/misc/usim_det/usim_detect.c
+combined-rev3	/watchdog@10060000		okay	samsung,exynos8-wdt	drivers/watchdog/s3c2410_wdt.c
+combined-rev4-plus	/		okay	samsung,armv8	
+combined-rev4-plus	/		okay	samsung,exynos7885	
+combined-rev4-plus	/BIG@10070000		okay	samsung,exynos7885-tmu	drivers/thermal/samsung/exynos_tmu.c
+combined-rev4-plus	/G3D@10074000		okay	samsung,exynos7885-tmu	drivers/thermal/samsung/exynos_tmu.c
+combined-rev4-plus	/ITMON@0		okay	samsung,exynos-itmon	drivers/trace/exynos7872-itmon.c;drivers/trace/exynos7885-itmon.c;drivers/trace/exynos8895-itmon.c
+combined-rev4-plus	/LITTLE@10070000		okay	samsung,exynos7885-tmu	drivers/thermal/samsung/exynos_tmu.c
+combined-rev4-plus	/abc_hub	okay	okay	samsung,abc_hub	drivers/staging/sti/abc/abc_hub.c
+combined-rev4-plus	/abox@0x14A50000	okay	okay	samsung,abox	drivers/media/radio/s610/radio-s610.c;sound/soc/samsung/abox/abox.c
+combined-rev4-plus	/abox@0x14A50000/abox_debug@0		okay	samsung,abox-debug	sound/soc/samsung/abox/abox_dbg.c
+combined-rev4-plus	/abox@0x14A50000/abox_rdma@0x14A51000		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+combined-rev4-plus	/abox@0x14A50000/abox_rdma@0x14A51100		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+combined-rev4-plus	/abox@0x14A50000/abox_rdma@0x14A51200		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+combined-rev4-plus	/abox@0x14A50000/abox_rdma@0x14A51300		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+combined-rev4-plus	/abox@0x14A50000/abox_rdma@0x14A51400		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+combined-rev4-plus	/abox@0x14A50000/abox_rdma@0x14A51500		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+combined-rev4-plus	/abox@0x14A50000/abox_rdma@0x14A51600		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+combined-rev4-plus	/abox@0x14A50000/abox_rdma@0x14A51700		okay	samsung,abox-rdma	sound/soc/samsung/abox/abox_rdma.c
+combined-rev4-plus	/abox@0x14A50000/abox_vss@0		okay	samsung,abox-vss	sound/soc/samsung/abox/abox_vss.c
+combined-rev4-plus	/abox@0x14A50000/abox_wdma@0x14A52000		okay	samsung,abox-wdma	sound/soc/samsung/abox/abox_wdma.c
+combined-rev4-plus	/abox@0x14A50000/abox_wdma@0x14A52100		okay	samsung,abox-wdma	sound/soc/samsung/abox/abox_wdma.c
+combined-rev4-plus	/abox@0x14A50000/abox_wdma@0x14A52200		okay	samsung,abox-wdma	sound/soc/samsung/abox/abox_wdma.c
+combined-rev4-plus	/abox@0x14A50000/abox_wdma@0x14A52300		okay	samsung,abox-wdma	sound/soc/samsung/abox/abox_wdma.c
+combined-rev4-plus	/abox@0x14A50000/abox_wdma@0x14A52400		okay	samsung,abox-wdma	sound/soc/samsung/abox/abox_wdma.c
+combined-rev4-plus	/abox_gic@0x14AF0000	okay	okay	samsung,abox_gic	sound/soc/samsung/abox/abox_gic.c
+combined-rev4-plus	/acpm		okay	samsung,exynos-acpm	drivers/soc/samsung/acpm/acpm.c
+combined-rev4-plus	/acpm_dvfs		okay	samsung,exynos-acpm-dvfs	drivers/soc/samsung/cal-if/acpm_dvfs.c
+combined-rev4-plus	/acpm_ipc		okay	samsung,exynos-acpm-ipc	drivers/soc/samsung/acpm/acpm_ipc.c
+combined-rev4-plus	/adc@120A0000		okay	samsung,exynos-adc-v3	drivers/iio/adc/exynos_adc.c
+combined-rev4-plus	/amba		okay	arm,amba-bus	drivers/of/platform.c
+combined-rev4-plus	/amba/pdma0@12020000		okay	arm,pl330	drivers/fingerprint/et5xx-spi.c
+combined-rev4-plus	/amba/pdma0@12020000		okay	arm,primecell	drivers/of/platform.c
+combined-rev4-plus	/argos		okay	samsung,argos	drivers/staging/samsung/sec_argos.c
+combined-rev4-plus	/arm-pmu		okay	arm,armv8-pmuv3	arch/arm64/kernel/perf_event.c
+combined-rev4-plus	/audio_codec_dummy	okay	okay	snd-soc-dummy	sound/soc/fsl/fsl-asoc-card.c;sound/soc/fsl/imx-spdif.c;sound/soc/intel/boards/broadwell.c;sound/soc/intel/boards/bytcr_rt5640.c;sound/soc/intel/boards/cht_bsw_max98090_ti.c;sound/soc/intel/boards/cht_bsw_rt5645.c;sound/soc/intel/boards/cht_bsw_rt5672.c;sound/soc/intel/boards/haswell.c;sound/soc/intel/boards/skl_rt286.c;sound/soc/mediatek/mt8173-max98090.c;sound/soc/mediatek/mt8173-rt5650-rt5676.c;sound/soc/omap/omap-hdmi-audio.c;sound/soc/samsung/abox/abox_dump.c;sound/soc/samsung/espresso8890_wm1840.c;sound/soc/samsung/espresso8890_wm5110.c;sound/soc/samsung/exynos7885_cod3035.c;sound/soc/samsung/exynos7885_cod3035_multi.c;sound/soc/samsung/exynos8895_madera.c;sound/soc/samsung/exynos8895_sound.c;sound/soc/samsung/exynos8895_vts_sound.c;sound/soc/samsung/lucky_arizona_lsi.c;sound/soc/samsung/pacific_arizona_318.c;sound/soc/samsung/smdk7872_cod3034.c;sound/soc/samsung/universal8890_dummy.c;sound/soc/sh/rcar/rsrc-card.c;sound/soc/soc-core.c;sound/soc/soc-utils.c
+combined-rev4-plus	/battery	okay	okay	samsung,sec-battery	drivers/battery/sec_battery.c;drivers/battery_v2/sec_battery.c
+combined-rev4-plus	/chipid@10000000		okay	samsung,exynos7885-chipid	drivers/soc/samsung/exynos-chipid.c
+combined-rev4-plus	/clock-controller@0x12060000		okay	samsung,exynos7885-clock	drivers/clk/samsung/clk-exynos7885.c
+combined-rev4-plus	/cpus/cpu@0		okay	arm,cortex-a73	arch/arm64/kernel/topology.c;drivers/soc/samsung/exynos-reboot.c
+combined-rev4-plus	/cpus/cpu@0		okay	arm,armv8	
+combined-rev4-plus	/cpus/cpu@1		okay	arm,cortex-a73	arch/arm64/kernel/topology.c;drivers/soc/samsung/exynos-reboot.c
+combined-rev4-plus	/cpus/cpu@1		okay	arm,armv8	
+combined-rev4-plus	/cpus/cpu@100		okay	arm,cortex-a53	arch/arm64/kernel/topology.c
+combined-rev4-plus	/cpus/cpu@100		okay	arm,armv8	
+combined-rev4-plus	/cpus/cpu@101		okay	arm,cortex-a53	arch/arm64/kernel/topology.c
+combined-rev4-plus	/cpus/cpu@101		okay	arm,armv8	
+combined-rev4-plus	/cpus/cpu@102		okay	arm,cortex-a53	arch/arm64/kernel/topology.c
+combined-rev4-plus	/cpus/cpu@102		okay	arm,armv8	
+combined-rev4-plus	/cpus/cpu@103		okay	arm,cortex-a53	arch/arm64/kernel/topology.c
+combined-rev4-plus	/cpus/cpu@103		okay	arm,armv8	
+combined-rev4-plus	/cpus/cpu@200		okay	arm,cortex-a53	arch/arm64/kernel/topology.c
+combined-rev4-plus	/cpus/cpu@200		okay	arm,armv8	
+combined-rev4-plus	/cpus/cpu@201		okay	arm,cortex-a53	arch/arm64/kernel/topology.c
+combined-rev4-plus	/cpus/cpu@201		okay	arm,armv8	
+combined-rev4-plus	/cpus/idle-states/bootcl-cpu-sleep	okay	okay	exynos,idle-state	drivers/cpuidle/cpuidle-exynos64.c
+combined-rev4-plus	/cpus/idle-states/nobootcl-cpu-sleep	okay	okay	exynos,idle-state	drivers/cpuidle/cpuidle-exynos64.c
+combined-rev4-plus	/dbgdev-pd-cam		okay	samsung,exynos-pd-dbg	drivers/soc/samsung/exynos-pd-dbg.c
+combined-rev4-plus	/dbgdev-pd-dispaud		okay	samsung,exynos-pd-dbg	drivers/soc/samsung/exynos-pd-dbg.c
+combined-rev4-plus	/dbgdev-pd-g3d		okay	samsung,exynos-pd-dbg	drivers/soc/samsung/exynos-pd-dbg.c
+combined-rev4-plus	/dbgdev-pd-isp		okay	samsung,exynos-pd-dbg	drivers/soc/samsung/exynos-pd-dbg.c
+combined-rev4-plus	/dbgdev-pd-mfcmscl		okay	samsung,exynos-pd-dbg	drivers/soc/samsung/exynos-pd-dbg.c
+combined-rev4-plus	/decon_f@0x14860000		okay	samsung,exynos7885-decon	drivers/video/fbdev/exynos/dpu_7885/decon_core.c
+combined-rev4-plus	/devfreq_aud@17000060		okay	samsung,exynos-devfreq	drivers/devfreq/exynos/exynos-devfreq.c
+combined-rev4-plus	/devfreq_cam@17000050		okay	samsung,exynos-devfreq	drivers/devfreq/exynos/exynos-devfreq.c
+combined-rev4-plus	/devfreq_disp@17000040		okay	samsung,exynos-devfreq	drivers/devfreq/exynos/exynos-devfreq.c
+combined-rev4-plus	/devfreq_fsys@17000070		okay	samsung,exynos-devfreq	drivers/devfreq/exynos/exynos-devfreq.c
+combined-rev4-plus	/devfreq_int@17000020		okay	samsung,exynos-devfreq	drivers/devfreq/exynos/exynos-devfreq.c
+combined-rev4-plus	/devfreq_mif@17000010		okay	samsung,exynos-devfreq	drivers/devfreq/exynos/exynos-devfreq.c
+combined-rev4-plus	/disp_ss@0x14820000		okay	samsung,exynos7885-disp_ss	drivers/video/fbdev/exynos/dpu_7885/decon_core.c;drivers/video/fbdev/exynos/dpu_7885/helper.c
+combined-rev4-plus	/dpp@0x148B1000		okay	samsung,exynos7885-dpp	drivers/video/fbdev/exynos/dpu_7885/dpp_drv.c
+combined-rev4-plus	/dpp@0x148B2000		okay	samsung,exynos7885-dpp	drivers/video/fbdev/exynos/dpu_7885/dpp_drv.c
+combined-rev4-plus	/dpp@0x148B3000		okay	samsung,exynos7885-dpp	drivers/video/fbdev/exynos/dpu_7885/dpp_drv.c
+combined-rev4-plus	/dpp@0x148B4000		okay	samsung,exynos7885-dpp	drivers/video/fbdev/exynos/dpu_7885/dpp_drv.c
+combined-rev4-plus	/dsim@0x14870000		okay	samsung,exynos7885-dsim	drivers/video/fbdev/exynos/dpu_7885/dsim_drv.c
+combined-rev4-plus	/dwmmc0@13500000	okay	okay	samsung,exynos-dw-mshc	drivers/mmc/host/dw_mmc-exynos.c
+combined-rev4-plus	/dwmmc1@13510000	disabled	disabled	samsung,exynos-dw-mshc	drivers/mmc/host/dw_mmc-exynos.c
+combined-rev4-plus	/dwmmc2@13550000	okay	okay	samsung,exynos-dw-mshc	drivers/mmc/host/dw_mmc-exynos.c
+combined-rev4-plus	/exynos-dm@17000000		okay	samsung,exynos-dvfs-manager	drivers/soc/samsung/exynos-dm.c
+combined-rev4-plus	/exynos-pm		okay	samsung,exynos-pm	drivers/soc/samsung/exynos-pm.c
+combined-rev4-plus	/exynos-pm-extra		okay	samsung,exynos-pm-extra	drivers/soc/samsung/exynos-pm.c
+combined-rev4-plus	/exynos-pmu		okay	samsung,exynos-pmu	drivers/soc/samsung/exynos-pmu.c
+combined-rev4-plus	/exynos-snapshot		okay	samsung,exynos-snapshot	drivers/trace/exynos-ss.c
+combined-rev4-plus	/exynos_rgt		okay	samsung,exynos-rgt	drivers/soc/samsung/exynos-rgt.c
+combined-rev4-plus	/fimc-is_sensor_4ha@2d	okay	okay	samsung,sensor-module-4ha	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/modules/fimc-is-device-module-4ha.c;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/modules/fimc-is-device-module-4ha.c
+combined-rev4-plus	/fimc-is_sensor_5e9@10	okay	okay	samsung,sensor-module-5e9	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/modules/fimc-is-device-module-5e9.c;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/modules/fimc-is-device-module-5e9.c
+combined-rev4-plus	/fimc_is@14450000	ok	okay	samsung,exynos5-fimc-is	drivers/media/platform/exynos/fimc-is2/fimc-is-core.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-core.c
+combined-rev4-plus	/fimc_is_sensor@14400000	okay	okay	samsung,exynos5-fimc-is-sensor	drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor_v2.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor_v2.c
+combined-rev4-plus	/fimc_is_sensor@14410000	okay	okay	samsung,exynos5-fimc-is-sensor	drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor_v2.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor_v2.c
+combined-rev4-plus	/fimc_is_sensor@14420000	disabled	disabled	samsung,exynos5-fimc-is-sensor	drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor_v2.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor_v2.c
+combined-rev4-plus	/fimc_is_sensor@14430000	disabled	disabled	samsung,exynos5-fimc-is-sensor	drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-is2/fimc-is-device-sensor_v2.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor.c;drivers/media/platform/exynos/fimc-legacy/fimc-is-device-sensor_v2.c
+combined-rev4-plus	/fimg2d@12C20000		okay	samsung,s5p-fimg2d	drivers/media/platform/exynos/g2d1shot/g2d1shot_drv.c
+combined-rev4-plus	/firmware/android		okay	android,firmware	
+combined-rev4-plus	/firmware/android/fstab		okay	android,fstab	
+combined-rev4-plus	/firmware/android/fstab/product		okay	android,product	
+combined-rev4-plus	/firmware/android/fstab/vendor		okay	android,vendor	
+combined-rev4-plus	/firmware/android/vbmeta		okay	android,vbmeta	
+combined-rev4-plus	/fixed-rate-clocks/oscclk		okay	samsung,exynos7885-oscclk	drivers/clk/samsung/clk-exynos7885.c
+combined-rev4-plus	/fm@14840000	disabled	disabled	samsung,exynos7885-fm	drivers/media/radio/s610/radio-s610.c
+combined-rev4-plus	/fmp		okay	samsung,exynos-fmp	drivers/crypto/fmp/fmp_dev.c;drivers/md/dm-crypt.c
+combined-rev4-plus	/gdc@0x14630000		okay	samsung,exynos5-camerapp-gdc	drivers/media/platform/exynos/camera-pp/gdc/camerapp-gdc-core.c
+combined-rev4-plus	/gnss_pdata	okay	okay	samsung,gnss_shdmem_if	drivers/misc/gnss_if/gnss_main.c
+combined-rev4-plus	/gpio_keys	okay	okay	gpio-keys	drivers/input/keyboard/gpio_keys.c;drivers/input/misc/soc_button_array.c;drivers/mfd/ucb1x00-assabet.c
+combined-rev4-plus	/hsi2c@138A0000	okay	okay	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+combined-rev4-plus	/hsi2c@138A0000/fimc-is-5e9@2d		okay	samsung,exynos5-fimc-is-cis-5e9	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/cis/fimc-is-cis-5e9.c;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/cis/fimc-is-cis-5e9.c
+combined-rev4-plus	/hsi2c@138B0000	okay	okay	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+combined-rev4-plus	/hsi2c@138B0000/fimc-is-4ha@10		okay	samsung,exynos5-fimc-is-cis-4ha	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/cis/fimc-is-cis-4ha.c;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/cis/fimc-is-cis-4ha.c
+combined-rev4-plus	/hsi2c@138C0000	okay	okay	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+combined-rev4-plus	/hsi2c@138C0000/fimc-is-actuator@18		okay	samsung,exynos5-fimc-is-actuator-dw9808	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/actuator/fimc-is-actuator-dw9808.c;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/actuator/fimc-is-actuator-dw9808.c
+combined-rev4-plus	/hsi2c@138C0000/rear_eeprom@B0		okay	samsung,rear-eeprom-i2c	drivers/media/platform/exynos/fimc-is2/vendor/mcd/fimc-is-device-eeprom.c;drivers/media/platform/exynos/fimc-is2/vendor/mcd_v2/fimc-is-device-eeprom.c;drivers/media/platform/exynos/fimc-legacy/vendor/mcd/fimc-is-device-eeprom.c
+combined-rev4-plus	/hsi2c@138D0000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+combined-rev4-plus	/hsi2c@13920000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+combined-rev4-plus	/hsi2c@13930000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+combined-rev4-plus	/hsi2c@13940000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+combined-rev4-plus	/hsi2c@13950000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+combined-rev4-plus	/hsi2c@13980000	disabled	disabled	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+combined-rev4-plus	/hsi2c@13990000	okay	okay	samsung,exynos5-hsi2c	drivers/i2c/busses/i2c-exynos5.c
+combined-rev4-plus	/hsi2c@13990000/lis2ds@1D		okay	st,lis2ds	drivers/sensors/lis2ds_i2c.c;drivers/sensors/lis2ds_spi.c
+combined-rev4-plus	/i2c@11CD0000	disabled	disabled	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+combined-rev4-plus	/i2c@13830000	okay	okay	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+combined-rev4-plus	/i2c@13830000/s2mu005-fuelgauge@3b		okay	samsung,s2mu005-fuelgauge	drivers/battery_v2/s2mu005_fuelgauge.c
+combined-rev4-plus	/i2c@13840000	okay	okay	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+combined-rev4-plus	/i2c@13840000/s2mu005@3D	okay	okay	samsung,s2mu005mfd	drivers/mfd/s2mu005_core.c
+combined-rev4-plus	/i2c@13850000	disabled	disabled	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+combined-rev4-plus	/i2c@13860000	okay	okay	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+combined-rev4-plus	/i2c@13860000/tfa98xx@34		okay	nxp,tfa98xx	sound/soc/codecs/tfa9872/tfa98xx.c;sound/soc/codecs/tfa9896/tfa98xx.c
+combined-rev4-plus	/i2c@13860000/tfa98xx@35		okay	nxp,tfa98xx	sound/soc/codecs/tfa9872/tfa98xx.c;sound/soc/codecs/tfa9896/tfa98xx.c
+combined-rev4-plus	/i2c@13870000	okay	okay	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+combined-rev4-plus	/i2c@13870000/touchscreen@49		okay	stm,fts_touch	drivers/input/touchscreen/stm/fts_ts.c;drivers/input/touchscreen/stm_fts1ba90a/fts_ts.c
+combined-rev4-plus	/i2c@13880000	okay	okay	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+combined-rev4-plus	/i2c@13880000/sx9360-i2c@28		okay	sx9360	drivers/sensors/sx9360.c
+combined-rev4-plus	/i2c@13890000	okay	okay	samsung,s3c2440-i2c	drivers/i2c/busses/i2c-s3c2410.c
+combined-rev4-plus	/i2c@13890000/usbpd-s2mm005@33		okay	sec-s2mm005,i2c	drivers/ccic/s2mm005.c;drivers/ccic/s2mm005_cc.c
+combined-rev4-plus	/i2c@20	okay	okay	i2c-gpio	drivers/i2c/busses/i2c-gpio.c;drivers/mfd/sm501.c;drivers/video/fbdev/bfin_adv7393fb.c
+combined-rev4-plus	/i2c@20/sx9360_wifi-i2c@28		okay	sx9360_wifi	drivers/sensors/sx9360_wifi.c
+combined-rev4-plus	/input_booster	okay	okay	input_booster	drivers/input/input.c
+combined-rev4-plus	/interrupt-controller@123001000		okay	arm,cortex-a15-gic	drivers/irqchip/irq-gic.c
+combined-rev4-plus	/interrupt-controller@123001000		okay	arm,cortex-a9-gic	drivers/irqchip/irq-gic.c;drivers/staging/board/armadillo800eva.c;drivers/staging/board/kzm9d.c
+combined-rev4-plus	/iommu-domain_aud		okay	samsung,exynos-iommu-bus	drivers/iommu/exynos-iommu.c
+combined-rev4-plus	/iommu-domain_disp		okay	samsung,exynos-iommu-bus	drivers/iommu/exynos-iommu.c
+combined-rev4-plus	/iommu-domain_is		okay	samsung,exynos-iommu-bus	drivers/iommu/exynos-iommu.c
+combined-rev4-plus	/iommu-domain_mfcmscl		okay	samsung,exynos-iommu-bus	drivers/iommu/exynos-iommu.c
+combined-rev4-plus	/mali@11500000		okay	arm,mali	drivers/gpu/arm/b_r19p0/mali_kbase_core_linux.c;drivers/gpu/arm/b_r25p1/mali_kbase_core_linux.c;drivers/gpu/arm/b_r26p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/b_r16p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/r0p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/r10p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/r2p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/r3p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/r8p0/mali_kbase_core_linux.c;drivers/gpu/arm/tMIx/r9p0/mali_kbase_core_linux.c
+combined-rev4-plus	/mct@10040000		okay	samsung,exynos4210-mct	drivers/clocksource/exynos_mct.c
+combined-rev4-plus	/mcu_ipc@12080000		okay	samsung,exynos-shd-ipc-mailbox	drivers/misc/mcu_ipc/mcu_ipc.c
+combined-rev4-plus	/mcu_ipc@120D0000		okay	samsung,exynos-shd-ipc-mailbox	drivers/misc/mcu_ipc/mcu_ipc.c
+combined-rev4-plus	/mfc0@12C30000	ok	okay	samsung,mfc-v6	drivers/media/platform/exynos/mfc/s5p_mfc.c;drivers/media/platform/s5p-mfc/s5p_mfc.c
+combined-rev4-plus	/mif_pdata	okay	okay	sec_modem,modem_pdata	drivers/misc/modem_if/modem_main.c;drivers/misc/modem_v1/modem_main.c
+combined-rev4-plus	/mmc-srpmb		okay	samsung,mmc-srpmb	drivers/mmc/host/dw_mmc-srpmb-teegris.c;drivers/mmc/host/dw_mmc-srpmb.c
+combined-rev4-plus	/pd-cam@11c84080	okay	okay	samsung,exynos-pd	drivers/gpu/arm/b_r19p0/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r25p1/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r26p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r0p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r10p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r2p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r3p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r8p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r9p0/platform/exynos/gpu_control.c;drivers/soc/samsung/exynos-pd.c
+combined-rev4-plus	/pd-dispaud@11c84020	okay	okay	samsung,exynos-pd	drivers/gpu/arm/b_r19p0/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r25p1/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r26p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r0p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r10p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r2p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r3p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r8p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r9p0/platform/exynos/gpu_control.c;drivers/soc/samsung/exynos-pd.c
+combined-rev4-plus	/pd-g3d@11c840a0	okay	okay	samsung,exynos-pd	drivers/gpu/arm/b_r19p0/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r25p1/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r26p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r0p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r10p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r2p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r3p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r8p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r9p0/platform/exynos/gpu_control.c;drivers/soc/samsung/exynos-pd.c
+combined-rev4-plus	/pd-isp@11c84060	okay	okay	samsung,exynos-pd	drivers/gpu/arm/b_r19p0/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r25p1/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r26p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r0p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r10p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r2p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r3p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r8p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r9p0/platform/exynos/gpu_control.c;drivers/soc/samsung/exynos-pd.c
+combined-rev4-plus	/pd-mfcmscl@11c84040	okay	okay	samsung,exynos-pd	drivers/gpu/arm/b_r19p0/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r25p1/platform/exynos/gpu_control.c;drivers/gpu/arm/b_r26p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r0p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r10p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r2p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r3p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r8p0/platform/exynos/gpu_control.c;drivers/gpu/arm/tMIx/r9p0/platform/exynos/gpu_control.c;drivers/soc/samsung/exynos-pd.c
+combined-rev4-plus	/phy@135D0000	okay	okay	samsung,exynos-usbdrd-phy	drivers/phy/phy-exynos-usbdrd.c;drivers/phy/phy-exynos-usbdrd3.c
+combined-rev4-plus	/phy_isp_csis0@14510840		okay	samsung,mipi-phy-s4	drivers/phy/phy-exynos-mipi.c
+combined-rev4-plus	/phy_isp_csis1@14510840		okay	samsung,mipi-phy-s4	drivers/phy/phy-exynos-mipi.c
+combined-rev4-plus	/phy_isp_csis2@14510840		okay	samsung,mipi-phy-s4	drivers/phy/phy-exynos-mipi.c
+combined-rev4-plus	/phy_isp_csis3@14510840		okay	samsung,mipi-phy-csis	drivers/phy/phy-exynos-mipi.c
+combined-rev4-plus	/phy_m4s4_dsi@0x11c80000		okay	samsung,mipi-phy-dsim	drivers/phy/phy-exynos-mipi.c
+combined-rev4-plus	/pinctrl@11CB0000		okay	samsung,exynos7885-pinctrl	drivers/pinctrl/samsung/pinctrl-samsung.c
+combined-rev4-plus	/pinctrl@11CB0000/wakeup-interrupt-controller		okay	samsung,exynos7-wakeup-eint	drivers/pinctrl/samsung/pinctrl-exynos.c
+combined-rev4-plus	/pinctrl@13430000		okay	samsung,exynos7885-pinctrl	drivers/pinctrl/samsung/pinctrl-samsung.c
+combined-rev4-plus	/pinctrl@139B0000		okay	samsung,exynos7885-pinctrl	drivers/pinctrl/samsung/pinctrl-samsung.c
+combined-rev4-plus	/pinctrl@148F0000		okay	samsung,exynos7885-pinctrl	drivers/pinctrl/samsung/pinctrl-samsung.c
+combined-rev4-plus	/psci		okay	arm,psci	drivers/firmware/psci.c
+combined-rev4-plus	/pwm-clock-controller@13970000		okay	samsung,exynos-pwm-clock	drivers/clk/samsung/clk-exynos-pwm.c
+combined-rev4-plus	/pwm@13970000	ok	okay	samsung,s3c6400-pwm	drivers/clocksource/samsung_pwm_timer.c;drivers/pwm/pwm-samsung.c
+combined-rev4-plus	/reboot		okay	exynos,reboot	drivers/soc/samsung/exynos-reboot.c
+combined-rev4-plus	/reserved-memory/abox_rmem@0xE9400000		okay	exynos,abox_rmem	sound/soc/samsung/abox/abox_dbg.c
+combined-rev4-plus	/reserved-memory/btabox_rmem		okay	exynos,btabox_rmem	drivers/misc/samsung/scsc/platform_mif.c
+combined-rev4-plus	/reserved-memory/cp_ram_logging		okay	exynos,cp_ram_logging	drivers/misc/mcu_ipc/shm_ipc.c
+combined-rev4-plus	/reserved-memory/crypto		okay	exynos8890-ion,crypto	
+combined-rev4-plus	/reserved-memory/framebuffer@0xEC000000		okay	exynos,dpu_fb_handover	drivers/video/fbdev/exynos/dpu_7885/dpp_drv.c
+combined-rev4-plus	/reserved-memory/gnss_if		okay	exynos,gnss_if	drivers/misc/gnss_if/gnss_main.c
+combined-rev4-plus	/reserved-memory/modem_if		okay	exynos,modem_if	drivers/misc/mcu_ipc/shm_ipc.c
+combined-rev4-plus	/reserved-memory/sec_debug_magic		okay	exynos,sec_debug_magic	drivers/staging/samsung/sec_debug.c
+combined-rev4-plus	/reserved-memory/seclog_mem		okay	exynos,seclog	drivers/soc/samsung/exynos-seclog.c
+combined-rev4-plus	/reserved-memory/tima_region@0xB8000000		okay	removed-dma-pool	
+combined-rev4-plus	/reserved-memory/video_frame		okay	exynos8890-ion,vframe	
+combined-rev4-plus	/reserved-memory/video_scaler		okay	exynos8890-ion,vscaler	
+combined-rev4-plus	/reserved-memory/video_stream		okay	exynos8890-ion,vstream	
+combined-rev4-plus	/reserved-memory/wifibt_if		okay	exynos,wifibt_if	drivers/misc/samsung/scsc/platform_mif.c
+combined-rev4-plus	/rtc@11C90000		okay	samsung,exynos8-rtc	drivers/rtc/rtc-s3c.c
+combined-rev4-plus	/s2mu005-charger	disable	disable	samsung,s2mu005-charger	drivers/battery_v2/s2mu005_charger.c
+combined-rev4-plus	/scaler@12C10000		okay	samsung,exynos5-scaler	drivers/media/platform/exynos/scaler/scaler-core.c
+combined-rev4-plus	/scsc_wifibt@120c0000		okay	samsung,scsc_wifibt	drivers/misc/samsung/scsc/platform_mif_module.c
+combined-rev4-plus	/sec_abc	okay	okay	samsung,sec_abc	drivers/staging/sti/abc/abc_common.c
+combined-rev4-plus	/sec_detect_conn		okay	samsung,sec_detect_conn	drivers/gpio/sec-detect-conn.c
+combined-rev4-plus	/sec_thermistor@0	okay	okay	samsung,sec-ap-thermistor	drivers/hwmon/sec_thermistor.c
+combined-rev4-plus	/sec_thermistor@4	okay	okay	samsung,sec-pa-thermistor	drivers/hwmon/sec_thermistor.c
+combined-rev4-plus	/sec_thermistor@6	okay	okay	samsung,sec-bk-thermistor	drivers/hwmon/sec_thermistor.c
+combined-rev4-plus	/secgpio_dvs	okay	okay	samsung,exynos7885-secgpio-dvs	drivers/pinctrl/samsung/secgpio_dvs.c
+combined-rev4-plus	/seclog		okay	samsung,exynos-seclog	drivers/soc/samsung/exynos-seclog.c
+combined-rev4-plus	/shmem@F6E00000		okay	samsung,exynos-shm_ipc	drivers/misc/mcu_ipc/shm_ipc.c
+combined-rev4-plus	/smfc@12C00000		okay	samsung,exynos8890-jpeg	drivers/media/platform/exynos/smfc/smfc.c
+combined-rev4-plus	/smu		okay	samsung,exynos-smu	drivers/crypto/fmp/smu_dev.c
+combined-rev4-plus	/sound	okay	okay	samsung,exynos7885-cod3035	
+combined-rev4-plus	/speedy@11CE0000	okay	okay	samsung,exynos-speedy	drivers/i2c/busses/i2c-speedy.c
+combined-rev4-plus	/speedy@11CE0000/cod3035x@03		okay	codec,cod3035x	sound/soc/codecs/cod3035x.c
+combined-rev4-plus	/speedy@11CE0000/s2mpu08mfd@00		okay	samsung,s2mpu08mfd	drivers/mfd/s2mpu08_core.c
+combined-rev4-plus	/spi@13900000	disabled	disabled	samsung,exynos-spi	drivers/spi/spi-s3c64xx.c
+combined-rev4-plus	/spi@13910000	disabled	disabled	samsung,exynos-spi	drivers/spi/spi-s3c64xx.c
+combined-rev4-plus	/spi@13920000	disabled	disabled	samsung,exynos-spi	drivers/spi/spi-s3c64xx.c
+combined-rev4-plus	/spi@13940000	disabled	disabled	samsung,exynos-spi	drivers/spi/spi-s3c64xx.c
+combined-rev4-plus	/spi@13980000	disabled	disabled	samsung,exynos-spi	drivers/spi/spi-s3c64xx.c
+combined-rev4-plus	/sysmmu@12C50000		okay	samsung,exynos-sysmmu	drivers/iommu/exynos-iommu.c
+combined-rev4-plus	/sysmmu@14540000		okay	samsung,exynos-sysmmu	drivers/iommu/exynos-iommu.c
+combined-rev4-plus	/sysmmu@14730000		okay	samsung,exynos-sysmmu	drivers/iommu/exynos-iommu.c
+combined-rev4-plus	/sysmmu@14760000		okay	samsung,exynos-sysmmu	drivers/iommu/exynos-iommu.c
+combined-rev4-plus	/sysmmu@148C0000		okay	samsung,exynos-sysmmu	drivers/iommu/exynos-iommu.c
+combined-rev4-plus	/sysmmu_abox@14A30000		okay	samsung,exynos-sysmmu	drivers/iommu/exynos-iommu.c
+combined-rev4-plus	/system-controller@11c80000		okay	samsung,exynos7885-pmu	
+combined-rev4-plus	/system-controller@11c80000		okay	syscon	drivers/fpga/zynq-fpga.c;drivers/hwspinlock/qcom_hwspinlock.c;drivers/irqchip/irq-digicolor.c;drivers/media/platform/omap3isp/isp.c;drivers/mfd/syscon.c;drivers/mfd/vexpress-sysreg.c;drivers/net/ethernet/ti/cpsw-common.c;drivers/phy/phy-dm816x-usb.c;drivers/phy/phy-exynos-mipi-video.c;drivers/pinctrl/pinctrl-zynq.c;drivers/power/reset/axxia-reset.c;drivers/power/reset/brcmstb-reboot.c;drivers/regulator/pbias-regulator.c;drivers/reset/reset-zynq.c;drivers/staging/media/omap4iss/iss.c;drivers/tty/serial/clps711x.c
+combined-rev4-plus	/tee		okay	samsung,exynos-tee	drivers/gud/gud-exynos7872/MobiCoreDriver/main.c;drivers/gud/gud-exynos7885/MobiCoreDriver/main.c;drivers/gud/gud-exynos8890/MobiCoreDriver/main.c;drivers/gud/gud-exynos8895/MobiCoreDriver/main.c
+combined-rev4-plus	/teegris		okay	samsung,teegris	drivers/misc/tzdev/3.0/tzdev.c
+combined-rev4-plus	/timer		okay	arm,armv8-timer	drivers/clocksource/arm_arch_timer.c
+combined-rev4-plus	/tsp_avdd		okay	regulator-fixed	drivers/regulator/fixed.c
+combined-rev4-plus	/tsp_dvdd		okay	regulator-fixed	drivers/regulator/fixed.c
+combined-rev4-plus	/uart@13800000	disabled	disabled	samsung,exynos-uart	drivers/tty/serial/samsung.c
+combined-rev4-plus	/uart@13810000	okay	okay	samsung,exynos-uart	drivers/tty/serial/samsung.c
+combined-rev4-plus	/uart@13820000	okay	okay	samsung,exynos-uart	drivers/tty/serial/samsung.c
+combined-rev4-plus	/uart@13920000	disabled	disabled	samsung,exynos-uart	drivers/tty/serial/samsung.c
+combined-rev4-plus	/uart@13940000	disabled	disabled	samsung,exynos-uart	drivers/tty/serial/samsung.c
+combined-rev4-plus	/uart@13980000	disabled	disabled	samsung,exynos-uart	drivers/tty/serial/samsung.c
+combined-rev4-plus	/usb@13600000	okay	okay	samsung,exynos-dwusb	drivers/usb/dwc3/dwc3-exynos.c
+combined-rev4-plus	/usb@13600000/dwc3		okay	synopsys,dwc3	drivers/usb/dwc3/core.c
+combined-rev4-plus	/usb_notifier		okay	samsung,usb-notifier	drivers/ccic/ccic_sysfs.c;drivers/usb/notify/usb_notifier.c
+combined-rev4-plus	/usi@10032000	okay	okay	samsung,exynos-usi	drivers/soc/samsung/usi.c
+combined-rev4-plus	/usi@10032004	okay	okay	samsung,exynos-usi	drivers/soc/samsung/usi.c
+combined-rev4-plus	/usi@10032008	okay	okay	samsung,exynos-usi	drivers/soc/samsung/usi.c
+combined-rev4-plus	/usim_det		okay	samsung,exynos-usim-detect	drivers/misc/usim_det/usim_detect.c
+combined-rev4-plus	/watchdog@10060000		okay	samsung,exynos8-wdt	drivers/watchdog/s3c2410_wdt.c

@@ -1,0 +1,66 @@
+diff --git a/service-t/native/libs/libnetworkstats/BpfNetworkStats.cpp b/service-t/native/libs/libnetworkstats/BpfNetworkStats.cpp
+index 9ebef4d..89fff3c 100644
+--- a/service-t/native/libs/libnetworkstats/BpfNetworkStats.cpp
++++ b/service-t/native/libs/libnetworkstats/BpfNetworkStats.cpp
+@@ -14,9 +14,13 @@
+  * limitations under the License.
+  */
+ 
++#include <errno.h>
+ #include <inttypes.h>
++#include <linux/bpf.h>
+ #include <net/if.h>
+ #include <string.h>
++#include <sys/syscall.h>
++#include <unistd.h>
+ #include <unordered_set>
+ 
+ #include <utils/Log.h>
+@@ -44,6 +48,15 @@ using base::Result;
+ // from the config value.
+ static constexpr char const* STATS_MAP_PATH[] = {STATS_MAP_B_PATH, STATS_MAP_A_PATH};
+ 
++// Kernels without the bpf() system call (CONFIG_BPF_SYSCALL unset) have none of
++// these maps, and the BpfMap constructors abort when a map is missing. Report no
++// eBPF statistics there instead.
++static bool kernelHasBpf() {
++    static const bool hasBpf =
++            !(syscall(__NR_bpf, BPF_MAP_CREATE, nullptr, 0) < 0 && errno == ENOSYS);
++    return hasBpf;
++}
++
+ int bpfGetUidStatsInternal(uid_t uid, Stats* stats,
+                            const BpfMap<uint32_t, StatsValue>& appUidStatsMap) {
+     auto statsEntry = appUidStatsMap.readValue(uid);
+@@ -58,6 +71,7 @@ int bpfGetUidStatsInternal(uid_t uid, Stats* stats,
+ }
+ 
+ int bpfGetUidStats(uid_t uid, Stats* stats) {
++    if (!kernelHasBpf()) return -ENOSYS;
+     BpfMapRO<uint32_t, StatsValue> appUidStatsMap(APP_UID_STATS_MAP_PATH);
+ 
+     if (!appUidStatsMap.isValid()) {
+@@ -100,6 +114,7 @@ int bpfGetIfaceStatsInternal(const char* iface, Stats* stats,
+ }
+ 
+ int bpfGetIfaceStats(const char* iface, Stats* stats) {
++    if (!kernelHasBpf()) return -ENOSYS;
+     BpfMapRO<uint32_t, StatsValue> ifaceStatsMap(IFACE_STATS_MAP_PATH);
+     int ret;
+     if (!ifaceStatsMap.isValid()) {
+@@ -186,6 +201,7 @@ int parseBpfNetworkStatsDetailInternal(std::vector<stats_line>* lines,
+ int parseBpfNetworkStatsDetail(std::vector<stats_line>* lines,
+                                const std::vector<std::string>& limitIfaces, int limitTag,
+                                int limitUid) {
++    if (!kernelHasBpf()) return 0;
+     BpfMapRO<uint32_t, IfaceValue> ifaceIndexNameMap(IFACE_INDEX_NAME_MAP_PATH);
+     if (!ifaceIndexNameMap.isValid()) {
+         int ret = -errno;
+@@ -262,6 +278,7 @@ int parseBpfNetworkStatsDevInternal(std::vector<stats_line>* lines,
+ }
+ 
+ int parseBpfNetworkStatsDev(std::vector<stats_line>* lines) {
++    if (!kernelHasBpf()) return 0;
+     int ret = 0;
+     BpfMapRO<uint32_t, IfaceValue> ifaceIndexNameMap(IFACE_INDEX_NAME_MAP_PATH);
+     if (!ifaceIndexNameMap.isValid()) {

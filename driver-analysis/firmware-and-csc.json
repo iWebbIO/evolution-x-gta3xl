@@ -1,0 +1,193 @@
+{
+  "firmware_archive_sha256": "30d0c7409ca0d3b0912af4592c7aa0e2f898b6187385a1d99b27b843846f0f1b",
+  "tar_entries_and_sizes": {
+    "BL": {
+      "sboot.bin.lz4": 1179395,
+      "param.bin.lz4": 1651920,
+      "cm.bin.lz4": 305851,
+      "vbmeta.img.lz4": 3283
+    },
+    "AP": {
+      "boot.img.lz4": 16004351,
+      "recovery.img.lz4": 27319637,
+      "dt.img.lz4": 65960,
+      "dtbo.img.lz4": 94854,
+      "system.img.lz4": 2048690222,
+      "vendor.img.lz4": 129950782,
+      "userdata.img.lz4": 1114615211,
+      "vbmeta.img.lz4": 3283,
+      "meta-data": 0,
+      "meta-data/fota.zip": 367032551
+    },
+    "CP": {
+      "modem.bin.lz4": 21802194,
+      "modem_debug.bin.lz4": 3241303
+    },
+    "HOME_CSC": {
+      "cache.img.lz4": 1511,
+      "product.img.lz4": 160219195,
+      "meta-data": 0,
+      "meta-data/download-list.txt": 136
+    },
+    "CSC": {
+      "GTA3XL_EUR_OPEN.pit": 5572,
+      "cache.img.lz4": 1538,
+      "omr.img.lz4": 1235,
+      "product.img.lz4": 160219195,
+      "meta-data": 0,
+      "meta-data/fota.zip": 7912
+    }
+  },
+  "selected_compressed_artifact_sha256": {
+    "CSC-GTA3XL_EUR_OPEN.pit": "e1e5272059624501e14db09c92eb988a6b71c0841a069a173547391d3de97153",
+    "CSC-product.img.lz4": "a4f303a4eb89b4caa4b01852dd5162944d1aa28535d9bab861b7b323a927f766",
+    "HOME_CSC-product.img.lz4": "a4f303a4eb89b4caa4b01852dd5162944d1aa28535d9bab861b7b323a927f766",
+    "CP-modem.bin.lz4": "f188492e8d782d28fe24abc6f6428f6dc4cff1e5e1cde4e5374d246c6be08838",
+    "CP-modem_debug.bin.lz4": "87c3ff8ebbc2d03dded083ced1b0efe14eda9e55bcb9fa9a0ab6e1cc9cc1c3de"
+  },
+  "product_csc_version": "T515OJM8CVC1",
+  "product_default_sales_code": "MID",
+  "omc_sales_codes": [
+    "ACR",
+    "AFG",
+    "AFR",
+    "BTC",
+    "DKR",
+    "ECT",
+    "EGY",
+    "ILO",
+    "KSA",
+    "LYS",
+    "MID",
+    "MWD",
+    "PAK",
+    "THR",
+    "TUN",
+    "XFA",
+    "XFV",
+    "XSG"
+  ],
+  "mid_profile": {
+    "Country": "Iraq",
+    "CountryISO": "IQ",
+    "Region": "MEA",
+    "SalesCode": "MID",
+    "CSCEdition": "ED0004"
+  },
+  "mid_networks_in_stock_profile": [
+    {
+      "mccmnc": "41840",
+      "name": "Korek"
+    },
+    {
+      "mccmnc": "41601",
+      "name": "Zain JO"
+    },
+    {
+      "mccmnc": "41603",
+      "name": "Umniah"
+    },
+    {
+      "mccmnc": "41677",
+      "name": "Orange JO"
+    },
+    {
+      "mccmnc": "41501",
+      "name": "Alfa"
+    },
+    {
+      "mccmnc": "41503",
+      "name": "Touch"
+    },
+    {
+      "mccmnc": "42505",
+      "name": "Jawwal"
+    },
+    {
+      "mccmnc": "42506",
+      "name": "Ooredoo"
+    }
+  ],
+  "mid_csc_paths": {
+    "/omc/MID/conf": [
+      {
+        "name": "cscfeature.xml",
+        "size": 645
+      },
+      {
+        "name": "cscfeature_network.xml",
+        "size": 413
+      },
+      {
+        "name": "customer.xml",
+        "size": 10075
+      },
+      {
+        "name": "imsupdate.json",
+        "size": 488
+      },
+      {
+        "name": "omc.info",
+        "size": 1464
+      }
+    ],
+    "/omc/MID/etc": [
+      {
+        "name": "CP_OMC_AUDIO_SLSI.bin",
+        "size": 518956
+      },
+      {
+        "name": "MID_keystrings.dat",
+        "size": 16640
+      },
+      {
+        "name": "byoddeletepackagenames.txt",
+        "size": 22
+      },
+      {
+        "name": "contents.db",
+        "size": 18432
+      },
+      {
+        "name": "default_application_order.xml",
+        "size": 6897
+      },
+      {
+        "name": "default_workspace.xml",
+        "size": 7144
+      },
+      {
+        "name": "default_workspace_homeonly.xml",
+        "size": 7995
+      },
+      {
+        "name": "enforcedeletepackage.txt",
+        "size": 20
+      },
+      {
+        "name": "enforceskippingpackages.txt",
+        "size": 2693
+      },
+      {
+        "name": "hidden_apks_list.txt",
+        "size": 0
+      },
+      {
+        "name": "permissions",
+        "size": null
+      },
+      {
+        "name": "sales_code.dat",
+        "size": 4
+      },
+      {
+        "name": "spotify.preload",
+        "size": 62
+      },
+      {
+        "name": "sysconfig",
+        "size": null
+      }
+    ]
+  }
+}

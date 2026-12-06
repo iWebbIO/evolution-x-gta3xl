@@ -1,0 +1,97 @@
+diff --git a/server/BandwidthController.cpp b/server/BandwidthController.cpp
+index 8dba75a..c172612 100644
+--- a/server/BandwidthController.cpp
++++ b/server/BandwidthController.cpp
+@@ -28,6 +28,7 @@
+ #include <stdio.h>
+ #include <stdlib.h>
+ #include <string.h>
++#include <algorithm>
+ #include <string>
+ #include <vector>
+ 
+@@ -36,9 +37,12 @@
+ 
+ #include <sys/socket.h>
+ #include <sys/stat.h>
++#include <sys/syscall.h>
+ #include <sys/types.h>
+ #include <sys/wait.h>
++#include <unistd.h>
+ 
++#include <linux/bpf.h>
+ #include <linux/netlink.h>
+ #include <linux/rtnetlink.h>
+ #include <linux/pkt_sched.h>
+@@ -255,6 +259,17 @@ std::vector<std::string> getBasicAccountingCommands() {
+             ("-A bw_mangle_POSTROUTING -m bpf --object-pinned " XT_BPF_EGRESS_PROG_PATH),
+             COMMIT_AND_CLOSE};
+     // clang-format on
++
++    // Kernels without the bpf() system call have neither the pinned programs nor
++    // the xt_bpf match. Leave those rules out there; the rest still applies.
++    if (syscall(__NR_bpf, BPF_MAP_CREATE, nullptr, 0) < 0 && errno == ENOSYS) {
++        auto& commands = ipt_basic_accounting_commands;
++        commands.erase(std::remove_if(commands.begin(), commands.end(),
++                                      [](const std::string& command) {
++                                          return command.find(" -m bpf ") != std::string::npos;
++                                      }),
++                       commands.end());
++    }
+     return ipt_basic_accounting_commands;
+ }
+ 
+diff --git a/server/main.cpp b/server/main.cpp
+index 0e81d4e..5909638 100644
+--- a/server/main.cpp
++++ b/server/main.cpp
+@@ -17,13 +17,16 @@
+ #include <dirent.h>
+ #include <errno.h>
+ #include <fcntl.h>
++#include <linux/bpf.h>
+ #include <signal.h>
+ #include <stdio.h>
+ #include <stdlib.h>
+ #include <string.h>
+ #include <sys/stat.h>
++#include <sys/syscall.h>
+ #include <sys/types.h>
+ #include <sys/wait.h>
++#include <unistd.h>
+ #include <chrono>
+ #include <cinttypes>
+ #include <mutex>
+@@ -126,17 +129,23 @@ int main() {
+         gLog.info("setCloseOnExec(%s)", sock);
+     }
+ 
+-    std::string cg2_path;
+-    if (!CgroupGetControllerPath(CGROUPV2_CONTROLLER_NAME, &cg2_path)) {
+-        ALOGE("Failed to find cgroup v2 root %s", strerror(errno));
+-        exit(1);
+-    }
++    // Kernels without the bpf() system call (CONFIG_BPF_SYSCALL unset) cannot tag
++    // sockets with eBPF. Run without it there, as Android did before 12.
++    if (syscall(__NR_bpf, BPF_MAP_CREATE, nullptr, 0) < 0 && errno == ENOSYS) {
++        ALOGW("Kernel has no bpf() system call; running without eBPF socket tagging");
++    } else {
++        std::string cg2_path;
++        if (!CgroupGetControllerPath(CGROUPV2_CONTROLLER_NAME, &cg2_path)) {
++            ALOGE("Failed to find cgroup v2 root %s", strerror(errno));
++            exit(1);
++        }
+ 
+-    if (libnetd_updatable_init(cg2_path.c_str())) {
+-        ALOGE("libnetd_updatable_init failed");
+-        exit(1);
++        if (libnetd_updatable_init(cg2_path.c_str())) {
++            ALOGE("libnetd_updatable_init failed");
++            exit(1);
++        }
++        gLog.info("libnetd_updatable_init success");
+     }
+-    gLog.info("libnetd_updatable_init success");
+ 
+     NetlinkManager *nm = NetlinkManager::Instance();
+     if (nm == nullptr) {

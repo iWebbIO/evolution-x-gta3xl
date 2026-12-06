@@ -1,0 +1,743 @@
+config_symbol	stock_selection	explicit_community_defconfig	community_kconfig_definition
+CONFIG_ACPM_DVFS	y		drivers/soc/samsung/Kconfig
+CONFIG_ALLOW_DEV_COREDUMP	y		drivers/base/Kconfig
+CONFIG_ANDROID	y	y	drivers/android/Kconfig
+CONFIG_ANDROID_BINDER_IPC	y	y	drivers/android/Kconfig
+CONFIG_ANDROID_INTF_ALARM_DEV	y	y	drivers/staging/android/Kconfig
+CONFIG_ANDROID_LOW_MEMORY_KILLER	y	y	drivers/staging/android/Kconfig
+CONFIG_ANDROID_LOW_MEMORY_KILLER_AUTODETECT_OOM_ADJ_VALUES	y		drivers/staging/android/Kconfig
+CONFIG_ANDROID_TIMED_GPIO	y	y	drivers/staging/android/Kconfig
+CONFIG_ANDROID_TIMED_OUTPUT	y		drivers/staging/android/Kconfig
+CONFIG_ARCH_WANT_OPTIONAL_GPIOLIB	y		drivers/gpio/Kconfig
+CONFIG_ARGOS	y	y	drivers/staging/samsung/Kconfig
+CONFIG_ARM64_EXYNOS_CPUIDLE	y	y	drivers/cpuidle/Kconfig.arm
+CONFIG_ARM_AMBA	y		drivers/amba/Kconfig
+CONFIG_ARM_ARCH_TIMER	y		drivers/clocksource/Kconfig
+CONFIG_ARM_ARCH_TIMER_EVTSTREAM	y		drivers/clocksource/Kconfig
+CONFIG_ARM_EXYNOS7885_BUS_DEVFREQ	y		drivers/devfreq/Kconfig
+CONFIG_ARM_EXYNOS_ACME	y	y	drivers/cpufreq/Kconfig.arm
+CONFIG_ARM_EXYNOS_DEVFREQ	y	y	drivers/devfreq/Kconfig
+CONFIG_ARM_EXYNOS_DEVFREQ_DEBUG	y	y	drivers/devfreq/Kconfig
+CONFIG_ARM_EXYNOS_UFC	y	y	drivers/cpufreq/Kconfig.arm
+CONFIG_ARM_GIC	y		drivers/irqchip/Kconfig
+CONFIG_ARM_GIC_V3	y		drivers/irqchip/Kconfig
+CONFIG_ARM_PMU	y		drivers/perf/Kconfig
+CONFIG_ARM_PSCI_FW	y		drivers/firmware/Kconfig
+CONFIG_ASHMEM	y	y	drivers/staging/android/Kconfig
+CONFIG_BACKLIGHT_CLASS_DEVICE	y	y	drivers/video/backlight/Kconfig
+CONFIG_BACKLIGHT_LCD_SUPPORT	y	y	drivers/video/backlight/Kconfig
+CONFIG_BATTERY_AGE_FORECAST	y	y	drivers/battery/Kconfig;drivers/battery_v2/Kconfig
+CONFIG_BATTERY_CISD	y	y	drivers/battery_v2/Kconfig
+CONFIG_BATTERY_NOTIFIER	y	y	drivers/battery/Kconfig;drivers/battery_v2/Kconfig
+CONFIG_BATTERY_SAMSUNG	y	y	drivers/battery/Kconfig;drivers/battery_v2/Kconfig
+CONFIG_BATTERY_SAMSUNG_V2	y	y	drivers/battery_v2/Kconfig
+CONFIG_BATTERY_SWELLING	y	y	drivers/battery/Kconfig;drivers/battery_v2/Kconfig
+CONFIG_BCMA_POSSIBLE	y		drivers/bcma/Kconfig
+CONFIG_BLK_DEV	y		drivers/block/Kconfig
+CONFIG_BLK_DEV_DM	y	y	drivers/md/Kconfig
+CONFIG_BLK_DEV_DM_BUILTIN	y		drivers/md/Kconfig
+CONFIG_BLK_DEV_LOOP	y	y	drivers/block/Kconfig
+CONFIG_BLK_DEV_RAM	y	y	drivers/block/Kconfig
+CONFIG_BLK_DEV_SD	y	y	drivers/scsi/Kconfig
+CONFIG_CALC_TIME_TO_FULL	y	y	drivers/battery/Kconfig;drivers/battery_v2/Kconfig
+CONFIG_CAL_IF	y	y	drivers/soc/samsung/Kconfig
+CONFIG_CAMERA_ACT_DW9808_OBJ	y	y	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/actuator/Kconfig;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/actuator/Kconfig
+CONFIG_CAMERA_ACT_SELECT	y		drivers/media/platform/exynos/fimc-is2/sensor/module_framework/actuator/Kconfig;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/actuator/Kconfig
+CONFIG_CAMERA_ATS_V03	y	y	drivers/media/platform/exynos/fimc-is2/vendor/mcd_v2/Kconfig
+CONFIG_CAMERA_CIS_4HA_OBJ	y	y	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/cis/Kconfig;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/cis/Kconfig
+CONFIG_CAMERA_CIS_5E9_OBJ	y	y	drivers/media/platform/exynos/fimc-is2/sensor/module_framework/cis/Kconfig;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/cis/Kconfig
+CONFIG_CAMERA_CIS_SELECT	y		drivers/media/platform/exynos/fimc-is2/sensor/module_framework/cis/Kconfig;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/cis/Kconfig
+CONFIG_CAMERA_FLASH_SELECT	y		drivers/media/platform/exynos/fimc-is2/sensor/module_framework/flash/Kconfig;drivers/media/platform/exynos/fimc-legacy/sensor/module_framework/flash/Kconfig
+CONFIG_CAMERA_MC_SCALER_VER2_USE	y		drivers/media/platform/exynos/fimc-is2/hardware/Kconfig;drivers/media/platform/exynos/fimc-legacy/hardware/Kconfig
+CONFIG_CAMERA_TDNR_VER2_USE	y		drivers/media/platform/exynos/fimc-is2/hardware/Kconfig;drivers/media/platform/exynos/fimc-legacy/hardware/Kconfig
+CONFIG_CCIC_ALTERNATE_MODE	y	y	drivers/ccic/Kconfig
+CONFIG_CCIC_LPM_ENABLE	y	y	drivers/ccic/Kconfig
+CONFIG_CCIC_NOTIFIER	y	y	drivers/ccic/Kconfig
+CONFIG_CCIC_S2MM005	y	y	drivers/ccic/Kconfig
+CONFIG_CHARGER_S2MU005	y	y	drivers/battery_v2/Kconfig
+CONFIG_CLKDEV_LOOKUP	y		drivers/clk/Kconfig
+CONFIG_CLKSRC_EXYNOS_MCT	y		drivers/clocksource/Kconfig
+CONFIG_CLKSRC_OF	y		drivers/clocksource/Kconfig
+CONFIG_CLKSRC_PROBE	y		drivers/clocksource/Kconfig
+CONFIG_CMA_SIZE_SEL_MBYTES	y		drivers/base/Kconfig
+CONFIG_CMUCAL	y		drivers/soc/samsung/Kconfig
+CONFIG_CMUCAL_DEBUG	y	y	drivers/soc/samsung/Kconfig
+CONFIG_CMUCAL_QCH_IGNORE_SUPPORT	y	y	drivers/soc/samsung/Kconfig
+CONFIG_COMMON_CLK	y		drivers/clk/Kconfig
+CONFIG_COMMON_CLK_SAMSUNG	y		drivers/clk/samsung/Kconfig
+CONFIG_COMMON_CLK_XGENE	y		drivers/clk/Kconfig
+CONFIG_COMPOSITE_CLK_SAMSUNG	y		drivers/clk/samsung/Kconfig
+CONFIG_CPU_FREQ	y	y	drivers/cpufreq/Kconfig
+CONFIG_CPU_FREQ_DEFAULT_GOV_INTERACTIVE	y	y	drivers/cpufreq/Kconfig
+CONFIG_CPU_FREQ_GOV_INTERACTIVE	y		drivers/cpufreq/Kconfig
+CONFIG_CPU_FREQ_GOV_PERFORMANCE	y	y	drivers/cpufreq/Kconfig
+CONFIG_CPU_FREQ_GOV_USERSPACE	y	y	drivers/cpufreq/Kconfig
+CONFIG_CPU_FREQ_STAT	y		drivers/cpufreq/Kconfig
+CONFIG_CPU_FREQ_TIMES	y		drivers/cpufreq/Kconfig
+CONFIG_CPU_IDLE	y	y	drivers/cpuidle/Kconfig
+CONFIG_CPU_IDLE_GOV_LADDER	y		drivers/cpuidle/Kconfig
+CONFIG_CPU_IDLE_GOV_MENU	y		drivers/cpuidle/Kconfig
+CONFIG_CPU_IDLE_MULTIPLE_DRIVERS	y		drivers/cpuidle/Kconfig
+CONFIG_CPU_THERMAL	y	y	drivers/thermal/Kconfig
+CONFIG_CP_ETDAC_OTP_WA	y		drivers/misc/modem_v1/Kconfig
+CONFIG_CP_PMUCAL	y	y	drivers/soc/samsung/Kconfig
+CONFIG_CP_RAM_LOGGING	y		drivers/misc/modem_v1/Kconfig
+CONFIG_CP_SECURE_BOOT	y		drivers/misc/modem_if/Kconfig;drivers/misc/modem_v1/Kconfig
+CONFIG_CP_UART_NOTI	y	y	drivers/misc/modem_v1/Kconfig
+CONFIG_CRYPTO_HW	y		drivers/crypto/Kconfig
+CONFIG_CSIS_V5_0	y		drivers/media/platform/exynos/fimc-is2/sensor/csi2/Kconfig;drivers/media/platform/exynos/fimc-legacy/sensor/csi2/Kconfig
+CONFIG_DECON_EVENT_LOG	y		drivers/video/fbdev/exynos/decon_8890/Kconfig;drivers/video/fbdev/exynos/dpu/Kconfig;drivers/video/fbdev/exynos/dpu_7872/Kconfig;drivers/video/fbdev/exynos/dpu_7885/Kconfig
+CONFIG_DEVFREQ_GOV_SIMPLE_INTERACTIVE	y		drivers/devfreq/Kconfig
+CONFIG_DEVTMPFS	y	y	drivers/base/Kconfig
+CONFIG_DMADEVICES	y		drivers/dma/Kconfig
+CONFIG_DMA_CMA	y		drivers/base/Kconfig
+CONFIG_DMA_ENGINE	y		drivers/dma/Kconfig
+CONFIG_DMA_OF	y		drivers/dma/Kconfig
+CONFIG_DMA_SHARED_BUFFER	y		drivers/base/Kconfig
+CONFIG_DM_ANDROID_VERITY_AT_MOST_ONCE_DEFAULT_ENABLED	y	y	drivers/md/Kconfig
+CONFIG_DM_BUFIO	y		drivers/md/Kconfig
+CONFIG_DM_CRYPT	y	y	drivers/md/Kconfig
+CONFIG_DM_UEVENT	y	y	drivers/md/Kconfig
+CONFIG_DM_VERITY	y	y	drivers/md/Kconfig
+CONFIG_DM_VERITY_FEC	y	y	drivers/md/Kconfig
+CONFIG_DPU_20	y		drivers/video/fbdev/exynos/dpu_7885/Kconfig
+CONFIG_DRAGONRISE_FF	y	y	drivers/hid/Kconfig
+CONFIG_DTC	y		drivers/of/Kconfig
+CONFIG_DT_IDLE_STATES	y		drivers/cpuidle/Kconfig
+CONFIG_ECT	y	y	drivers/soc/samsung/Kconfig
+CONFIG_ECT_DUMP	y	y	drivers/soc/samsung/Kconfig
+CONFIG_EDAC_SUPPORT	y		drivers/edac/Kconfig
+CONFIG_ETHERNET	y		drivers/net/ethernet/Kconfig
+CONFIG_EXYNOS7885_ACPM	y		drivers/soc/samsung/acpm/Kconfig
+CONFIG_EXYNOS7885_BTS	y		drivers/bts/Kconfig
+CONFIG_EXYNOS_ACPM	y	y	drivers/soc/samsung/acpm/Kconfig
+CONFIG_EXYNOS_ADC	y	y	drivers/iio/adc/Kconfig
+CONFIG_EXYNOS_BTS	y		drivers/bts/Kconfig
+CONFIG_EXYNOS_CHIPID	y	y	drivers/soc/samsung/Kconfig
+CONFIG_EXYNOS_CONTENT_PATH_PROTECTION	y		drivers/soc/samsung/Kconfig
+CONFIG_EXYNOS_DECON_7885	y		drivers/video/fbdev/exynos/dpu_7885/Kconfig
+CONFIG_EXYNOS_DECON_FB	y		drivers/video/fbdev/exynos/decon_8890/Kconfig;drivers/video/fbdev/exynos/dpu/Kconfig;drivers/video/fbdev/exynos/dpu_7872/Kconfig;drivers/video/fbdev/exynos/dpu_7885/Kconfig
+CONFIG_EXYNOS_DECON_LCD	y	y	drivers/video/fbdev/exynos/decon_8890/panels/Kconfig;drivers/video/fbdev/exynos/dpu/panels/Kconfig;drivers/video/fbdev/exynos/dpu_7872/panels/Kconfig;drivers/video/fbdev/exynos/dpu_7885/panels/Kconfig
+CONFIG_EXYNOS_DECON_LCD_HX8279D_GTA3XLLTE	y	y	drivers/video/fbdev/exynos/dpu_7885/panels/Kconfig
+CONFIG_EXYNOS_DEVICE_MIPI_CSIS_VER3	y		drivers/media/platform/exynos/fimc-is2/sensor/Kconfig;drivers/media/platform/exynos/fimc-legacy/sensor/Kconfig
+CONFIG_EXYNOS_DPP	y		drivers/video/fbdev/exynos/dpu/Kconfig;drivers/video/fbdev/exynos/dpu_7872/Kconfig;drivers/video/fbdev/exynos/dpu_7885/Kconfig
+CONFIG_EXYNOS_DVFS_MANAGER	y	y	drivers/soc/samsung/Kconfig
+CONFIG_EXYNOS_FIMC_IS	y		drivers/media/platform/exynos/fimc-is2/ischain/Kconfig;drivers/media/platform/exynos/fimc-legacy/ischain/Kconfig
+CONFIG_EXYNOS_FMP	y	y	drivers/crypto/fmp/Kconfig
+CONFIG_EXYNOS_IOMMU	y	y	drivers/iommu/Kconfig
+CONFIG_EXYNOS_IOVMM	y		drivers/iommu/Kconfig
+CONFIG_EXYNOS_ITMON	y		drivers/trace/Kconfig
+CONFIG_EXYNOS_KERNEL_PROTECTION	y		drivers/soc/samsung/Kconfig
+CONFIG_EXYNOS_MEDIA_DEVICE	y		drivers/media/platform/exynos/mdev/Kconfig
+CONFIG_EXYNOS_MFC_V11	y		drivers/media/platform/exynos/mfc/Kconfig
+CONFIG_EXYNOS_MIPI_DSI	y	y	drivers/video/fbdev/exynos/Kconfig;drivers/video/fbdev/exynos/decon_8890/Kconfig
+CONFIG_EXYNOS_MIPI_DSIM	y		drivers/video/fbdev/exynos/dpu/Kconfig;drivers/video/fbdev/exynos/dpu_7872/Kconfig;drivers/video/fbdev/exynos/dpu_7885/Kconfig
+CONFIG_EXYNOS_PD	y	y	drivers/soc/samsung/Kconfig
+CONFIG_EXYNOS_PMU	y	y	drivers/soc/samsung/Kconfig
+CONFIG_EXYNOS_REBOOT	y	y	drivers/soc/samsung/Kconfig
+CONFIG_EXYNOS_RGT	y	y	drivers/soc/samsung/Kconfig
+CONFIG_EXYNOS_SDM	y		drivers/soc/samsung/Kconfig
+CONFIG_EXYNOS_SECURE_LOG	y		drivers/soc/samsung/Kconfig
+CONFIG_EXYNOS_SMU	y	y	drivers/crypto/fmp/Kconfig
+CONFIG_EXYNOS_SNAPSHOT	y		drivers/trace/Kconfig
+CONFIG_EXYNOS_SNAPSHOT_CRASH_KEY	y		drivers/trace/Kconfig
+CONFIG_EXYNOS_SNAPSHOT_MINIMIZED_MODE	y	y	drivers/trace/Kconfig
+CONFIG_EXYNOS_SNAPSHOT_PANIC_REBOOT	y		drivers/trace/Kconfig
+CONFIG_EXYNOS_SNAPSHOT_PSTORE	y		drivers/trace/Kconfig
+CONFIG_EXYNOS_SNAPSHOT_WATCHDOG_RESET	y		drivers/trace/Kconfig
+CONFIG_EXYNOS_SPEEDY	y		drivers/i2c/busses/Kconfig
+CONFIG_EXYNOS_SUPPORT_FB_HANDOVER	y		drivers/video/fbdev/exynos/dpu_7885/Kconfig
+CONFIG_EXYNOS_THERMAL	y	y	drivers/thermal/samsung/Kconfig
+CONFIG_EXYNOS_VIDEO	y	y	drivers/video/fbdev/exynos/Kconfig
+CONFIG_EXYNOS_ZEBU_EMUL_DISP	y		drivers/video/fbdev/exynos/dpu/Kconfig;drivers/video/fbdev/exynos/dpu_7872/Kconfig;drivers/video/fbdev/exynos/dpu_7885/Kconfig
+CONFIG_EXYRNG_FAIL_POLICY_RESET	y		drivers/char/hw_random/Kconfig
+CONFIG_EXYRNG_FIPS_COMPLIANCE	y		drivers/char/hw_random/Kconfig
+CONFIG_EXYRNG_USE_CRYPTOMANAGER	y	y	drivers/char/hw_random/Kconfig
+CONFIG_FB	y	y	drivers/video/fbdev/Kconfig
+CONFIG_FB_CFB_COPYAREA	y		drivers/video/fbdev/Kconfig
+CONFIG_FB_CFB_FILLRECT	y		drivers/video/fbdev/Kconfig
+CONFIG_FB_CFB_IMAGEBLIT	y		drivers/video/fbdev/Kconfig
+CONFIG_FB_CMDLINE	y		drivers/video/fbdev/Kconfig
+CONFIG_FB_SIMPLE	y	y	drivers/video/fbdev/Kconfig
+CONFIG_FG_FULLCAP_FROM_BATTERY	y	y	drivers/battery_v2/Kconfig
+CONFIG_FIMC_IS_DDK_DATA_LOAD	y	y	drivers/media/platform/exynos/fimc-is2/vendor/mcd_v2/Kconfig
+CONFIG_FIMC_IS_V6_20_0	y		drivers/media/platform/exynos/fimc-is2/ischain/fimc-is-v6_20_0/Kconfig
+CONFIG_FIRMWARE_IN_KERNEL	y		drivers/base/Kconfig
+CONFIG_FIVE_TEE_DRIVER	y		drivers/security/samsung/five_tee_driver/Kconfig
+CONFIG_FIVE_USE_TRUSTONIC	y		drivers/security/samsung/five_tee_driver/Kconfig
+CONFIG_FUELGAUGE_S2MU005	y	y	drivers/battery_v2/Kconfig
+CONFIG_FW_LOADER	y		drivers/base/Kconfig
+CONFIG_FW_LOADER_USER_HELPER	y		drivers/base/Kconfig
+CONFIG_FW_LOADER_USER_HELPER_FALLBACK	y	y	drivers/base/Kconfig
+CONFIG_GATOR	m	y	drivers/gator/Kconfig
+CONFIG_GENERIC_CPU_AUTOPROBE	y		drivers/base/Kconfig
+CONFIG_GENERIC_PHY	y		drivers/phy/Kconfig
+CONFIG_GNSS_SHMEM_IF	y	y	drivers/misc/gnss_if/Kconfig
+CONFIG_GPIOLIB	y	y	drivers/gpio/Kconfig
+CONFIG_GPIO_DEVRES	y		drivers/gpio/Kconfig
+CONFIG_GPU_THERMAL	y	y	drivers/thermal/Kconfig
+CONFIG_GREENASIA_FF	y	y	drivers/hid/Kconfig
+CONFIG_HAVE_ARM_SMCCC	y		drivers/firmware/Kconfig
+CONFIG_HAVE_CLK_PREPARE	y		drivers/clk/Kconfig
+CONFIG_HAVE_PATA_PLATFORM	y		drivers/ata/Kconfig
+CONFIG_HAVE_S3C2410_I2C	y		drivers/i2c/busses/Kconfig
+CONFIG_HAVE_S3C2410_WATCHDOG	y		drivers/watchdog/Kconfig
+CONFIG_HAVE_S3C_RTC	y		drivers/rtc/Kconfig
+CONFIG_HICCUP_CHARGER	y	y	drivers/muic/Kconfig
+CONFIG_HID	y		drivers/hid/Kconfig
+CONFIG_HIDRAW	y	y	drivers/hid/Kconfig
+CONFIG_HID_A4TECH	y	y	drivers/hid/Kconfig
+CONFIG_HID_ACRUX	y	y	drivers/hid/Kconfig
+CONFIG_HID_ACRUX_FF	y	y	drivers/hid/Kconfig
+CONFIG_HID_APPLE	y	y	drivers/hid/Kconfig
+CONFIG_HID_BELKIN	y	y	drivers/hid/Kconfig
+CONFIG_HID_CHERRY	y	y	drivers/hid/Kconfig
+CONFIG_HID_CHICONY	y	y	drivers/hid/Kconfig
+CONFIG_HID_CYPRESS	y	y	drivers/hid/Kconfig
+CONFIG_HID_DRAGONRISE	y	y	drivers/hid/Kconfig
+CONFIG_HID_ELECOM	y	y	drivers/hid/Kconfig
+CONFIG_HID_EMS_FF	y	y	drivers/hid/Kconfig
+CONFIG_HID_EZKEY	y	y	drivers/hid/Kconfig
+CONFIG_HID_GENERIC	y		drivers/hid/Kconfig
+CONFIG_HID_GREENASIA	y	y	drivers/hid/Kconfig
+CONFIG_HID_GYRATION	y	y	drivers/hid/Kconfig
+CONFIG_HID_HOLTEK	y	y	drivers/hid/Kconfig
+CONFIG_HID_KENSINGTON	y	y	drivers/hid/Kconfig
+CONFIG_HID_KEYTOUCH	y	y	drivers/hid/Kconfig
+CONFIG_HID_KYE	y	y	drivers/hid/Kconfig
+CONFIG_HID_LCPOWER	y	y	drivers/hid/Kconfig
+CONFIG_HID_LOGITECH	y	y	drivers/hid/Kconfig
+CONFIG_HID_LOGITECH_DJ	y	y	drivers/hid/Kconfig
+CONFIG_HID_LOGITECH_HIDPP	y		drivers/hid/Kconfig
+CONFIG_HID_MADCATZ	y	y	drivers/hid/Kconfig
+CONFIG_HID_MAGICMOUSE	y	y	drivers/hid/Kconfig
+CONFIG_HID_MICROSOFT	y	y	drivers/hid/Kconfig
+CONFIG_HID_MONTEREY	y	y	drivers/hid/Kconfig
+CONFIG_HID_MULTITOUCH	y	y	drivers/hid/Kconfig
+CONFIG_HID_NINTENDO	y	y	drivers/hid/Kconfig
+CONFIG_HID_NTRIG	y	y	drivers/hid/Kconfig
+CONFIG_HID_ORTEK	y	y	drivers/hid/Kconfig
+CONFIG_HID_OVR	y	y	drivers/hid/Kconfig
+CONFIG_HID_PANTHERLORD	y	y	drivers/hid/Kconfig
+CONFIG_HID_PETALYNX	y	y	drivers/hid/Kconfig
+CONFIG_HID_PICOLCD	y	y	drivers/hid/Kconfig
+CONFIG_HID_PRIMAX	y	y	drivers/hid/Kconfig
+CONFIG_HID_PRODIKEYS	y	y	drivers/hid/Kconfig
+CONFIG_HID_ROCCAT	y	y	drivers/hid/Kconfig
+CONFIG_HID_SAITEK	y	y	drivers/hid/Kconfig
+CONFIG_HID_SAMSUNG	y	y	drivers/hid/Kconfig
+CONFIG_HID_SMARTJOYPLUS	y	y	drivers/hid/Kconfig
+CONFIG_HID_SONY	y	y	drivers/hid/Kconfig
+CONFIG_HID_SPEEDLINK	y	y	drivers/hid/Kconfig
+CONFIG_HID_SUNPLUS	y	y	drivers/hid/Kconfig
+CONFIG_HID_SYNAPTICS_BT	y	y	drivers/hid/Kconfig
+CONFIG_HID_THRUSTMASTER	y	y	drivers/hid/Kconfig
+CONFIG_HID_TIVO	y	y	drivers/hid/Kconfig
+CONFIG_HID_TOPSEED	y	y	drivers/hid/Kconfig
+CONFIG_HID_TWINHAN	y	y	drivers/hid/Kconfig
+CONFIG_HID_UCLOGIC	y	y	drivers/hid/Kconfig
+CONFIG_HID_WACOM	y	y	drivers/hid/Kconfig
+CONFIG_HID_WALTOP	y	y	drivers/hid/Kconfig
+CONFIG_HID_WIIMOTE	y	y	drivers/hid/Kconfig
+CONFIG_HID_ZEROPLUS	y	y	drivers/hid/Kconfig
+CONFIG_HID_ZYDACRON	y	y	drivers/hid/Kconfig
+CONFIG_HPA_EXTRA	y	y	drivers/staging/android/ion/exynos/Kconfig
+CONFIG_HWMON	y		drivers/hwmon/Kconfig
+CONFIG_HW_RANDOM	y	y	drivers/char/hw_random/Kconfig
+CONFIG_HW_RANDOM_EXYNOS_SWD	y		drivers/char/hw_random/Kconfig
+CONFIG_HW_REV_DETECT	y		drivers/misc/modem_v1/Kconfig
+CONFIG_I2C	y		drivers/i2c/Kconfig
+CONFIG_I2C_ALGOBIT	y		drivers/i2c/algos/Kconfig
+CONFIG_I2C_BOARDINFO	y		drivers/i2c/Kconfig
+CONFIG_I2C_CHARDEV	y	y	drivers/i2c/Kconfig
+CONFIG_I2C_COMPAT	y		drivers/i2c/Kconfig
+CONFIG_I2C_EXYNOS5	y		drivers/i2c/busses/Kconfig
+CONFIG_I2C_GPIO	y	y	drivers/i2c/busses/Kconfig
+CONFIG_I2C_HELPER_AUTO	y		drivers/i2c/Kconfig
+CONFIG_I2C_MUX	y		drivers/i2c/Kconfig
+CONFIG_I2C_S3C2410	y	y	drivers/i2c/busses/Kconfig
+CONFIG_I2C_SAMSUNG_HWACG	y		drivers/i2c/busses/Kconfig
+CONFIG_ICD	y		drivers/security/samsung/icdrv/Kconfig
+CONFIG_ICD_USE_TRUSTONIC	y		drivers/security/samsung/icdrv/Kconfig
+CONFIG_IIO	y	y	drivers/iio/Kconfig
+CONFIG_IIO_BUFFER	y	y	drivers/iio/Kconfig
+CONFIG_IIO_KFIFO_BUF	y	y	drivers/iio/buffer/Kconfig
+CONFIG_IIO_TRIGGER	y	y	drivers/iio/Kconfig
+CONFIG_INPUT	y		drivers/input/Kconfig
+CONFIG_INPUT_EVDEV	y	y	drivers/input/Kconfig
+CONFIG_INPUT_FF_MEMLESS	y		drivers/input/Kconfig
+CONFIG_INPUT_GPIO	y	y	drivers/input/misc/Kconfig
+CONFIG_INPUT_JOYSTICK	y	y	drivers/input/joystick/Kconfig
+CONFIG_INPUT_KEYBOARD	y		drivers/input/keyboard/Kconfig
+CONFIG_INPUT_KEYCHORD	y	y	drivers/input/misc/Kconfig
+CONFIG_INPUT_KEYCOMBO	y		drivers/input/Kconfig
+CONFIG_INPUT_KEYRESET	y	y	drivers/input/Kconfig
+CONFIG_INPUT_LEDS	y		drivers/input/Kconfig
+CONFIG_INPUT_MATRIXKMAP	y		drivers/input/Kconfig
+CONFIG_INPUT_MISC	y	y	drivers/input/misc/Kconfig
+CONFIG_INPUT_MOUSEDEV	y		drivers/input/Kconfig
+CONFIG_INPUT_MOUSEDEV_PSAUX	y		drivers/input/Kconfig
+CONFIG_INPUT_TABLET	y	y	drivers/input/tablet/Kconfig
+CONFIG_INPUT_TOUCHSCREEN	y	y	drivers/input/touchscreen/Kconfig
+CONFIG_INPUT_TOUCHSCREEN_TCLMV2	y	y	drivers/input/Kconfig
+CONFIG_INPUT_UINPUT	y	y	drivers/input/misc/Kconfig
+CONFIG_IOMMU_API	y		drivers/iommu/Kconfig
+CONFIG_IOMMU_DMA	y		drivers/iommu/Kconfig
+CONFIG_IOMMU_HELPER	y		drivers/parisc/Kconfig
+CONFIG_IOMMU_IOVA	y		drivers/iommu/Kconfig
+CONFIG_IOMMU_SUPPORT	y		drivers/iommu/Kconfig
+CONFIG_ION	y	y	drivers/staging/android/ion/Kconfig
+CONFIG_ION_EXYNOS	y	y	drivers/staging/android/ion/Kconfig
+CONFIG_ION_EXYNOS_STAT_LOG	y		drivers/staging/android/ion/Kconfig
+CONFIG_IRQCHIP	y		drivers/irqchip/Kconfig
+CONFIG_JOYSTICK_XPAD	y	y	drivers/input/joystick/Kconfig
+CONFIG_JOYSTICK_XPAD_FF	y	y	drivers/input/joystick/Kconfig
+CONFIG_JOYSTICK_XPAD_LEDS	y	y	drivers/input/joystick/Kconfig
+CONFIG_KEYBOARD_ATKBD	y		drivers/input/keyboard/Kconfig
+CONFIG_KEYBOARD_GPIO	y	y	drivers/input/keyboard/Kconfig
+CONFIG_KEYBOARD_SAMSUNG	y	y	drivers/input/keyboard/Kconfig
+CONFIG_LCD_CLASS_DEVICE	y	y	drivers/video/backlight/Kconfig
+CONFIG_LEDS_CLASS	y		drivers/leds/Kconfig
+CONFIG_LINK_DEVICE_NAPI	y		drivers/misc/modem_v1/Kconfig
+CONFIG_LINK_DEVICE_SHMEM	y		drivers/misc/modem_if/Kconfig;drivers/misc/modem_v1/Kconfig
+CONFIG_LMK_SKIP_KILL	y		drivers/staging/android/Kconfig
+CONFIG_LOGIG940_FF	y	y	drivers/hid/Kconfig
+CONFIG_LOGIRUMBLEPAD2_FF	y	y	drivers/hid/Kconfig
+CONFIG_LOGITECH_FF	y	y	drivers/hid/Kconfig
+CONFIG_LOGIWHEELS_FF	y		drivers/hid/Kconfig
+CONFIG_MALI_DEBUG_KERNEL_SYSFS	y		drivers/gpu/arm/b_r19p0/platform/exynos/Kconfig;drivers/gpu/arm/b_r25p1/platform/exynos/Kconfig;drivers/gpu/arm/b_r26p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r10p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r2p0/Kconfig;drivers/gpu/arm/tMIx/r3p0/Kconfig;drivers/gpu/arm/tMIx/r8p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r9p0/platform/exynos/Kconfig
+CONFIG_MALI_DEBUG_SYS	y		drivers/gpu/arm/b_r19p0/platform/exynos/Kconfig;drivers/gpu/arm/b_r25p1/platform/exynos/Kconfig;drivers/gpu/arm/b_r26p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r0p0/Kconfig;drivers/gpu/arm/tMIx/r10p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r2p0/Kconfig;drivers/gpu/arm/tMIx/r3p0/Kconfig;drivers/gpu/arm/tMIx/r8p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r9p0/platform/exynos/Kconfig
+CONFIG_MALI_DVFS	y		drivers/gpu/arm/b_r19p0/platform/exynos/Kconfig;drivers/gpu/arm/b_r25p1/platform/exynos/Kconfig;drivers/gpu/arm/b_r26p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r0p0/Kconfig;drivers/gpu/arm/tMIx/r10p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r2p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r3p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r8p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r9p0/platform/exynos/Kconfig
+CONFIG_MALI_EXYNOS_SECURE_RENDERING_UNSUPPORTED	y		drivers/gpu/arm/b_r25p1/platform/exynos/Kconfig;drivers/gpu/arm/b_r26p0/platform/exynos/Kconfig
+CONFIG_MALI_EXYNOS_TRACE	y		drivers/gpu/arm/b_r19p0/platform/exynos/Kconfig;drivers/gpu/arm/b_r25p1/platform/exynos/Kconfig;drivers/gpu/arm/b_r26p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r0p0/Kconfig;drivers/gpu/arm/tMIx/r10p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r2p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r3p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r8p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r9p0/platform/exynos/Kconfig
+CONFIG_MALI_GATOR_SUPPORT	y		drivers/gpu/arm/b_r19p0/Kconfig;drivers/gpu/arm/b_r25p1/Kconfig;drivers/gpu/arm/b_r26p0/Kconfig;drivers/gpu/arm/tMIx/b_r16p0/Kconfig;drivers/gpu/arm/tMIx/r0p0/Kconfig;drivers/gpu/arm/tMIx/r10p0/Kconfig;drivers/gpu/arm/tMIx/r2p0/Kconfig;drivers/gpu/arm/tMIx/r3p0/Kconfig;drivers/gpu/arm/tMIx/r8p0/Kconfig;drivers/gpu/arm/tMIx/r9p0/Kconfig
+CONFIG_MALI_KUTF	m	y	drivers/gpu/arm/b_r19p0/tests/kutf/Kconfig;drivers/gpu/arm/b_r25p1/tests/kutf/Kconfig;drivers/gpu/arm/b_r26p0/tests/kutf/Kconfig;drivers/gpu/arm/tMIx/r10p0/tests/kutf/Kconfig;drivers/gpu/arm/tMIx/r8p0/tests/kutf/Kconfig;drivers/gpu/arm/tMIx/r9p0/tests/kutf/Kconfig
+CONFIG_MALI_MIDGARD	y	y	drivers/gpu/arm/b_r19p0/Kconfig;drivers/gpu/arm/b_r25p1/Kconfig;drivers/gpu/arm/b_r26p0/Kconfig;drivers/gpu/arm/tMIx/b_r16p0/Kconfig;drivers/gpu/arm/tMIx/r10p0/Kconfig;drivers/gpu/arm/tMIx/r2p0/Kconfig;drivers/gpu/arm/tMIx/r3p0/Kconfig;drivers/gpu/arm/tMIx/r8p0/Kconfig;drivers/gpu/arm/tMIx/r9p0/Kconfig
+CONFIG_MALI_PLATFORM_THIRDPARTY	y		drivers/gpu/arm/b_r19p0/Kconfig;drivers/gpu/arm/b_r25p1/Kconfig;drivers/gpu/arm/b_r26p0/Kconfig;drivers/gpu/arm/tMIx/b_r16p0/Kconfig;drivers/gpu/arm/tMIx/r0p0/Kconfig;drivers/gpu/arm/tMIx/r10p0/Kconfig;drivers/gpu/arm/tMIx/r2p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r3p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r8p0/Kconfig;drivers/gpu/arm/tMIx/r9p0/Kconfig
+CONFIG_MALI_PM_QOS	y		drivers/gpu/arm/b_r19p0/platform/exynos/Kconfig;drivers/gpu/arm/b_r25p1/platform/exynos/Kconfig;drivers/gpu/arm/b_r26p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r0p0/Kconfig;drivers/gpu/arm/tMIx/r10p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r2p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r3p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r8p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r9p0/platform/exynos/Kconfig
+CONFIG_MALI_REAL_HW	y		drivers/gpu/arm/b_r19p0/Kconfig;drivers/gpu/arm/b_r25p1/Kconfig;drivers/gpu/arm/b_r26p0/Kconfig
+CONFIG_MALI_RT_PM	y		drivers/gpu/arm/b_r19p0/platform/exynos/Kconfig;drivers/gpu/arm/b_r25p1/platform/exynos/Kconfig;drivers/gpu/arm/b_r26p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r0p0/Kconfig;drivers/gpu/arm/tMIx/r10p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r2p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r3p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r8p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r9p0/platform/exynos/Kconfig
+CONFIG_MALI_SEC_CL_BOOST	y		drivers/gpu/arm/b_r19p0/platform/exynos/Kconfig;drivers/gpu/arm/b_r25p1/platform/exynos/Kconfig;drivers/gpu/arm/b_r26p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/b_r16p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r10p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r3p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r8p0/platform/exynos/Kconfig;drivers/gpu/arm/tMIx/r9p0/platform/exynos/Kconfig
+CONFIG_MALI_TMIX	y	y	drivers/gpu/arm/tMIx/Kconfig
+CONFIG_MALI_TMIX_R26P0	y		drivers/gpu/arm/tMIx/Kconfig
+CONFIG_MCU_IPC	y	y	drivers/misc/mcu_ipc/Kconfig
+CONFIG_MC_SCALER_V4_20	y		drivers/media/platform/exynos/fimc-is2/hardware/api/Kconfig;drivers/media/platform/exynos/fimc-legacy/hardware/api/Kconfig
+CONFIG_MD	y	y	drivers/md/Kconfig
+CONFIG_MEDIA_ATTACH	y		drivers/media/Kconfig
+CONFIG_MEDIA_CAMERA_SUPPORT	y	y	drivers/media/Kconfig
+CONFIG_MEDIA_CONTROLLER	y		drivers/media/Kconfig
+CONFIG_MEDIA_EXYNOS	y		drivers/media/platform/exynos/Kconfig
+CONFIG_MEDIA_M2M1SHOT	y		drivers/media/Kconfig
+CONFIG_MEDIA_M2M1SHOT2	y		drivers/media/Kconfig
+CONFIG_MEDIA_RADIO_SUPPORT	y	y	drivers/media/Kconfig
+CONFIG_MEDIA_SUBDRV_AUTOSELECT	y		drivers/media/Kconfig
+CONFIG_MEDIA_SUPPORT	y	y	drivers/media/Kconfig
+CONFIG_MEDIA_TUNER	y		drivers/media/tuners/Kconfig
+CONFIG_MEDIA_TUNER_MC44S803	y		drivers/media/tuners/Kconfig
+CONFIG_MEDIA_TUNER_MT20XX	y		drivers/media/tuners/Kconfig
+CONFIG_MEDIA_TUNER_SIMPLE	y		drivers/media/tuners/Kconfig
+CONFIG_MEDIA_TUNER_TDA18271	y		drivers/media/tuners/Kconfig
+CONFIG_MEDIA_TUNER_TDA827X	y		drivers/media/tuners/Kconfig
+CONFIG_MEDIA_TUNER_TDA8290	y		drivers/media/tuners/Kconfig
+CONFIG_MEDIA_TUNER_TDA9887	y		drivers/media/tuners/Kconfig
+CONFIG_MEDIA_TUNER_TEA5761	y		drivers/media/tuners/Kconfig
+CONFIG_MEDIA_TUNER_TEA5767	y		drivers/media/tuners/Kconfig
+CONFIG_MEDIA_TUNER_XC2028	y		drivers/media/tuners/Kconfig
+CONFIG_MEDIA_TUNER_XC4000	y		drivers/media/tuners/Kconfig
+CONFIG_MEDIA_TUNER_XC5000	y		drivers/media/tuners/Kconfig
+CONFIG_MEMORY_STATE_TIME	y	y	drivers/misc/Kconfig
+CONFIG_MFD_CORE	y		drivers/mfd/Kconfig
+CONFIG_MFD_S2MPU08	y	y	drivers/mfd/Kconfig
+CONFIG_MFD_S2MU005	y		drivers/mfd/Kconfig
+CONFIG_MFD_SYSCON	y		drivers/mfd/Kconfig
+CONFIG_MII	y		drivers/net/Kconfig
+CONFIG_MMC	y	y	drivers/mmc/Kconfig
+CONFIG_MMC_BLOCK	y		drivers/mmc/card/Kconfig
+CONFIG_MMC_BLOCK_BOUNCE	y		drivers/mmc/card/Kconfig
+CONFIG_MMC_BLOCK_DEFERRED_RESUME	y	y	drivers/mmc/Kconfig
+CONFIG_MMC_CQ_HCI	y	y	drivers/mmc/host/Kconfig
+CONFIG_MMC_DW	y	y	drivers/mmc/host/Kconfig
+CONFIG_MMC_DW_64BIT_DESC	y	y	drivers/mmc/host/Kconfig
+CONFIG_MMC_DW_DEBUG	y	y	drivers/mmc/host/Kconfig
+CONFIG_MMC_DW_EXYNOS	y	y	drivers/mmc/host/Kconfig
+CONFIG_MMC_DW_EXYNOS_FMP	y	y	drivers/mmc/host/Kconfig
+CONFIG_MMC_DW_EXYNOS_SMU	y	y	drivers/mmc/host/Kconfig
+CONFIG_MMC_DW_FORCE_32BIT_SFR_RW	y	y	drivers/mmc/host/Kconfig
+CONFIG_MMC_DW_IDMAC	y	y	drivers/mmc/host/Kconfig
+CONFIG_MMC_DW_PLTFM	y		drivers/mmc/host/Kconfig
+CONFIG_MMC_SRPMB	y	y	drivers/mmc/host/Kconfig
+CONFIG_MMC_SUPPORT_STLOG	y		drivers/mmc/Kconfig
+CONFIG_MODEM_IF_NET_GRO	y		drivers/misc/modem_v1/Kconfig
+CONFIG_MODEM_IF_QOS	y		drivers/misc/modem_v1/Kconfig
+CONFIG_MUIC_CORE	y	y	drivers/muic/Kconfig
+CONFIG_MUIC_MANAGER	y	y	drivers/muic/Kconfig
+CONFIG_MUIC_NOTIFIER	y	y	drivers/muic/Kconfig
+CONFIG_MUIC_S2MU005	y	y	drivers/muic/Kconfig
+CONFIG_MUIC_S2MU005_DISCHARGING_WA	y	y	drivers/muic/Kconfig
+CONFIG_MUIC_SUPPORT_CCIC	y	y	drivers/muic/Kconfig
+CONFIG_MUIC_SYSFS	y	y	drivers/muic/Kconfig
+CONFIG_NETDEVICES	y	y	drivers/net/Kconfig
+CONFIG_NET_CADENCE	y		drivers/net/ethernet/cadence/Kconfig
+CONFIG_NET_CORE	y		drivers/net/Kconfig
+CONFIG_NET_VENDOR_8390	y		drivers/net/ethernet/8390/Kconfig
+CONFIG_NET_VENDOR_AMD	y		drivers/net/ethernet/amd/Kconfig
+CONFIG_NET_VENDOR_ARC	y		drivers/net/ethernet/arc/Kconfig
+CONFIG_NET_VENDOR_BROADCOM	y		drivers/net/ethernet/broadcom/Kconfig
+CONFIG_NET_VENDOR_EZCHIP	y		drivers/net/ethernet/ezchip/Kconfig
+CONFIG_NET_VENDOR_HISILICON	y		drivers/net/ethernet/hisilicon/Kconfig
+CONFIG_NET_VENDOR_I825XX	y		drivers/net/ethernet/i825xx/Kconfig
+CONFIG_NET_VENDOR_INTEL	y		drivers/net/ethernet/intel/Kconfig
+CONFIG_NET_VENDOR_MARVELL	y		drivers/net/ethernet/marvell/Kconfig
+CONFIG_NET_VENDOR_MICREL	y		drivers/net/ethernet/micrel/Kconfig
+CONFIG_NET_VENDOR_MICROCHIP	y		drivers/net/ethernet/microchip/Kconfig
+CONFIG_NET_VENDOR_NATSEMI	y		drivers/net/ethernet/natsemi/Kconfig
+CONFIG_NET_VENDOR_QUALCOMM	y		drivers/net/ethernet/qualcomm/Kconfig
+CONFIG_NET_VENDOR_RENESAS	y		drivers/net/ethernet/renesas/Kconfig
+CONFIG_NET_VENDOR_ROCKER	y		drivers/net/ethernet/rocker/Kconfig
+CONFIG_NET_VENDOR_SAMSUNG	y		drivers/net/ethernet/samsung/Kconfig
+CONFIG_NET_VENDOR_SEEQ	y		drivers/net/ethernet/seeq/Kconfig
+CONFIG_NET_VENDOR_SMSC	y		drivers/net/ethernet/smsc/Kconfig
+CONFIG_NET_VENDOR_STMICRO	y		drivers/net/ethernet/stmicro/Kconfig
+CONFIG_NET_VENDOR_SYNOPSYS	y		drivers/net/ethernet/synopsys/Kconfig
+CONFIG_NET_VENDOR_VIA	y		drivers/net/ethernet/via/Kconfig
+CONFIG_NET_VENDOR_WIZNET	y		drivers/net/ethernet/wiznet/Kconfig
+CONFIG_NEW_LEDS	y		drivers/leds/Kconfig
+CONFIG_OF	y		drivers/of/Kconfig
+CONFIG_OF_ADDRESS	y		drivers/of/Kconfig
+CONFIG_OF_EARLY_FLATTREE	y		drivers/of/Kconfig
+CONFIG_OF_FLATTREE	y		drivers/of/Kconfig
+CONFIG_OF_GPIO	y		drivers/gpio/Kconfig
+CONFIG_OF_IOMMU	y		drivers/iommu/Kconfig
+CONFIG_OF_IRQ	y		drivers/of/Kconfig
+CONFIG_OF_MDIO	y		drivers/of/Kconfig
+CONFIG_OF_NET	y		drivers/of/Kconfig
+CONFIG_OF_RESERVED_MEM	y		drivers/of/Kconfig
+CONFIG_PANTHERLORD_FF	y	y	drivers/hid/Kconfig
+CONFIG_PHYLIB	y		drivers/net/phy/Kconfig
+CONFIG_PHY_EXYNOS5_USBDRD	y		drivers/phy/Kconfig
+CONFIG_PHY_EXYNOS_MIPI	y	y	drivers/phy/Kconfig
+CONFIG_PHY_EXYNOS_USBDRD3	y	y	drivers/phy/Kconfig
+CONFIG_PHY_SAMSUNG_USB_CAL	y		drivers/phy/Kconfig
+CONFIG_PINCONF	y		drivers/pinctrl/Kconfig
+CONFIG_PINCTRL	y		drivers/pinctrl/Kconfig
+CONFIG_PINCTRL_EXYNOS	y	y	drivers/pinctrl/samsung/Kconfig
+CONFIG_PINCTRL_SAMSUNG	y		drivers/pinctrl/samsung/Kconfig
+CONFIG_PINMUX	y		drivers/pinctrl/Kconfig
+CONFIG_PL330_DMA	y		drivers/dma/Kconfig
+CONFIG_PMUCAL	y		drivers/soc/samsung/Kconfig
+CONFIG_PMU_UART_SWITCH	y	y	drivers/misc/modem_v1/Kconfig
+CONFIG_PM_DEVFREQ	y	y	drivers/devfreq/Kconfig
+CONFIG_POWER_RESET	y		drivers/power/reset/Kconfig
+CONFIG_POWER_SUPPLY	y		drivers/power/Kconfig
+CONFIG_PPP	y	y	drivers/net/ppp/Kconfig
+CONFIG_PPPOLAC	y	y	drivers/net/ppp/Kconfig
+CONFIG_PPPOPNS	y	y	drivers/net/ppp/Kconfig
+CONFIG_PPP_BSDCOMP	y	y	drivers/net/ppp/Kconfig
+CONFIG_PPP_DEFLATE	y	y	drivers/net/ppp/Kconfig
+CONFIG_PPP_MPPE	y	y	drivers/net/ppp/Kconfig
+CONFIG_PREVENT_FIRMWARE_BUILD	y		drivers/base/Kconfig
+CONFIG_PWM	y	y	drivers/pwm/Kconfig
+CONFIG_PWM_SAMSUNG	y	y	drivers/pwm/Kconfig
+CONFIG_PWM_SYSFS	y		drivers/pwm/Kconfig
+CONFIG_RADIO_ADAPTERS	y		drivers/media/radio/Kconfig
+CONFIG_RADIO_S5E7885	y	y	drivers/media/radio/Kconfig
+CONFIG_RADIO_S610	y	y	drivers/media/radio/s610/Kconfig
+CONFIG_REGMAP	y		drivers/base/regmap/Kconfig
+CONFIG_REGMAP_I2C	y		drivers/base/regmap/Kconfig
+CONFIG_REGMAP_MMIO	y		drivers/base/regmap/Kconfig
+CONFIG_REGMAP_SPI	y		drivers/base/regmap/Kconfig
+CONFIG_REGULATOR	y		drivers/regulator/Kconfig
+CONFIG_REGULATOR_FIXED_VOLTAGE	y	y	drivers/regulator/Kconfig
+CONFIG_REGULATOR_S2MPU08	y	y	drivers/regulator/Kconfig
+CONFIG_RTC_CLASS	y	y	drivers/rtc/Kconfig
+CONFIG_RTC_DRV_S2MPU08	y	y	drivers/rtc/Kconfig
+CONFIG_RTC_HCTOSYS	y		drivers/rtc/Kconfig
+CONFIG_RTC_HIGH_RES	y	y	drivers/rtc/Kconfig
+CONFIG_RTC_INTF_DEV	y		drivers/rtc/Kconfig
+CONFIG_RTC_INTF_PROC	y		drivers/rtc/Kconfig
+CONFIG_RTC_INTF_SYSFS	y		drivers/rtc/Kconfig
+CONFIG_RTC_LIB	y		drivers/rtc/Kconfig
+CONFIG_RTC_SYSTOHC	y		drivers/rtc/Kconfig
+CONFIG_S2MU005_DISABLE_BUCK_MODE	y	y	drivers/battery_v2/Kconfig
+CONFIG_S2MU005_INNER_BATTERY	y	y	drivers/battery_v2/Kconfig
+CONFIG_S2MU005_SUPPORT_BC1P2_CERTI	y	y	drivers/mfd/Kconfig
+CONFIG_S2MU005_VOLT_MODE_TUNING	y	y	drivers/battery_v2/Kconfig
+CONFIG_S3C2410_WATCHDOG	y	y	drivers/watchdog/Kconfig
+CONFIG_SAMSUNG_DMADEV	y		drivers/soc/samsung/Kconfig
+CONFIG_SAMSUNG_FREECESS	y	y	drivers/staging/android/Kconfig
+CONFIG_SAMSUNG_LMKD_DEBUG	y		drivers/staging/android/Kconfig
+CONFIG_SAMSUNG_PRODUCT_SHIP	y	y	drivers/staging/samsung/Kconfig
+CONFIG_SCSC_ANT	y	y	drivers/misc/samsung/scsc_bt/Kconfig
+CONFIG_SCSC_BT	y	y	drivers/misc/samsung/scsc_bt/Kconfig
+CONFIG_SCSC_CORE	y	y	drivers/misc/samsung/scsc/Kconfig
+CONFIG_SCSC_CORE_CM	y		drivers/misc/samsung/scsc/Kconfig
+CONFIG_SCSC_MMAP	y	y	drivers/misc/samsung/scsc/Kconfig
+CONFIG_SCSC_PLATFORM	y	y	drivers/misc/samsung/scsc/Kconfig
+CONFIG_SCSC_WIFILOGGER	y	y	drivers/misc/samsung/scsc/Kconfig
+CONFIG_SCSC_WIFILOGGER_DEBUGFS	y		drivers/misc/samsung/scsc/Kconfig
+CONFIG_SCSC_WLAN	y	y	drivers/net/wireless/scsc/Kconfig
+CONFIG_SCSC_WLAN_ACS_ENABLE	y		drivers/net/wireless/scsc/Kconfig
+CONFIG_SCSC_WLAN_ANDROID	y		drivers/net/wireless/scsc/Kconfig
+CONFIG_SCSC_WLAN_AP_INFO_FILE	y	y	drivers/net/wireless/scsc/Kconfig
+CONFIG_SCSC_WLAN_ENABLE_MAC_RANDOMISATION	y		drivers/net/wireless/scsc/Kconfig
+CONFIG_SCSC_WLAN_ENHANCED_LOGGING	y		drivers/net/wireless/scsc/Kconfig
+CONFIG_SCSC_WLAN_GSCAN_ENABLE	y		drivers/net/wireless/scsc/Kconfig
+CONFIG_SCSC_WLAN_HIP_SUPPORT_SCATTER_GATHER_API	y		drivers/net/wireless/scsc/Kconfig
+CONFIG_SCSC_WLAN_KEY_MGMT_OFFLOAD	y		drivers/net/wireless/scsc/Kconfig
+CONFIG_SCSC_WLAN_MHS_STATIC_INTERFACE	y	y	drivers/net/wireless/scsc/Kconfig
+CONFIG_SCSC_WLAN_PSCHED_AMSDU	y		drivers/net/wireless/scsc/Kconfig
+CONFIG_SCSC_WLAN_SG	y		drivers/net/wireless/scsc/Kconfig
+CONFIG_SCSC_WLAN_SINGLE_ANTENNA	y		drivers/net/wireless/scsc/Kconfig
+CONFIG_SCSC_WLAN_WES_NCHO	y		drivers/net/wireless/scsc/Kconfig
+CONFIG_SCSC_WLAN_WIFI_SHARING	y		drivers/net/wireless/scsc/Kconfig
+CONFIG_SCSC_WLBTD	y		drivers/misc/samsung/scsc/Kconfig
+CONFIG_SCSC_WRITE_INFO_FILE_WLBTD	y		drivers/misc/samsung/scsc/Kconfig
+CONFIG_SCSI	y	y	drivers/scsi/Kconfig
+CONFIG_SCSI_DMA	y		drivers/scsi/Kconfig
+CONFIG_SCSI_LOWLEVEL	y		drivers/scsi/Kconfig
+CONFIG_SCSI_MOD	y		drivers/scsi/Kconfig
+CONFIG_SCSI_PROC_FS	y		drivers/scsi/Kconfig
+CONFIG_SECURE_OS_BOOSTER_API	y	y	drivers/gud/gud-exynos7872/sec-os-booster/Kconfig;drivers/gud/gud-exynos7885/sec-os-booster/Kconfig;drivers/gud/gud-exynos8890/sec-os-booster/Kconfig;drivers/gud/gud-exynos8895/sec-os-booster/Kconfig
+CONFIG_SECURE_OS_CONTROL	y	y	drivers/gud/gud-exynos7872/sec-os-ctrl/Kconfig;drivers/gud/gud-exynos7885/sec-os-ctrl/Kconfig;drivers/gud/gud-exynos8890/sec-os-ctrl/Kconfig;drivers/gud/gud-exynos8895/sec-os-ctrl/Kconfig
+CONFIG_SEC_ABC	y	y	drivers/staging/sti/abc/Kconfig
+CONFIG_SEC_AVC_LOG	y	y	drivers/staging/samsung/Kconfig
+CONFIG_SEC_BOOTSTAT	y		drivers/staging/samsung/Kconfig
+CONFIG_SEC_DEBUG	y		drivers/staging/samsung/Kconfig
+CONFIG_SEC_DEBUG_AUTO_SUMMARY	y		drivers/staging/samsung/Kconfig
+CONFIG_SEC_DEBUG_AVOID_UNNECESSARY_TRAP	y		drivers/staging/samsung/Kconfig
+CONFIG_SEC_DEBUG_EXTRA_INFO	y		drivers/staging/samsung/Kconfig
+CONFIG_SEC_DEBUG_HW_PARAM	y		drivers/staging/samsung/Kconfig
+CONFIG_SEC_DEBUG_INIT_EXIT_PANIC	y		drivers/staging/samsung/Kconfig
+CONFIG_SEC_DEBUG_INIT_LOG	y		drivers/staging/samsung/Kconfig
+CONFIG_SEC_DEBUG_LAST_KMSG	y		drivers/staging/samsung/Kconfig
+CONFIG_SEC_DEBUG_LIMIT_BACKTRACE	y		drivers/staging/samsung/Kconfig
+CONFIG_SEC_DEBUG_RESET_REASON	y		drivers/staging/samsung/Kconfig
+CONFIG_SEC_DEBUG_SMALL_DEBUG_MODE	y	y	drivers/staging/samsung/Kconfig
+CONFIG_SEC_DEBUG_SNAPSHOT_DISABLE	y	y	drivers/staging/samsung/Kconfig
+CONFIG_SEC_DEBUG_SOFTDOG_PWDT	y		drivers/staging/samsung/Kconfig
+CONFIG_SEC_DEBUG_SUPPORT_FORCE_UPLOAD	y	y	drivers/staging/samsung/Kconfig
+CONFIG_SEC_DEBUG_TSP_LOG	y	y	drivers/staging/samsung/Kconfig
+CONFIG_SEC_EXT	y		drivers/staging/samsung/Kconfig
+CONFIG_SEC_FD_DETECT	y		drivers/staging/samsung/Kconfig
+CONFIG_SEC_MODEM_SS310AP	y		drivers/misc/modem_v1/Kconfig
+CONFIG_SEC_NAD	y	y	drivers/staging/samsung/Kconfig
+CONFIG_SEC_NAD_API	y	y	drivers/staging/samsung/Kconfig
+CONFIG_SEC_NAD_BALANCER	y	y	drivers/staging/samsung/Kconfig
+CONFIG_SEC_PARAM	y	y	drivers/staging/samsung/Kconfig
+CONFIG_SEC_PM	y		drivers/staging/samsung/Kconfig
+CONFIG_SEC_PM_DEBUG	y		drivers/staging/samsung/Kconfig
+CONFIG_SEC_REBOOT	y		drivers/staging/samsung/Kconfig
+CONFIG_SEC_SIPC_MODEM_IF	y	y	drivers/misc/modem_v1/Kconfig
+CONFIG_SEC_STI	y	y	drivers/staging/sti/Kconfig
+CONFIG_SEC_SUPPORT_SECOND_NAD	y	y	drivers/staging/samsung/Kconfig
+CONFIG_SEC_SYSFS	y		drivers/staging/samsung/Kconfig
+CONFIG_SEC_UPLOAD	y		drivers/staging/samsung/Kconfig
+CONFIG_SENSORS	y	y	drivers/sensors/Kconfig
+CONFIG_SENSORS_CORE	y	y	drivers/sensors/Kconfig
+CONFIG_SENSORS_LIS2DS	y	y	drivers/sensors/Kconfig
+CONFIG_SENSORS_LIS2DS_I2C	y	y	drivers/sensors/Kconfig
+CONFIG_SENSORS_SEC_THERMISTOR	y	y	drivers/hwmon/Kconfig
+CONFIG_SENSORS_SX9330	y	y	drivers/sensors/Kconfig
+CONFIG_SENSORS_SX9330_WIFI	y	y	drivers/sensors/Kconfig
+CONFIG_SENSORS_SX9360	y	y	drivers/sensors/Kconfig
+CONFIG_SENSORS_SX9360_WIFI	y	y	drivers/sensors/Kconfig
+CONFIG_SERIAL_CORE	y		drivers/tty/serial/Kconfig
+CONFIG_SERIAL_CORE_CONSOLE	y		drivers/tty/serial/Kconfig
+CONFIG_SERIAL_EARLYCON	y		drivers/tty/serial/Kconfig
+CONFIG_SERIAL_SAMSUNG	y	y	drivers/tty/serial/Kconfig
+CONFIG_SERIAL_SAMSUNG_CONSOLE	y	y	drivers/tty/serial/Kconfig
+CONFIG_SERIAL_SAMSUNG_HWACG	y		drivers/tty/serial/Kconfig
+CONFIG_SERIO	y		drivers/input/serio/Kconfig
+CONFIG_SERIO_LIBPS2	y		drivers/input/serio/Kconfig
+CONFIG_SHM_IPC	y	y	drivers/misc/mcu_ipc/Kconfig
+CONFIG_SLHC	y		drivers/net/slip/Kconfig
+CONFIG_SLSI_WLAN_STA_FWD_BEACON	y		drivers/net/wireless/scsc/Kconfig
+CONFIG_SMARTJOYPLUS_FF	y	y	drivers/hid/Kconfig
+CONFIG_SND	y	y	sound/Kconfig
+CONFIG_SND_ABOX_DEBUG_FREE_MEMORY	y	y	sound/soc/samsung/abox/Kconfig
+CONFIG_SND_COMPRESS_OFFLOAD	y		sound/core/Kconfig
+CONFIG_SND_DRIVERS	y		sound/drivers/Kconfig
+CONFIG_SND_DYNAMIC_MINORS	y	y	sound/core/Kconfig
+CONFIG_SND_HWDEP	y		sound/core/Kconfig
+CONFIG_SND_JACK	y		sound/core/Kconfig
+CONFIG_SND_PCM	y		sound/core/Kconfig
+CONFIG_SND_PCM_TIMER	y		sound/core/Kconfig
+CONFIG_SND_PROC_FS	y		sound/core/Kconfig
+CONFIG_SND_RAWMIDI	y		sound/core/Kconfig
+CONFIG_SND_SOC	y	y	sound/soc/Kconfig
+CONFIG_SND_SOC_COD3035X	y		sound/soc/codecs/Kconfig
+CONFIG_SND_SOC_COMPRESS	y		sound/soc/Kconfig
+CONFIG_SND_SOC_I2C_AND_SPI	y		sound/soc/codecs/Kconfig
+CONFIG_SND_SOC_SAMSUNG_ABOX	y		sound/soc/samsung/abox/Kconfig
+CONFIG_SND_SOC_SAMSUNG_EXYNOS7885	y	y	sound/soc/samsung/Kconfig
+CONFIG_SND_SOC_SAMSUNG_EXYNOS7885_COD3035_MULTI	y	y	sound/soc/samsung/Kconfig
+CONFIG_SND_SOC_SAMSUNG_MAILBOX	y		sound/soc/samsung/vts/Kconfig
+CONFIG_SND_SOC_SMA1301	y		sound/soc/codecs/Kconfig
+CONFIG_SND_SOC_SMA1301_DUAL	y	y	sound/soc/codecs/Kconfig
+CONFIG_SND_SOC_SPK_DUAL	y		sound/soc/codecs/Kconfig
+CONFIG_SND_SOC_TFA9896	y		sound/soc/codecs/Kconfig
+CONFIG_SND_SOC_TFA9896_DUAL	y	y	sound/soc/codecs/Kconfig
+CONFIG_SND_SPI	y		sound/spi/Kconfig
+CONFIG_SND_SUPPORT_OLD_API	y		sound/core/Kconfig
+CONFIG_SND_TIMER	y		sound/core/Kconfig
+CONFIG_SND_USB	y		sound/usb/Kconfig
+CONFIG_SND_USB_AUDIO	y	y	sound/usb/Kconfig
+CONFIG_SND_VERBOSE_PROCFS	y		sound/core/Kconfig
+CONFIG_SOC_BUS	y		drivers/base/Kconfig
+CONFIG_SOC_SAMSUNG	y	y	drivers/soc/samsung/Kconfig
+CONFIG_SOFT_WATCHDOG	y		drivers/watchdog/Kconfig
+CONFIG_SONY_FF	y	y	drivers/hid/Kconfig
+CONFIG_SOUND	y	y	sound/Kconfig
+CONFIG_SPI	y	y	drivers/spi/Kconfig
+CONFIG_SPI_MASTER	y		drivers/spi/Kconfig
+CONFIG_SPI_S3C64XX	y	y	drivers/spi/Kconfig
+CONFIG_SSB_POSSIBLE	y		drivers/ssb/Kconfig
+CONFIG_STAGING	y	y	drivers/staging/Kconfig
+CONFIG_STANDALONE	y		drivers/base/Kconfig
+CONFIG_SUPPORT_MASK_LAYER	y		drivers/video/fbdev/exynos/dpu_7885/Kconfig
+CONFIG_SWITCH	y	y	drivers/switch/Kconfig
+CONFIG_SW_SYNC	y	y	drivers/staging/android/Kconfig
+CONFIG_SW_SYNC_USER	y	y	drivers/staging/android/Kconfig
+CONFIG_SYNC	y	y	drivers/staging/android/Kconfig
+CONFIG_TABLET_USB_ACECAD	y	y	drivers/input/tablet/Kconfig
+CONFIG_TABLET_USB_AIPTEK	y	y	drivers/input/tablet/Kconfig
+CONFIG_TABLET_USB_GTCO	y	y	drivers/input/tablet/Kconfig
+CONFIG_TABLET_USB_HANWANG	y	y	drivers/input/tablet/Kconfig
+CONFIG_TABLET_USB_KBTAB	y	y	drivers/input/tablet/Kconfig
+CONFIG_THERMAL	y	y	drivers/thermal/Kconfig
+CONFIG_THERMAL_DEFAULT_GOV_STEP_WISE	y		drivers/thermal/Kconfig
+CONFIG_THERMAL_EMULATION	y	y	drivers/thermal/Kconfig
+CONFIG_THERMAL_GOV_STEP_WISE	y		drivers/thermal/Kconfig
+CONFIG_THERMAL_HWMON	y		drivers/thermal/Kconfig
+CONFIG_THERMAL_OF	y		drivers/thermal/Kconfig
+CONFIG_TIMA_LOG	y		drivers/misc/Kconfig
+CONFIG_TOUCHKEY_GRIP	y	y	drivers/input/keyboard/Kconfig
+CONFIG_TOUCHSCREEN_DUMP_MODE	y	y	drivers/input/touchscreen/Kconfig
+CONFIG_TOUCHSCREEN_FTS1BA90A	y	y	drivers/input/touchscreen/stm_fts1ba90a/Kconfig
+CONFIG_TOUCHSCREEN_PROPERTIES	y		drivers/input/touchscreen/Kconfig
+CONFIG_TRACE	y		drivers/trace/Kconfig
+CONFIG_TRUSTONIC_TEE	y		drivers/gud/gud-exynos7872/Kconfig;drivers/gud/gud-exynos7885/Kconfig;drivers/gud/gud-exynos8890/Kconfig;drivers/gud/gud-exynos8895/Kconfig
+CONFIG_TRUSTONIC_TEE_LPAE	y		drivers/gud/gud-exynos7872/Kconfig;drivers/gud/gud-exynos7885/Kconfig;drivers/gud/gud-exynos8890/Kconfig;drivers/gud/gud-exynos8895/Kconfig
+CONFIG_TTY	y		drivers/tty/Kconfig
+CONFIG_TUN	y	y	drivers/net/Kconfig
+CONFIG_TYPEC	y		drivers/usb/typec/Kconfig
+CONFIG_TZIC	y		drivers/security/samsung/tzic/Kconfig
+CONFIG_TZIC_USE_TRUSTONIC	y		drivers/security/samsung/tzic/Kconfig
+CONFIG_UEVENT_HELPER	y		drivers/base/Kconfig
+CONFIG_UHID	y	y	drivers/hid/Kconfig
+CONFIG_UID_SYS_STATS	y	y	drivers/misc/Kconfig
+CONFIG_UMTS_MODEM_SS310AP	y		drivers/misc/modem_v1/Kconfig
+CONFIG_UNIX98_PTYS	y		drivers/tty/Kconfig
+CONFIG_USB	y		drivers/usb/Kconfig
+CONFIG_USB_ACM	y	y	drivers/usb/class/Kconfig
+CONFIG_USB_ANDROID_SAMSUNG_COMPOSITE	y	y	drivers/usb/gadget/Kconfig
+CONFIG_USB_ANNOUNCE_NEW_DEVICES	y	y	drivers/usb/core/Kconfig
+CONFIG_USB_ARCH_HAS_HCD	y		drivers/usb/Kconfig
+CONFIG_USB_ARMLINUX	y		drivers/net/usb/Kconfig
+CONFIG_USB_BELKIN	y		drivers/net/usb/Kconfig
+CONFIG_USB_COMMON	y		drivers/usb/Kconfig
+CONFIG_USB_CONFIGFS	y	y	drivers/usb/gadget/Kconfig
+CONFIG_USB_CONFIGFS_ACM	y	y	drivers/usb/gadget/Kconfig
+CONFIG_USB_CONFIGFS_F_ACC	y	y	drivers/usb/gadget/Kconfig
+CONFIG_USB_CONFIGFS_F_ADB	y	y	drivers/usb/gadget/Kconfig
+CONFIG_USB_CONFIGFS_F_AUDIO_SRC	y	y	drivers/usb/gadget/Kconfig
+CONFIG_USB_CONFIGFS_F_CONN_GADGET	y	y	drivers/usb/gadget/Kconfig
+CONFIG_USB_CONFIGFS_F_DM	y	y	drivers/usb/gadget/Kconfig
+CONFIG_USB_CONFIGFS_F_FS	y	y	drivers/usb/gadget/Kconfig
+CONFIG_USB_CONFIGFS_F_MIDI	y	y	drivers/usb/gadget/Kconfig
+CONFIG_USB_CONFIGFS_F_MTP	y	y	drivers/usb/gadget/Kconfig
+CONFIG_USB_CONFIGFS_F_PTP	y	y	drivers/usb/gadget/Kconfig
+CONFIG_USB_CONFIGFS_NCM	y	y	drivers/usb/gadget/Kconfig
+CONFIG_USB_CONFIGFS_RNDIS	y	y	drivers/usb/gadget/Kconfig
+CONFIG_USB_CONFIGFS_UEVENT	y	y	drivers/usb/gadget/Kconfig
+CONFIG_USB_DEBUG_DETAILED_LOG	y	y	drivers/usb/notify/Kconfig
+CONFIG_USB_DEFAULT_PERSIST	y		drivers/usb/core/Kconfig
+CONFIG_USB_DUN_SUPPORT	y	y	drivers/usb/gadget/Kconfig
+CONFIG_USB_DWC3	y	y	drivers/usb/dwc3/Kconfig
+CONFIG_USB_DWC3_DUAL_ROLE	y		drivers/usb/dwc3/Kconfig
+CONFIG_USB_DWC3_EXYNOS	y		drivers/usb/dwc3/Kconfig
+CONFIG_USB_EXTERNAL_NOTIFY	y	y	drivers/usb/notify/Kconfig
+CONFIG_USB_F_ACC	y		drivers/usb/gadget/Kconfig
+CONFIG_USB_F_ACM	y		drivers/usb/gadget/Kconfig
+CONFIG_USB_F_AUDIO_SRC	y		drivers/usb/gadget/Kconfig
+CONFIG_USB_F_CONN_GADGET	y		drivers/usb/gadget/Kconfig
+CONFIG_USB_F_CONN_GADGET_NDOP	y		drivers/usb/gadget/Kconfig
+CONFIG_USB_F_FS	y		drivers/usb/gadget/Kconfig
+CONFIG_USB_F_MIDI	y		drivers/usb/gadget/Kconfig
+CONFIG_USB_F_MTP	y		drivers/usb/gadget/Kconfig
+CONFIG_USB_F_NCM	y		drivers/usb/gadget/Kconfig
+CONFIG_USB_F_PTP	y		drivers/usb/gadget/Kconfig
+CONFIG_USB_F_RNDIS	y		drivers/usb/gadget/Kconfig
+CONFIG_USB_GADGET	y	y	drivers/usb/gadget/Kconfig
+CONFIG_USB_G_ANDROID	y	y	drivers/usb/gadget/Kconfig
+CONFIG_USB_HID	y		drivers/hid/usbhid/Kconfig
+CONFIG_USB_HIDDEV	y	y	drivers/hid/usbhid/Kconfig
+CONFIG_USB_HMT_SAMSUNG_INPUT	y	y	drivers/usb/notify/Kconfig
+CONFIG_USB_HOST_NOTIFY	y	y	drivers/usb/notify/Kconfig
+CONFIG_USB_HOST_SAMSUNG_FEATURE	y	y	drivers/usb/notify/Kconfig
+CONFIG_USB_HW_PARAM	y	y	drivers/usb/notify/Kconfig
+CONFIG_USB_LIBCOMPOSITE	y		drivers/usb/gadget/Kconfig
+CONFIG_USB_NCM_SUPPORT_MTU_CHANGE	y	y	drivers/usb/gadget/Kconfig
+CONFIG_USB_NET_AX88179_178A	y		drivers/net/usb/Kconfig
+CONFIG_USB_NET_AX8817X	y		drivers/net/usb/Kconfig
+CONFIG_USB_NET_CDCETHER	y		drivers/net/usb/Kconfig
+CONFIG_USB_NET_CDC_EEM	y	y	drivers/net/usb/Kconfig
+CONFIG_USB_NET_CDC_MBIM	y	y	drivers/net/usb/Kconfig
+CONFIG_USB_NET_CDC_NCM	y		drivers/net/usb/Kconfig
+CONFIG_USB_NET_CDC_SUBSET	y		drivers/net/usb/Kconfig
+CONFIG_USB_NET_CDC_SUBSET_ENABLE	y		drivers/net/usb/Kconfig
+CONFIG_USB_NET_DRIVERS	y		drivers/net/usb/Kconfig
+CONFIG_USB_NET_NET1080	y		drivers/net/usb/Kconfig
+CONFIG_USB_NET_SMSC75XX	y	y	drivers/net/usb/Kconfig
+CONFIG_USB_NET_SMSC95XX	y	y	drivers/net/usb/Kconfig
+CONFIG_USB_NET_ZAURUS	y		drivers/net/usb/Kconfig
+CONFIG_USB_NOTIFIER	y	y	drivers/usb/notify/Kconfig
+CONFIG_USB_NOTIFY_LAYER	y	y	drivers/usb/notify/Kconfig
+CONFIG_USB_NOTIFY_PROC_LOG	y	y	drivers/usb/notify/Kconfig
+CONFIG_USB_OHCI_LITTLE_ENDIAN	y		drivers/usb/Kconfig
+CONFIG_USB_PRINTER	y	y	drivers/usb/class/Kconfig
+CONFIG_USB_RNDIS_MULTIPACKET	y	y	drivers/usb/gadget/Kconfig
+CONFIG_USB_RTL8150	y	y	drivers/net/usb/Kconfig
+CONFIG_USB_RTL8152	y	y	drivers/net/usb/Kconfig
+CONFIG_USB_SERIAL	y	y	drivers/usb/serial/Kconfig
+CONFIG_USB_SERIAL_FTDI_SIO	y	y	drivers/usb/serial/Kconfig
+CONFIG_USB_SERIAL_PL2303	y	y	drivers/usb/serial/Kconfig
+CONFIG_USB_STORAGE	y	y	drivers/usb/storage/Kconfig
+CONFIG_USB_STORAGE_DETECT	y	y	drivers/usb/notify/Kconfig
+CONFIG_USB_SUPPORT	y		drivers/usb/Kconfig
+CONFIG_USB_TYPEC_MANAGER_NOTIFIER	y	y	drivers/usb/manager/Kconfig
+CONFIG_USB_USBNET	y	y	drivers/net/usb/Kconfig
+CONFIG_USB_U_ETHER	y		drivers/usb/gadget/Kconfig
+CONFIG_USB_U_SERIAL	y		drivers/usb/gadget/Kconfig
+CONFIG_USB_WDM	y		drivers/usb/class/Kconfig
+CONFIG_USB_XHCI_HCD	y	y	drivers/usb/host/Kconfig
+CONFIG_USB_XHCI_PLATFORM	y		drivers/usb/host/Kconfig
+CONFIG_USE_CSI_DMAOUT_FEATURE	y	y	drivers/media/platform/exynos/fimc-is2/sensor/csi2/Kconfig;drivers/media/platform/exynos/fimc-legacy/sensor/csi2/Kconfig
+CONFIG_USE_DIRECT_IS_CONTROL	y		drivers/media/platform/exynos/fimc-is2/hardware/Kconfig;drivers/media/platform/exynos/fimc-legacy/hardware/Kconfig
+CONFIG_USE_HW_API_COMMON	y		drivers/media/platform/exynos/fimc-is2/hardware/Kconfig;drivers/media/platform/exynos/fimc-legacy/hardware/Kconfig
+CONFIG_USE_MUIC	y	y	drivers/muic/Kconfig
+CONFIG_USE_SENSOR_GROUP	y	y	drivers/media/platform/exynos/fimc-is2/hardware/Kconfig;drivers/media/platform/exynos/fimc-legacy/hardware/Kconfig
+CONFIG_USI	y	y	drivers/soc/samsung/Kconfig
+CONFIG_USIM_DETECT	y	y	drivers/misc/usim_det/Kconfig
+CONFIG_V4L2_MEM2MEM_DEV	y		drivers/media/v4l2-core/Kconfig
+CONFIG_V4L_PLATFORM_DRIVERS	y	y	drivers/media/platform/Kconfig
+CONFIG_VBUS_NOTIFIER	y	y	drivers/staging/samsung/sec_notifier/Kconfig
+CONFIG_VENDER_MCD_V2	y	y	drivers/media/platform/exynos/fimc-is2/vendor/Kconfig
+CONFIG_VIDEOBUF2_CORE	y		drivers/media/v4l2-core/Kconfig
+CONFIG_VIDEOBUF2_ION	y		drivers/media/v4l2-core/Kconfig
+CONFIG_VIDEOBUF2_MEMOPS	y		drivers/media/v4l2-core/Kconfig
+CONFIG_VIDEO_DEV	y		drivers/media/Kconfig
+CONFIG_VIDEO_EXYNOS	y		drivers/media/platform/exynos/Kconfig
+CONFIG_VIDEO_EXYNOS_FIMC_IS2	y	y	drivers/media/platform/exynos/Kconfig
+CONFIG_VIDEO_EXYNOS_G2D1SHOT	y	y	drivers/media/platform/exynos/g2d1shot/Kconfig
+CONFIG_VIDEO_EXYNOS_MFC	y	y	drivers/media/platform/exynos/mfc/Kconfig
+CONFIG_VIDEO_EXYNOS_SCALER	y	y	drivers/media/platform/exynos/scaler/Kconfig
+CONFIG_VIDEO_EXYNOS_SMFC	y	y	drivers/media/platform/exynos/smfc/Kconfig
+CONFIG_VIDEO_V4L2	y		drivers/media/v4l2-core/Kconfig
+CONFIG_VIDEO_V4L2_SUBDEV_API	y		drivers/media/Kconfig
+CONFIG_WATCHDOG	y	y	drivers/watchdog/Kconfig
+CONFIG_WATCHDOG_CORE	y		drivers/watchdog/Kconfig
+CONFIG_WLAN	y		drivers/net/wireless/Kconfig
+CONFIG_ZRAM	y	y	drivers/block/zram/Kconfig
+CONFIG_ZRAM_LRU_WRITEBACK	y		drivers/block/zram/Kconfig
+CONFIG_ZRAM_WRITEBACK	y	y	drivers/block/zram/Kconfig

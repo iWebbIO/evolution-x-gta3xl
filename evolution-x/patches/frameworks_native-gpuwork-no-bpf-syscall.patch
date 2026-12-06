@@ -1,0 +1,30 @@
+diff --git a/services/gpuservice/gpuwork/GpuWork.cpp b/services/gpuservice/gpuwork/GpuWork.cpp
+index 974ae38..4cce107 100644
+--- a/services/gpuservice/gpuwork/GpuWork.cpp
++++ b/services/gpuservice/gpuwork/GpuWork.cpp
+@@ -26,8 +26,11 @@
+ #include <libbpf.h>
+ #include <log/log.h>
+ #include <random>
++#include <errno.h>
++#include <linux/bpf.h>
+ #include <stats_event.h>
+ #include <statslog.h>
++#include <sys/syscall.h>
+ #include <unistd.h>
+ #include <utils/Timers.h>
+ #include <utils/Trace.h>
+@@ -118,6 +121,13 @@ GpuWork::~GpuWork() {
+ }
+ 
+ void GpuWork::initialize() {
++    // Kernels without the bpf() system call have no GPU work maps to open, and
++    // opening a missing map aborts. Leave GPU work tracking off there.
++    if (syscall(__NR_bpf, BPF_MAP_CREATE, nullptr, 0) < 0 && errno == ENOSYS) {
++        ALOGI("Kernel has no bpf() system call; GPU work tracking is disabled.");
++        return;
++    }
++
+     // Make sure BPF programs are loaded.
+     bpf::waitForProgsLoaded();
+ 

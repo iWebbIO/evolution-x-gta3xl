@@ -1,0 +1,6243 @@
+[
+  {
+    "source": "/vendor/etc/init/android.hardware.audio.service.rc",
+    "line": 1,
+    "name": "vendor.audio-hal",
+    "command": [
+      "/vendor/bin/hw/android.hardware.audio.service"
+    ],
+    "options": [
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "audioserver"
+      ],
+      [
+        "group",
+        "audio",
+        "camera",
+        "drmrpc",
+        "inet",
+        "media",
+        "mediadrm",
+        "net_bt",
+        "net_bt_admin",
+        "net_bw_acct",
+        "wakelock"
+      ],
+      [
+        "capabilities",
+        "BLOCK_SUSPEND"
+      ],
+      [
+        "ioprio",
+        "rt",
+        "4"
+      ],
+      [
+        "task_profiles",
+        "ProcessCapacityHigh",
+        "HighPerformance"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "audioserver"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/android.hardware.bluetooth@1.0-service.rc",
+    "line": 1,
+    "name": "vendor.bluetooth-1-0",
+    "command": [
+      "/vendor/bin/hw/android.hardware.bluetooth@1.0-service"
+    ],
+    "options": [
+      [
+        "interface",
+        "android.hardware.bluetooth@1.0::IBluetoothHci",
+        "default"
+      ],
+      [
+        "interface",
+        "vendor.samsung.hardware.bluetooth@2.0::ISehBluetooth",
+        "default"
+      ],
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "capabilities",
+        "BLOCK_SUSPEND",
+        "NET_ADMIN",
+        "SYS_NICE"
+      ],
+      [
+        "user",
+        "bluetooth"
+      ],
+      [
+        "group",
+        "bluetooth"
+      ],
+      [
+        "writepid",
+        "/dev/stune/foreground/tasks"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/android.hardware.cas@1.2-service.rc",
+    "line": 1,
+    "name": "vendor.cas-hal-1-2",
+    "command": [
+      "/vendor/bin/hw/android.hardware.cas@1.2-service"
+    ],
+    "options": [
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "media"
+      ],
+      [
+        "group",
+        "mediadrm",
+        "drmrpc"
+      ],
+      [
+        "ioprio",
+        "rt",
+        "4"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/foreground/tasks"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/android.hardware.configstore@1.1-service.rc",
+    "line": 1,
+    "name": "vendor.configstore-hal",
+    "command": [
+      "/vendor/bin/hw/android.hardware.configstore@1.1-service"
+    ],
+    "options": [
+      [
+        "interface",
+        "android.hardware.configstore@1.0::ISurfaceFlingerConfigs",
+        "default"
+      ],
+      [
+        "interface",
+        "android.hardware.configstore@1.1::ISurfaceFlingerConfigs",
+        "default"
+      ],
+      [
+        "class",
+        "hal",
+        "animation"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/android.hardware.drm@1.3-service.clearkey.rc",
+    "line": 1,
+    "name": "vendor.drm-clearkey-hal-1-3",
+    "command": [
+      "/vendor/bin/hw/android.hardware.drm@1.3-service.clearkey"
+    ],
+    "options": [
+      [
+        "interface",
+        "android.hardware.drm@1.0::ICryptoFactory",
+        "clearkey"
+      ],
+      [
+        "interface",
+        "android.hardware.drm@1.0::IDrmFactory",
+        "clearkey"
+      ],
+      [
+        "interface",
+        "android.hardware.drm@1.1::ICryptoFactory",
+        "clearkey"
+      ],
+      [
+        "interface",
+        "android.hardware.drm@1.1::IDrmFactory",
+        "clearkey"
+      ],
+      [
+        "interface",
+        "android.hardware.drm@1.2::ICryptoFactory",
+        "clearkey"
+      ],
+      [
+        "interface",
+        "android.hardware.drm@1.2::IDrmFactory",
+        "clearkey"
+      ],
+      [
+        "interface",
+        "android.hardware.drm@1.3::ICryptoFactory",
+        "clearkey"
+      ],
+      [
+        "interface",
+        "android.hardware.drm@1.3::IDrmFactory",
+        "clearkey"
+      ],
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "media"
+      ],
+      [
+        "group",
+        "media",
+        "mediadrm"
+      ],
+      [
+        "ioprio",
+        "rt",
+        "4"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/foreground/tasks"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/android.hardware.drm@1.3-service.widevine.rc",
+    "line": 5,
+    "name": "vendor.move_data_sh",
+    "command": [
+      "/system/bin/move_widevine_data.sh"
+    ],
+    "options": [
+      [
+        "class",
+        "late_start"
+      ],
+      [
+        "user",
+        "media"
+      ],
+      [
+        "group",
+        "media",
+        "mediadrm",
+        "system"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/android.hardware.drm@1.3-service.widevine.rc",
+    "line": 12,
+    "name": "vendor.drm-widevine-hal-1-3",
+    "command": [
+      "/vendor/bin/hw/android.hardware.drm@1.3-service.widevine"
+    ],
+    "options": [
+      [
+        "interface",
+        "android.hardware.drm@1.0::ICryptoFactory",
+        "widevine"
+      ],
+      [
+        "interface",
+        "android.hardware.drm@1.0::IDrmFactory",
+        "widevine"
+      ],
+      [
+        "interface",
+        "android.hardware.drm@1.1::ICryptoFactory",
+        "widevine"
+      ],
+      [
+        "interface",
+        "android.hardware.drm@1.1::IDrmFactory",
+        "widevine"
+      ],
+      [
+        "interface",
+        "android.hardware.drm@1.2::ICryptoFactory",
+        "widevine"
+      ],
+      [
+        "interface",
+        "android.hardware.drm@1.2::IDrmFactory",
+        "widevine"
+      ],
+      [
+        "interface",
+        "android.hardware.drm@1.3::ICryptoFactory",
+        "widevine"
+      ],
+      [
+        "interface",
+        "android.hardware.drm@1.3::IDrmFactory",
+        "widevine"
+      ],
+      [
+        "interface",
+        "android.hidl.base@1.0::IBase",
+        "widevine"
+      ],
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "media"
+      ],
+      [
+        "group",
+        "media",
+        "mediadrm",
+        "drmrpc",
+        "system"
+      ],
+      [
+        "ioprio",
+        "rt",
+        "4"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/foreground/tasks"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/android.hardware.dumpstate@1.1-service-lazy.rc",
+    "line": 1,
+    "name": "dumpstate-1-1",
+    "command": [
+      "/vendor/bin/hw/android.hardware.dumpstate@1.1-service-lazy"
+    ],
+    "options": [
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "shell",
+        "log"
+      ],
+      [
+        "interface",
+        "android.hardware.dumpstate@1.0::IDumpstateDevice",
+        "default"
+      ],
+      [
+        "interface",
+        "android.hardware.dumpstate@1.1::IDumpstateDevice",
+        "default"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/android.hardware.gatekeeper@1.0-service.rc",
+    "line": 1,
+    "name": "vendor.gatekeeper-1-0",
+    "command": [
+      "/vendor/bin/hw/android.hardware.gatekeeper@1.0-service"
+    ],
+    "options": [
+      [
+        "interface",
+        "android.hardware.gatekeeper@1.0::IGatekeeper",
+        "default"
+      ],
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "5678"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/android.hardware.graphics.allocator@2.0-service.rc",
+    "line": 1,
+    "name": "vendor.gralloc-2-0",
+    "command": [
+      "/vendor/bin/hw/android.hardware.graphics.allocator@2.0-service"
+    ],
+    "options": [
+      [
+        "interface",
+        "android.hardware.graphics.allocator@2.0::IAllocator",
+        "default"
+      ],
+      [
+        "class",
+        "hal",
+        "animation"
+      ],
+      [
+        "interface",
+        "android.hardware.graphics.allocator@2.0::IAllocator",
+        "default"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "graphics",
+        "drmrpc"
+      ],
+      [
+        "capabilities",
+        "SYS_NICE",
+        "SYS_RESOURCE"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "surfaceflinger"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/android.hardware.graphics.composer@2.1-service.rc",
+    "line": 1,
+    "name": "vendor.hwcomposer-2-1",
+    "command": [
+      "/vendor/bin/hw/android.hardware.graphics.composer@2.1-service"
+    ],
+    "options": [
+      [
+        "interface",
+        "android.hardware.graphics.composer@2.1::IComposer",
+        "default"
+      ],
+      [
+        "class",
+        "hal",
+        "animation"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "graphics",
+        "drmrpc"
+      ],
+      [
+        "capabilities",
+        "SYS_NICE",
+        "SYS_RESOURCE"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "surfaceflinger"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/android.hardware.health@2.1-service-samsung.rc",
+    "line": 1,
+    "name": "health-hal-2-1-samsung",
+    "command": [
+      "/vendor/bin/hw/android.hardware.health@2.1-service-samsung"
+    ],
+    "options": [
+      [
+        "class",
+        "hal",
+        "charger"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "capabilities",
+        "WAKE_ALARM"
+      ],
+      [
+        "file",
+        "/dev/kmsg",
+        "w"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/android.hardware.keymaster@4.0-service.rc",
+    "line": 1,
+    "name": "vendor.keymaster-4-0",
+    "command": [
+      "/vendor/bin/hw/android.hardware.keymaster@4.0-service"
+    ],
+    "options": [
+      [
+        "interface",
+        "android.hardware.keymaster@4.0::IKeymasterDevice",
+        "default"
+      ],
+      [
+        "class",
+        "early_hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "drmrpc"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/android.hardware.media.omx@1.0-service.rc",
+    "line": 1,
+    "name": "vendor.media.omx",
+    "command": [
+      "/vendor/bin/hw/android.hardware.media.omx@1.0-service"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "mediacodec"
+      ],
+      [
+        "group",
+        "camera",
+        "drmrpc",
+        "mediadrm"
+      ],
+      [
+        "ioprio",
+        "rt",
+        "4"
+      ],
+      [
+        "task_profiles",
+        "SystemServicePerformance",
+        "SystemServiceCapacityHigh"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/android.hardware.memtrack@1.0-service.rc",
+    "line": 1,
+    "name": "vendor.memtrack-hal-1-0",
+    "command": [
+      "/vendor/bin/hw/android.hardware.memtrack@1.0-service"
+    ],
+    "options": [
+      [
+        "interface",
+        "android.hardware.memtrack@1.0::IMemtrack",
+        "default"
+      ],
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/android.hardware.sensors@1.0-service.rc",
+    "line": 1,
+    "name": "vendor.sensors-hal-1-0",
+    "command": [
+      "/vendor/bin/hw/android.hardware.sensors@1.0-service"
+    ],
+    "options": [
+      [
+        "interface",
+        "android.hardware.sensors@1.0::ISensors",
+        "default"
+      ],
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "wakelock",
+        "uhid",
+        "context_hub"
+      ],
+      [
+        "capabilities",
+        "BLOCK_SUSPEND"
+      ],
+      [
+        "rlimit",
+        "rtprio",
+        "10",
+        "10"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/android.hardware.usb@1.1-service.exynos7885.rc",
+    "line": 1,
+    "name": "vendor.usb-hal-1-1",
+    "command": [
+      "/vendor/bin/hw/android.hardware.usb@1.1-service.exynos7885"
+    ],
+    "options": [
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/android.hardware.wifi.supplicant-service.rc",
+    "line": 1,
+    "name": "wpa_supplicant",
+    "command": [
+      "/vendor/bin/hw/wpa_supplicant",
+      "-O/data/vendor/wifi/wpa/sockets",
+      "-dd",
+      "-puse_p2p_group_interface=1",
+      "-g@android:wpa_wlan0"
+    ],
+    "options": [
+      [
+        "interface",
+        "android.hardware.wifi.supplicant@1.0::ISupplicant",
+        "default"
+      ],
+      [
+        "interface",
+        "android.hardware.wifi.supplicant@1.1::ISupplicant",
+        "default"
+      ],
+      [
+        "interface",
+        "android.hardware.wifi.supplicant@1.2::ISupplicant",
+        "default"
+      ],
+      [
+        "interface",
+        "android.hardware.wifi.supplicant@1.3::ISupplicant",
+        "default"
+      ],
+      [
+        "interface",
+        "vendor.samsung.hardware.wifi.supplicant@3.0::ISehSupplicant",
+        "default"
+      ],
+      [
+        "class",
+        "main"
+      ],
+      [
+        "socket",
+        "wpa_wlan0",
+        "dgram",
+        "660",
+        "wifi",
+        "wifi"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/android.hardware.wifi@1.0-service.rc",
+    "line": 1,
+    "name": "vendor.wifi_hal_legacy",
+    "command": [
+      "/vendor/bin/hw/android.hardware.wifi@1.0-service"
+    ],
+    "options": [
+      [
+        "interface",
+        "android.hardware.wifi@1.0::IWifi",
+        "default"
+      ],
+      [
+        "interface",
+        "android.hardware.wifi@1.1::IWifi",
+        "default"
+      ],
+      [
+        "interface",
+        "android.hardware.wifi@1.2::IWifi",
+        "default"
+      ],
+      [
+        "interface",
+        "android.hardware.wifi@1.3::IWifi",
+        "default"
+      ],
+      [
+        "interface",
+        "android.hardware.wifi@1.4::IWifi",
+        "default"
+      ],
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "capabilities",
+        "NET_ADMIN",
+        "NET_RAW",
+        "SYS_MODULE"
+      ],
+      [
+        "user",
+        "wifi"
+      ],
+      [
+        "group",
+        "wifi",
+        "gps"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/boringssl_self_test.rc",
+    "line": 7,
+    "name": "boringssl_self_test32_vendor",
+    "command": [
+      "/vendor/bin/boringssl_self_test32"
+    ],
+    "options": [
+      [
+        "setenv",
+        "BORINGSSL_SELF_TEST_CREATE_FLAG",
+        "true"
+      ],
+      [
+        "reboot_on_failure",
+        "reboot,boringssl-self-check-failed"
+      ],
+      [
+        "stdio_to_kmsg"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/boringssl_self_test.rc",
+    "line": 12,
+    "name": "boringssl_self_test64_vendor",
+    "command": [
+      "/vendor/bin/boringssl_self_test64"
+    ],
+    "options": [
+      [
+        "setenv",
+        "BORINGSSL_SELF_TEST_CREATE_FLAG",
+        "true"
+      ],
+      [
+        "reboot_on_failure",
+        "reboot,boringssl-self-check-failed"
+      ],
+      [
+        "stdio_to_kmsg"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/cass.rc",
+    "line": 1,
+    "name": "cass",
+    "command": [
+      "/vendor/bin/cass"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "radio",
+        "wakelock",
+        "system"
+      ],
+      [
+        "capabilities",
+        "BLOCK_SUSPEND"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/com.dsi.ant@1.0-service.rc",
+    "line": 1,
+    "name": "ant_hal_service",
+    "command": [
+      "/vendor/bin/hw/com.dsi.ant@1.0-service"
+    ],
+    "options": [
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/emservice.rc",
+    "line": 1,
+    "name": "emservice",
+    "command": [
+      "/vendor/bin/emservice"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/emservice.rc",
+    "line": 16,
+    "name": "emservicerild",
+    "command": [
+      "/vendor/bin/emservice",
+      "rild"
+    ],
+    "options": [
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/hostapd.android.rc",
+    "line": 14,
+    "name": "hostapd",
+    "command": [
+      "/vendor/bin/hw/hostapd"
+    ],
+    "options": [
+      [
+        "interface",
+        "android.hardware.wifi.hostapd@1.0::IHostapd",
+        "default"
+      ],
+      [
+        "interface",
+        "android.hardware.wifi.hostapd@1.1::IHostapd",
+        "default"
+      ],
+      [
+        "interface",
+        "android.hardware.wifi.hostapd@1.2::IHostapd",
+        "default"
+      ],
+      [
+        "interface",
+        "vendor.samsung.hardware.wifi.hostapd@3.0::ISehHostapd",
+        "default"
+      ],
+      [
+        "class",
+        "main"
+      ],
+      [
+        "capabilities",
+        "NET_ADMIN",
+        "NET_RAW"
+      ],
+      [
+        "user",
+        "wifi"
+      ],
+      [
+        "group",
+        "wifi",
+        "net_raw",
+        "net_admin"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/hyper-default-sec.rc",
+    "line": 1,
+    "name": "vendor.samsung.hardware.hyper-default",
+    "command": [
+      "/vendor/bin/hw/vendor.samsung.hardware.hyper-service"
+    ],
+    "options": [
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/icd_over_five_vendor.rc",
+    "line": 2,
+    "name": "iof_vendor",
+    "command": [
+      "/vendor/bin/iof_vendor",
+      "--HOLDER"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "log"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.baseband.rc",
+    "line": 45,
+    "name": "cpboot-daemon",
+    "command": [
+      "/vendor/bin/cbd",
+      "-d",
+      "-tss310",
+      "-bm",
+      "-mm",
+      "-P",
+      "platform/13500000.dwmmc0/by-name/radio"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "radio",
+        "cache",
+        "inet",
+        "misc",
+        "audio",
+        "sdcard_rw",
+        "log",
+        "sdcard_r",
+        "shell",
+        "system"
+      ],
+      [
+        "seclabel",
+        "u:r:cbd:s0"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.exynos7904.rc",
+    "line": 554,
+    "name": "argos-daemon",
+    "command": [
+      "/vendor/bin/argosd"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "radio"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.exynos7904.rc",
+    "line": 560,
+    "name": "faced",
+    "command": [
+      "/system/bin/faced"
+    ],
+    "options": [
+      [
+        "class",
+        "late_start"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.exynos7904.rc",
+    "line": 579,
+    "name": "fuse_sdcard",
+    "command": [
+      "/system/bin/sdcard",
+      "-u",
+      "1023",
+      "-g",
+      "1023",
+      "-d",
+      "/mnt/media_rw/sdcard",
+      "/storage/sdcard"
+    ],
+    "options": [
+      [
+        "class",
+        "late_start"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.exynos7904.rc",
+    "line": 582,
+    "name": "fuse_usb1",
+    "command": [
+      "/system/bin/sdcard",
+      "-u",
+      "1023",
+      "-g",
+      "1023",
+      "-d",
+      "/mnt/media_rw/usb1",
+      "/storage/usb1"
+    ],
+    "options": [
+      [
+        "class",
+        "late_start"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.exynos7904.rc",
+    "line": 585,
+    "name": "fuse_usb2",
+    "command": [
+      "/system/bin/sdcard",
+      "-u",
+      "1023",
+      "-g",
+      "1023",
+      "-d",
+      "/mnt/media_rw/usb2",
+      "/storage/usb2"
+    ],
+    "options": [
+      [
+        "class",
+        "late_start"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.exynos7904.rc",
+    "line": 590,
+    "name": "abox",
+    "command": [
+      "/vendor/bin/main_abox",
+      "14a50000.abox",
+      "/data/vendor/log/abox"
+    ],
+    "options": [
+      [
+        "class",
+        "late_start"
+      ],
+      [
+        "user",
+        "audioserver"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.exynos7904.rc",
+    "line": 610,
+    "name": "watchdogd",
+    "command": [
+      "/system/bin/watchdogd",
+      "10",
+      "20"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "seclabel",
+        "u:r:watchdogd:s0"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.exynos7904.rc",
+    "line": 614,
+    "name": "watchdog_break",
+    "command": [
+      "/system/bin/watchdog_break.sh"
+    ],
+    "options": [
+      [
+        "oneshot"
+      ],
+      [
+        "class",
+        "core"
+      ],
+      [
+        "seclabel",
+        "u:r:watchdogd:s0"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.exynos7904.rc",
+    "line": 620,
+    "name": "prepare_param",
+    "command": [
+      "/system/bin/prepare_param.sh",
+      "/dev/block/platform/13500000.dwmmc0/by-name/param"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "root"
+      ],
+      [
+        "seclabel",
+        "u:r:prepare_param:s0"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.exynos7904.rc",
+    "line": 632,
+    "name": "dhcpcd_wlan0",
+    "command": [
+      "/vendor/bin/dhcpcd",
+      "-aABDKL"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.exynos7904.rc",
+    "line": 637,
+    "name": "iprenew_wlan0",
+    "command": [
+      "/vendor/bin/dhcpcd",
+      "-n"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.exynos7904.rc",
+    "line": 642,
+    "name": "dhcpcd_p2p",
+    "command": [
+      "/vendor/bin/dhcpcd",
+      "-aABKL"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.exynos7904.rc",
+    "line": 647,
+    "name": "iprenew_p2p",
+    "command": [
+      "/vendor/bin/dhcpcd",
+      "-n"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.exynos7904.rc",
+    "line": 653,
+    "name": "dhcpcd_bt-pan",
+    "command": [
+      "/vendor/bin/dhcpcd",
+      "-ABKL"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.exynos7904.rc",
+    "line": 658,
+    "name": "iprenew_bt-pan",
+    "command": [
+      "/vendor/bin/dhcpcd",
+      "-n"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.exynos7904.rc",
+    "line": 664,
+    "name": "goodixd",
+    "command": [
+      "/system/bin/goodixfingerprintd"
+    ],
+    "options": [
+      [
+        "class",
+        "late_start"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "media_rw",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.exynos7904.rc",
+    "line": 670,
+    "name": "tz_service",
+    "command": [
+      "/vendor/bin/tzdaemon"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "readproc"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.exynos7904.rc",
+    "line": 678,
+    "name": "tz_msg_recv",
+    "command": [
+      "/vendor/bin/tz_message_receiver"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.exynos7904.rc",
+    "line": 684,
+    "name": "tzts_service",
+    "command": [
+      "/vendor/bin/tzts_daemon"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.exynos7904.rc",
+    "line": 695,
+    "name": "remosaic_daemon",
+    "command": [
+      "/vendor/bin/remosaic_daemon"
+    ],
+    "options": [
+      [
+        "class",
+        "late_start"
+      ],
+      [
+        "user",
+        "cameraserver"
+      ],
+      [
+        "group",
+        "cameraserver"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.gps.rc",
+    "line": 18,
+    "name": "gpsd",
+    "command": [
+      "/vendor/bin/hw/gps.sh"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "gps"
+      ],
+      [
+        "group",
+        "system",
+        "inet",
+        "net_raw",
+        "wakelock"
+      ],
+      [
+        "capabilities",
+        "BLOCK_SUSPEND"
+      ],
+      [
+        "ioprio",
+        "be",
+        "0"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.vendor.rilchip.rc",
+    "line": 7,
+    "name": "ril-daemon",
+    "command": [
+      "/vendor/bin/hw/rild"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "radio"
+      ],
+      [
+        "group",
+        "radio",
+        "cache",
+        "inet",
+        "misc",
+        "audio",
+        "sdcard_r",
+        "sdcard_rw",
+        "log",
+        "vpn",
+        "system",
+        "readproc",
+        "wakelock"
+      ],
+      [
+        "capabilities",
+        "BLOCK_SUSPEND",
+        "NET_ADMIN",
+        "NET_RAW",
+        "SYS_ADMIN",
+        "CHOWN",
+        "SYS_TIME"
+      ],
+      [
+        "socket",
+        "sap_uim_socket1",
+        "stream",
+        "660",
+        "bluetooth",
+        "bluetooth"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "cpboot-daemon"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "cpboot-daemon5g"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "DIAG-daemon"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.vendor.rilchip.rc",
+    "line": 17,
+    "name": "ril-daemon1",
+    "command": [
+      "/vendor/bin/hw/rild",
+      "-c",
+      "2"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "radio"
+      ],
+      [
+        "group",
+        "radio",
+        "cache",
+        "inet",
+        "misc",
+        "audio",
+        "sdcard_r",
+        "sdcard_rw",
+        "log",
+        "vpn",
+        "system",
+        "readproc",
+        "wakelock"
+      ],
+      [
+        "capabilities",
+        "BLOCK_SUSPEND",
+        "NET_ADMIN",
+        "NET_RAW",
+        "SYS_ADMIN",
+        "CHOWN",
+        "SYS_TIME"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "cpboot-daemon"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "DIAG-daemon"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.vendor.rilcommon.rc",
+    "line": 20,
+    "name": "network_config",
+    "command": [
+      "/vendor/bin/secril_config_svc",
+      "NetworkConfig"
+    ],
+    "options": [
+      [
+        "user",
+        "radio"
+      ],
+      [
+        "group",
+        "radio"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/init.vendor.rilcommon.rc",
+    "line": 26,
+    "name": "sim_config",
+    "command": [
+      "/vendor/bin/secril_config_svc",
+      "SimConfig"
+    ],
+    "options": [
+      [
+        "user",
+        "radio"
+      ],
+      [
+        "group",
+        "radio"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/lights-default-sec.rc",
+    "line": 1,
+    "name": "vendor.samsung.hardware.light-default",
+    "command": [
+      "/vendor/bin/hw/vendor.samsung.hardware.light-service"
+    ],
+    "options": [
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/mobicore.rc",
+    "line": 20,
+    "name": "mobicore",
+    "command": [
+      "/vendor/bin/mcDriverDaemon",
+      "-r",
+      "/vendor/app/mcRegistry/FFFFFFFF000000000000000000000001.drbin",
+      "-r",
+      "/vendor/app/mcRegistry/ffffffffd0000000000000000000000a.tlbin",
+      "-r",
+      "/vendor/app/mcRegistry/ffffffffd00000000000000000000016.tlbin",
+      "-r",
+      "/vendor/app/mcRegistry/ffffffffd0000000000000000000001c.tlbin",
+      "-r",
+      "/vendor/app/mcRegistry/ffffffffd00000000000000000000045.drbin"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/pa_daemon_kinibi.rc",
+    "line": 2,
+    "name": "proca",
+    "command": [
+      "/vendor/bin/vendor.samsung.hardware.security.proca@2.0-service"
+    ],
+    "options": [
+      [
+        "class",
+        "early_hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/power-default-sec.rc",
+    "line": 1,
+    "name": "vendor.samsung.power-default",
+    "command": [
+      "/vendor/bin/hw/android.hardware.power.samsung-service"
+    ],
+    "options": [
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "task_profiles",
+        "ServiceCapacityLow"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/secure_storage_daemon_kinibi.rc",
+    "line": 2,
+    "name": "secure_storage",
+    "command": [
+      "/vendor/bin/secure_storage_daemon"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/snap_utility.rc",
+    "line": 7,
+    "name": "snap_utility_64",
+    "command": [
+      "/vendor/bin/snap_utility_64"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "cameraserver"
+      ],
+      [
+        "group",
+        "cameraserver"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/snap_utility.rc",
+    "line": 14,
+    "name": "snap_utility_32",
+    "command": [
+      "/vendor/bin/snap_utility_32"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "cameraserver"
+      ],
+      [
+        "group",
+        "cameraserver"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vaultkeeper_common.rc",
+    "line": 2,
+    "name": "vaultkeeper",
+    "command": [
+      "/vendor/bin/vaultkeeperd"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vaultkeeper_common.rc",
+    "line": 8,
+    "name": "vaultkeeper_hal",
+    "command": [
+      "/vendor/bin/vendor.samsung.hardware.security.vaultkeeper@2.0-service"
+    ],
+    "options": [
+      [
+        "class",
+        "early_hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vendor.samsung.hardware.camera.provider@4.0-service.rc",
+    "line": 1,
+    "name": "sec-camera-provider-4-0",
+    "command": [
+      "/vendor/bin/hw/vendor.samsung.hardware.camera.provider@4.0-service"
+    ],
+    "options": [
+      [
+        "interface",
+        "vendor.samsung.hardware.camera.provider@4.0::ISehCameraProvider",
+        "legacy/0"
+      ],
+      [
+        "interface",
+        "android.hardware.camera.provider@2.6::ICameraProvider",
+        "legacy/0"
+      ],
+      [
+        "interface",
+        "android.hardware.camera.provider@2.5::ICameraProvider",
+        "legacy/0"
+      ],
+      [
+        "interface",
+        "android.hardware.camera.provider@2.4::ICameraProvider",
+        "legacy/0"
+      ],
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "cameraserver"
+      ],
+      [
+        "group",
+        "audio",
+        "camera",
+        "input",
+        "drmrpc",
+        "system",
+        "media_rw",
+        "sdcard_rw",
+        "media"
+      ],
+      [
+        "ioprio",
+        "rt",
+        "4"
+      ],
+      [
+        "capabilities",
+        "SYS_NICE"
+      ],
+      [
+        "task_profiles",
+        "HighPerformance",
+        "CameraServiceCapacity"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vendor.samsung.hardware.gnss@2.0-service.rc",
+    "line": 1,
+    "name": "sec_gnss_service",
+    "command": [
+      "/vendor/bin/hw/vendor.samsung.hardware.gnss@2.0-service"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "gps"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vendor.samsung.hardware.hqm@1.0-service.rc",
+    "line": 1,
+    "name": "hqmserv",
+    "command": [
+      "/vendor/bin/hw/vendor.samsung.hardware.hqm@1.0-service"
+    ],
+    "options": [
+      [
+        "interface",
+        "vendor.samsung.hardware.hqm@1.0::ISehHqm",
+        "default"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vendor.samsung.hardware.miscpower@2.0-service.rc",
+    "line": 1,
+    "name": "sec-miscpower-2-0",
+    "command": [
+      "/vendor/bin/hw/vendor.samsung.hardware.miscpower@2.0-service"
+    ],
+    "options": [
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vendor.samsung.hardware.security.drk@2.0-service.rc",
+    "line": 7,
+    "name": "drk_hal",
+    "command": [
+      "/vendor/bin/hw/vendor.samsung.hardware.security.drk@2.0-service"
+    ],
+    "options": [
+      [
+        "interface",
+        "vendor.samsung.hardware.security.drk@2.0::ISehDrk",
+        "default"
+      ],
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vendor.samsung.hardware.security.engmode@1.0-service.rc",
+    "line": 1,
+    "name": "engmode_hal",
+    "command": [
+      "/vendor/bin/vendor.samsung.hardware.security.engmode@1.0-service"
+    ],
+    "options": [
+      [
+        "class",
+        "early_hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vendor.samsung.hardware.security.widevine.keyprov@1.0-service.rc",
+    "line": 1,
+    "name": "vendor.wvkprov_server_hal",
+    "command": [
+      "/vendor/bin/vendor.samsung.hardware.security.widevine.keyprov@1.0-service"
+    ],
+    "options": [
+      [
+        "interface",
+        "vendor.samsung.hardware.security.widevine.keyprov@1.0::ISehWidevineKeyProvisioning",
+        "default"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "drm",
+        "drmrpc"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vendor.samsung.hardware.snap@1.2-service.rc",
+    "line": 1,
+    "name": "snapserv",
+    "command": [
+      "/vendor/bin/hw/vendor.samsung.hardware.snap@1.2-service"
+    ],
+    "options": [
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vendor.samsung.hardware.sysinput@1.1-service.rc",
+    "line": 6,
+    "name": "sec-sysinput-1-1",
+    "command": [
+      "/vendor/bin/hw/vendor.samsung.hardware.sysinput@1.1-service"
+    ],
+    "options": [
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vendor.samsung.hardware.thermal@1.0-service.rc",
+    "line": 1,
+    "name": "sec-thermal-1-0",
+    "command": [
+      "/vendor/bin/hw/vendor.samsung.hardware.thermal@1.0-service"
+    ],
+    "options": [
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vendor.samsung.hardware.tlc.atn@1.0-service.rc",
+    "line": 1,
+    "name": "atnserv",
+    "command": [
+      "/vendor/bin/hw/vendor.samsung.hardware.tlc.atn@1.0-service"
+    ],
+    "options": [
+      [
+        "interface",
+        "vendor.samsung.hardware.tlc.atn@1.0::ISehAtn",
+        "default"
+      ],
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vendor.samsung.hardware.tlc.iccc@1.0-service.rc",
+    "line": 1,
+    "name": "icccserv",
+    "command": [
+      "/vendor/bin/hw/vendor.samsung.hardware.tlc.iccc@1.0-service"
+    ],
+    "options": [
+      [
+        "interface",
+        "vendor.samsung.hardware.tlc.iccc@1.0::ISehIccc",
+        "default"
+      ],
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vendor.samsung.hardware.tlc.tima@1.1-service.rc",
+    "line": 1,
+    "name": "timahidlserv",
+    "command": [
+      "/vendor/bin/hw/vendor.samsung.hardware.tlc.tima@1.1-service"
+    ],
+    "options": [
+      [
+        "interface",
+        "vendor.samsung.hardware.tlc.tima@1.0::ISehTima",
+        "default"
+      ],
+      [
+        "interface",
+        "vendor.samsung.hardware.tlc.tima@1.1::ISehTima",
+        "default"
+      ],
+      [
+        "interface",
+        "vendor.samsung.hardware.tlc.tima@1.1::ISehKeyStore",
+        "default"
+      ],
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vendor.samsung.hardware.tlc.ucm@2.0-service.rc",
+    "line": 1,
+    "name": "ucmtlc-hal-service",
+    "command": [
+      "/vendor/bin/hw/vendor.samsung.hardware.tlc.ucm@2.0-service"
+    ],
+    "options": [
+      [
+        "interface",
+        "vendor.samsung.hardware.tlc.ucm@2.0::ISehUcm",
+        "default"
+      ],
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vendor.samsung.hardware.wifi@2.0-service.rc",
+    "line": 1,
+    "name": "vendor.wifi_hal_ext",
+    "command": [
+      "/vendor/bin/hw/vendor.samsung.hardware.wifi@2.0-service"
+    ],
+    "options": [
+      [
+        "interface",
+        "vendor.samsung.hardware.wifi@2.0::ISehWifi",
+        "default"
+      ],
+      [
+        "interface",
+        "vendor.samsung.hardware.wifi@2.1::ISehWifi",
+        "default"
+      ],
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "capabilities",
+        "NET_ADMIN",
+        "NET_RAW",
+        "SYS_MODULE"
+      ],
+      [
+        "user",
+        "wifi"
+      ],
+      [
+        "group",
+        "wifi",
+        "gps"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0-service.rc",
+    "line": 1,
+    "name": "ExynosHWCServiceTW",
+    "command": [
+      "/vendor/bin/hw/vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0-service"
+    ],
+    "options": [
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "graphics",
+        "drmrpc"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vendor.samsung_slsi.hardware.configstore@1.0-service.rc",
+    "line": 1,
+    "name": "ExynosHWCConfigs",
+    "command": [
+      "/vendor/bin/hw/vendor.samsung_slsi.hardware.configstore@1.0-service"
+    ],
+    "options": [
+      [
+        "class",
+        "hal",
+        "animation"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vendor.trustonic.tee@1.0-service.rc",
+    "line": 1,
+    "name": "tee-1-0",
+    "command": [
+      "/vendor/bin/hw/vendor.trustonic.tee@1.0-service"
+    ],
+    "options": [
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vendor.trustonic.teeregistry@1.0-service.rc",
+    "line": 1,
+    "name": "teeregistry-1-0",
+    "command": [
+      "/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service"
+    ],
+    "options": [
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/vndservicemanager.rc",
+    "line": 1,
+    "name": "vndservicemanager",
+    "command": [
+      "/vendor/bin/vndservicemanager",
+      "/dev/vndbinder"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "readproc"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/system-background/tasks"
+      ],
+      [
+        "onrestart",
+        "class_restart",
+        "main"
+      ],
+      [
+        "onrestart",
+        "class_restart",
+        "hal"
+      ],
+      [
+        "onrestart",
+        "class_restart",
+        "early_hal"
+      ],
+      [
+        "shutdown",
+        "critical"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/wifi.rc",
+    "line": 46,
+    "name": "mfgloader",
+    "command": [
+      "/vendor/bin/hw/mfgloader"
+    ],
+    "options": [
+      [
+        "class",
+        "wlanfactorytest"
+      ],
+      [
+        "user",
+        "wifi"
+      ],
+      [
+        "group",
+        "wifi",
+        "inet",
+        "net_raw",
+        "net_admin"
+      ],
+      [
+        "capabilities",
+        "NET_ADMIN",
+        "NET_RAW",
+        "SYS_MODULE"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/wifi.rc",
+    "line": 54,
+    "name": "macloader",
+    "command": [
+      "/vendor/bin/hw/macloader"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "wifi"
+      ],
+      [
+        "group",
+        "wifi",
+        "inet",
+        "net_raw",
+        "net_admin"
+      ],
+      [
+        "capabilities",
+        "NET_ADMIN",
+        "NET_RAW",
+        "SYS_MODULE"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/wifi.rc",
+    "line": 61,
+    "name": "wlandutservice",
+    "command": [
+      "/system/bin/wlandutservice"
+    ],
+    "options": [
+      [
+        "class",
+        "wlanfactorytest"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "wifi",
+        "net_raw",
+        "net_admin",
+        "inet"
+      ],
+      [
+        "capabilities",
+        "NET_ADMIN",
+        "NET_RAW"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/vendor/etc/init/wifi_slsi.rc",
+    "line": 34,
+    "name": "wlbtd",
+    "command": [
+      "/vendor/bin/wlbtd"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "wifi"
+      ],
+      [
+        "group",
+        "wifi",
+        "inet",
+        "log",
+        "sdcard_rw",
+        "misc"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/android.hidl.allocator@1.0-service.rc",
+    "line": 1,
+    "name": "hidl_memory",
+    "command": [
+      "/system/bin/hw/android.hidl.allocator@1.0-service"
+    ],
+    "options": [
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/android.system.suspend@1.0-service.rc",
+    "line": 1,
+    "name": "system_suspend",
+    "command": [
+      "/system/bin/hw/android.system.suspend@1.0-service"
+    ],
+    "options": [
+      [
+        "class",
+        "early_hal"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "wakelock"
+      ],
+      [
+        "capabilities",
+        "BLOCK_SUSPEND"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/apexd.rc",
+    "line": 1,
+    "name": "apexd",
+    "command": [
+      "/system/bin/apexd"
+    ],
+    "options": [
+      [
+        "interface",
+        "aidl",
+        "apexservice"
+      ],
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "reboot_on_failure",
+        "reboot,apexd-failed"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/apexd.rc",
+    "line": 10,
+    "name": "apexd-bootstrap",
+    "command": [
+      "/system/bin/apexd",
+      "--bootstrap"
+    ],
+    "options": [
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "reboot_on_failure",
+        "reboot,bootloader,bootstrap-apexd-failed"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/apexd.rc",
+    "line": 17,
+    "name": "apexd-snapshotde",
+    "command": [
+      "/system/bin/apexd",
+      "--snapshotde"
+    ],
+    "options": [
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/atrace.rc",
+    "line": 217,
+    "name": "boottrace",
+    "command": [
+      "/system/bin/atrace",
+      "--async_start",
+      "-f",
+      "/data/misc/boottrace/categories"
+    ],
+    "options": [
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/audioserver.rc",
+    "line": 1,
+    "name": "audioserver",
+    "command": [
+      "/system/bin/audioserver"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "audioserver"
+      ],
+      [
+        "group",
+        "audio",
+        "camera",
+        "drmrpc",
+        "media",
+        "mediadrm",
+        "net_bt",
+        "net_bt_admin",
+        "net_bw_acct",
+        "log",
+        "wakelock"
+      ],
+      [
+        "capabilities",
+        "BLOCK_SUSPEND"
+      ],
+      [
+        "ioprio",
+        "rt",
+        "4"
+      ],
+      [
+        "task_profiles",
+        "ProcessCapacityHigh",
+        "HighPerformance",
+        "SystemServicePerformance",
+        "SystemServiceCapacityHigh"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "vendor.audio-hal"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "vendor.audio-hal-4-0-msd"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "vendor.audio-hal-2-0"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "audio-hal-2-0"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/auditd.rc",
+    "line": 1,
+    "name": "auditd",
+    "command": [
+      "/system/bin/auditd",
+      "-k"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "vendor_audit"
+      ],
+      [
+        "group",
+        "vendor_audit",
+        "system",
+        "package_info"
+      ],
+      [
+        "capabilities",
+        "AUDIT_CONTROL",
+        "SYSLOG"
+      ],
+      [
+        "seclabel",
+        "u:r:auditd:s0"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/blank_screen.rc",
+    "line": 1,
+    "name": "blank_screen",
+    "command": [
+      "/system/bin/blank_screen"
+    ],
+    "options": [
+      [
+        "user",
+        "system"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "shutdown",
+        "critical"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/bootanim.rc",
+    "line": 3,
+    "name": "bootanim",
+    "command": [
+      "/system/bin/bootanimation"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "graphics"
+      ],
+      [
+        "group",
+        "graphics",
+        "system"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/bootchecker.rc",
+    "line": 14,
+    "name": "bootchecker",
+    "command": [
+      "/system/bin/bootchecker"
+    ],
+    "options": [
+      [
+        "class",
+        "late_start"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "log"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/bootchecker.rc",
+    "line": 20,
+    "name": "bootchecker-bootc",
+    "command": [
+      "/system/bin/bootchecker",
+      "--writebootc"
+    ],
+    "options": [
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "log"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/bpfloader.rc",
+    "line": 28,
+    "name": "bpfloader",
+    "command": [
+      "/system/bin/bpfloader"
+    ],
+    "options": [
+      [
+        "capabilities",
+        "CHOWN",
+        "SYS_ADMIN"
+      ],
+      [
+        "rlimit",
+        "memlock",
+        "1073741824",
+        "1073741824"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "reboot_on_failure",
+        "reboot,bpfloader-failed"
+      ],
+      [
+        "updatable"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/cameraserver.rc",
+    "line": 1,
+    "name": "cameraserver",
+    "command": [
+      "/system/bin/cameraserver"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "cameraserver"
+      ],
+      [
+        "group",
+        "audio",
+        "camera",
+        "input",
+        "drmrpc"
+      ],
+      [
+        "ioprio",
+        "rt",
+        "4"
+      ],
+      [
+        "task_profiles",
+        "CameraServiceCapacity",
+        "MaxPerformance"
+      ],
+      [
+        "rlimit",
+        "rtprio",
+        "10",
+        "10"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/credstore.rc",
+    "line": 1,
+    "name": "credstore",
+    "command": [
+      "/system/bin/credstore",
+      "/data/misc/credstore"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "credstore"
+      ],
+      [
+        "group",
+        "credstore"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/drmserver.rc",
+    "line": 1,
+    "name": "drm",
+    "command": [
+      "/system/bin/drmserver"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "drm"
+      ],
+      [
+        "group",
+        "drm",
+        "system",
+        "inet",
+        "drmrpc",
+        "oem_5432",
+        "readproc"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/foreground/tasks"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/dsms_common.rc",
+    "line": 1,
+    "name": "dsmsd",
+    "command": [
+      "/system/bin/dsms"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "dsms"
+      ],
+      [
+        "group",
+        "dsms"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/dumpstate.rc",
+    "line": 24,
+    "name": "dumpstate",
+    "command": [
+      "/system/bin/dumpstate",
+      "-s"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "socket",
+        "dumpstate",
+        "stream",
+        "0660",
+        "shell",
+        "log"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/dumpstate.rc",
+    "line": 32,
+    "name": "dumpstatez",
+    "command": [
+      "/system/bin/dumpstate",
+      "-S",
+      "-d",
+      "-z"
+    ],
+    "options": [
+      [
+        "socket",
+        "dumpstate",
+        "stream",
+        "0660",
+        "shell",
+        "log"
+      ],
+      [
+        "class",
+        "main"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/dumpstate.rc",
+    "line": 39,
+    "name": "bugreportd",
+    "command": [
+      "/system/bin/dumpstate",
+      "-w"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/dumpstate.rc",
+    "line": 45,
+    "name": "bugreportm",
+    "command": [
+      "/system/bin/dumpstate",
+      "-m",
+      "-d",
+      "-z"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/freecess.rc",
+    "line": 1,
+    "name": "freecessmonitor",
+    "command": [
+      "/system/bin/freecessmonitor"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/gatekeeperd.rc",
+    "line": 1,
+    "name": "gatekeeperd",
+    "command": [
+      "/system/bin/gatekeeperd",
+      "/data/misc/gatekeeper"
+    ],
+    "options": [
+      [
+        "class",
+        "late_start"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "5678",
+        "5666"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/system-background/tasks"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/gpuservice.rc",
+    "line": 1,
+    "name": "gpu",
+    "command": [
+      "/system/bin/gpuservice"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "gpu_service"
+      ],
+      [
+        "group",
+        "graphics"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/gsid.rc",
+    "line": 1,
+    "name": "gsid",
+    "command": [
+      "/system/bin/gsid"
+    ],
+    "options": [
+      [
+        "interface",
+        "aidl",
+        "gsiservice"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "root",
+        "system",
+        "media_rw"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/heapprofd.rc",
+    "line": 14,
+    "name": "heapprofd",
+    "command": [
+      "/system/bin/heapprofd"
+    ],
+    "options": [
+      [
+        "class",
+        "late_start"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "socket",
+        "heapprofd",
+        "stream",
+        "0666",
+        "root",
+        "root"
+      ],
+      [
+        "user",
+        "nobody"
+      ],
+      [
+        "group",
+        "nobody",
+        "readproc"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/foreground/tasks"
+      ],
+      [
+        "onrestart",
+        "exec_background",
+        "-",
+        "nobody",
+        "shell",
+        "--",
+        "/system/bin/heapprofd",
+        "--cleanup-after-crash"
+      ],
+      [
+        "capabilities",
+        "KILL",
+        "DAC_READ_SEARCH"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hwservicemanager.rc",
+    "line": 1,
+    "name": "hwservicemanager",
+    "command": [
+      "/system/bin/hwservicemanager"
+    ],
+    "options": [
+      [
+        "user",
+        "system"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "group",
+        "system",
+        "readproc"
+      ],
+      [
+        "critical"
+      ],
+      [
+        "onrestart",
+        "setprop",
+        "hwservicemanager.ready",
+        "false"
+      ],
+      [
+        "onrestart",
+        "class_restart",
+        "main"
+      ],
+      [
+        "onrestart",
+        "class_restart",
+        "hal"
+      ],
+      [
+        "onrestart",
+        "class_restart",
+        "early_hal"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/system-background/tasks"
+      ],
+      [
+        "class",
+        "animation"
+      ],
+      [
+        "shutdown",
+        "critical"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/icd_over_five.rc",
+    "line": 2,
+    "name": "iof",
+    "command": [
+      "/system/bin/iof",
+      "--HOLDER"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "log"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/idmap2d.rc",
+    "line": 1,
+    "name": "idmap2d",
+    "command": [
+      "/system/bin/idmap2d"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/imsd.rc",
+    "line": 1,
+    "name": "imsd",
+    "command": [
+      "/system/bin/imsd"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "socket",
+        "imsd",
+        "stream",
+        "0660",
+        "system",
+        "system"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "radio",
+        "net_raw",
+        "inet",
+        "net_admin"
+      ],
+      [
+        "capabilities",
+        "NET_RAW",
+        "NET_ADMIN"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/incidentd.rc",
+    "line": 15,
+    "name": "incidentd",
+    "command": [
+      "/system/bin/incidentd"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "incidentd"
+      ],
+      [
+        "group",
+        "incidentd",
+        "log",
+        "readproc"
+      ],
+      [
+        "capabilities",
+        "KILL",
+        "SYS_PTRACE"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/init.rilchip.rc",
+    "line": 11,
+    "name": "SMD-daemon",
+    "command": [
+      "/system/bin/smdexe"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "system",
+        "radio",
+        "inet",
+        "net_raw"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/init.rilchip.rc",
+    "line": 17,
+    "name": "DIAG-daemon",
+    "command": [
+      "/system/bin/diagexe"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "system",
+        "radio",
+        "inet",
+        "net_raw",
+        "sdcard_rw",
+        "sdcard_r",
+        "media_rw",
+        "everybody"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/init.rilchip.rc",
+    "line": 23,
+    "name": "VC-daemon",
+    "command": [
+      "/system/bin/vcd"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "seclabel",
+        "u:r:vcd:s0"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/init.rilcommon.rc",
+    "line": 14,
+    "name": "at_distributor",
+    "command": [
+      "/system/bin/at_distributor"
+    ],
+    "options": [
+      [
+        "class",
+        "late_start"
+      ],
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "radio",
+        "misc",
+        "log",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/init.rilcommon.rc",
+    "line": 19,
+    "name": "DR-daemon",
+    "command": [
+      "/system/bin/ddexe"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "system",
+        "radio",
+        "inet",
+        "net_raw"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/init.rilcommon.rc",
+    "line": 24,
+    "name": "BCS-daemon",
+    "command": [
+      "/system/bin/connfwexe"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "system",
+        "shell",
+        "radio",
+        "inet",
+        "net_raw"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/init.rilcommon.rc",
+    "line": 30,
+    "name": "dhcpcd_eth0",
+    "command": [
+      "/system/bin/dhcpcd",
+      "-ABKL"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/init.rilcommon.rc",
+    "line": 36,
+    "name": "dhcpcd_usb0",
+    "command": [
+      "/system/bin/dhcpcd",
+      "-ABKL"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/init.rilcommon.rc",
+    "line": 46,
+    "name": "recover_radio",
+    "command": [
+      "/vendor/bin/sh",
+      "/system/etc/restart_radio_process.sh"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "radio"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/init.rilepdg.rc",
+    "line": 10,
+    "name": "eris",
+    "command": [
+      "/system/bin/eris"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "socket",
+        "eris",
+        "stream",
+        "660",
+        "system",
+        "system"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "inet"
+      ],
+      [
+        "capabilities",
+        "NET_ADMIN",
+        "NET_BIND_SERVICE",
+        "NET_RAW"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/installd.rc",
+    "line": 2,
+    "name": "installd",
+    "command": [
+      "/system/bin/installd"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/insthk_kinibi.rc",
+    "line": 10,
+    "name": "insthk",
+    "command": [
+      "/system/bin/insthk"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/iorapd.rc",
+    "line": 15,
+    "name": "iorapd",
+    "command": [
+      "/system/bin/iorapd"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "iorapd"
+      ],
+      [
+        "group",
+        "iorapd"
+      ],
+      [
+        "capabilities",
+        "DAC_READ_SEARCH"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/system-background/tasks"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/keystore.rc",
+    "line": 1,
+    "name": "keystore",
+    "command": [
+      "/system/bin/keystore",
+      "/data/misc/keystore"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "keystore"
+      ],
+      [
+        "group",
+        "keystore",
+        "drmrpc",
+        "readproc",
+        "log",
+        "5666",
+        "5678"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/foreground/tasks"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/lmkd.rc",
+    "line": 1,
+    "name": "lmkd",
+    "command": [
+      "/system/bin/lmkd"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "lmkd"
+      ],
+      [
+        "group",
+        "lmkd",
+        "system",
+        "readproc"
+      ],
+      [
+        "capabilities",
+        "DAC_OVERRIDE",
+        "KILL",
+        "IPC_LOCK",
+        "SYS_NICE",
+        "SYS_RESOURCE",
+        "BLOCK_SUSPEND"
+      ],
+      [
+        "critical"
+      ],
+      [
+        "socket",
+        "lmkd",
+        "seqpacket+passcred",
+        "0660",
+        "system",
+        "system"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/system-background/tasks"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/logd.rc",
+    "line": 1,
+    "name": "logd",
+    "command": [
+      "/system/bin/logd"
+    ],
+    "options": [
+      [
+        "socket",
+        "logd",
+        "stream",
+        "0666",
+        "logd",
+        "logd"
+      ],
+      [
+        "socket",
+        "logdr",
+        "seqpacket",
+        "0666",
+        "logd",
+        "logd"
+      ],
+      [
+        "socket",
+        "logdw",
+        "dgram+passcred",
+        "0222",
+        "logd",
+        "logd"
+      ],
+      [
+        "file",
+        "/proc/kmsg",
+        "r"
+      ],
+      [
+        "file",
+        "/dev/kmsg",
+        "w"
+      ],
+      [
+        "user",
+        "logd"
+      ],
+      [
+        "group",
+        "logd",
+        "system",
+        "package_info",
+        "readproc"
+      ],
+      [
+        "capabilities",
+        "SYSLOG",
+        "AUDIT_CONTROL"
+      ],
+      [
+        "priority",
+        "10"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/system-background/tasks"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/logd.rc",
+    "line": 13,
+    "name": "logd-reinit",
+    "command": [
+      "/system/bin/logd",
+      "--reinit"
+    ],
+    "options": [
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "user",
+        "logd"
+      ],
+      [
+        "group",
+        "logd"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/system-background/tasks"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/logd.rc",
+    "line": 21,
+    "name": "logd-auditctl",
+    "command": [
+      "/system/bin/auditctl",
+      "-r",
+      "5"
+    ],
+    "options": [
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "user",
+        "logd"
+      ],
+      [
+        "group",
+        "logd"
+      ],
+      [
+        "capabilities",
+        "AUDIT_CONTROL"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/lpdumpd.rc",
+    "line": 17,
+    "name": "lpdumpd",
+    "command": [
+      "/system/bin/lpdumpd"
+    ],
+    "options": [
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "file",
+        "/dev/block/by-name/${ro.boot.super_partition:-super}",
+        "r"
+      ],
+      [
+        "file",
+        "/dev/block/by-name/${ro.boot.super_partition:-NO_SUCH_DEVICE}${ro.boot.slot_suffix:-_NO_SUCH_SUFFIX}",
+        "r"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/mdnsd.rc",
+    "line": 1,
+    "name": "mdnsd",
+    "command": [
+      "/system/bin/mdnsd"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "mdnsr"
+      ],
+      [
+        "group",
+        "inet"
+      ],
+      [
+        "socket",
+        "mdnsd",
+        "stream",
+        "0660",
+        "mdnsr",
+        "inet"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/mediaextractor.rc",
+    "line": 1,
+    "name": "mediaextractor",
+    "command": [
+      "/system/bin/mediaextractor"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "mediaex"
+      ],
+      [
+        "group",
+        "drmrpc",
+        "mediadrm"
+      ],
+      [
+        "ioprio",
+        "rt",
+        "4"
+      ],
+      [
+        "task_profiles",
+        "SystemServicePerformance",
+        "SystemServiceCapacityHigh"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/mediametrics.rc",
+    "line": 1,
+    "name": "mediametrics",
+    "command": [
+      "/system/bin/mediametrics"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "media"
+      ],
+      [
+        "group",
+        "media"
+      ],
+      [
+        "ioprio",
+        "rt",
+        "4"
+      ],
+      [
+        "task_profiles",
+        "ProcessCapacityHigh",
+        "HighPerformance"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/mediaserver.rc",
+    "line": 4,
+    "name": "media",
+    "command": [
+      "/system/bin/mediaserver"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "media"
+      ],
+      [
+        "group",
+        "audio",
+        "camera",
+        "inet",
+        "net_bt",
+        "net_bt_admin",
+        "net_bw_acct",
+        "drmrpc",
+        "mediadrm"
+      ],
+      [
+        "ioprio",
+        "rt",
+        "4"
+      ],
+      [
+        "task_profiles",
+        "ProcessCapacityHigh",
+        "HighPerformance"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/mtpd.rc",
+    "line": 1,
+    "name": "mtpd",
+    "command": [
+      "/system/bin/mtpd"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "socket",
+        "mtpd",
+        "stream",
+        "600",
+        "system",
+        "system"
+      ],
+      [
+        "user",
+        "vpn"
+      ],
+      [
+        "group",
+        "vpn",
+        "inet"
+      ],
+      [
+        "capabilities",
+        "NET_ADMIN",
+        "NET_RAW"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/multiclientd.rc",
+    "line": 1,
+    "name": "multiclient-daemon",
+    "command": [
+      "/system/bin/multiclientd"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "user",
+        "radio"
+      ],
+      [
+        "group",
+        "radio",
+        "cache",
+        "inet",
+        "misc",
+        "log",
+        "readproc",
+        "sdcard_rw"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/multiclientd.rc",
+    "line": 7,
+    "name": "multiclient-daemon1",
+    "command": [
+      "/system/bin/multiclientd",
+      "-c",
+      "2"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "user",
+        "radio"
+      ],
+      [
+        "group",
+        "radio",
+        "cache",
+        "inet",
+        "misc",
+        "log",
+        "readproc",
+        "sdcard_rw"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/netd.rc",
+    "line": 1,
+    "name": "netd",
+    "command": [
+      "/system/bin/netd"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "capabilities",
+        "CHOWN",
+        "DAC_OVERRIDE",
+        "DAC_READ_SEARCH",
+        "FOWNER",
+        "IPC_LOCK",
+        "KILL",
+        "NET_ADMIN",
+        "NET_BIND_SERVICE",
+        "NET_RAW",
+        "SETUID",
+        "SETGID"
+      ],
+      [
+        "socket",
+        "dnsproxyd",
+        "stream",
+        "0660",
+        "root",
+        "inet"
+      ],
+      [
+        "socket",
+        "napproxyd",
+        "stream",
+        "0660",
+        "root",
+        "inet"
+      ],
+      [
+        "socket",
+        "mdns",
+        "stream",
+        "0660",
+        "root",
+        "system"
+      ],
+      [
+        "socket",
+        "fwmarkd",
+        "stream",
+        "0660",
+        "root",
+        "inet"
+      ],
+      [
+        "socket",
+        "qosd",
+        "stream",
+        "0660",
+        "root",
+        "radio"
+      ],
+      [
+        "socket",
+        "tcpopd",
+        "stream",
+        "0660",
+        "root",
+        "inet"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "zygote"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "zygote_secondary"
+      ],
+      [
+        "updatable"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/perfetto.rc",
+    "line": 15,
+    "name": "traced",
+    "command": [
+      "/system/bin/traced"
+    ],
+    "options": [
+      [
+        "class",
+        "late_start"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "socket",
+        "traced_consumer",
+        "stream",
+        "0666",
+        "root",
+        "root"
+      ],
+      [
+        "socket",
+        "traced_producer",
+        "stream",
+        "0666",
+        "root",
+        "root"
+      ],
+      [
+        "user",
+        "nobody"
+      ],
+      [
+        "group",
+        "nobody"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/system-background/tasks"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/perfetto.rc",
+    "line": 24,
+    "name": "traced_probes",
+    "command": [
+      "/system/bin/traced_probes"
+    ],
+    "options": [
+      [
+        "class",
+        "late_start"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "user",
+        "nobody"
+      ],
+      [
+        "group",
+        "nobody",
+        "readproc",
+        "log"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/system-background/tasks"
+      ],
+      [
+        "onrestart",
+        "exec_background",
+        "-",
+        "nobody",
+        "shell",
+        "--",
+        "/system/bin/traced_probes",
+        "--cleanup-after-crash"
+      ],
+      [
+        "file",
+        "/dev/kmsg",
+        "w"
+      ],
+      [
+        "capabilities",
+        "DAC_READ_SEARCH"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/perfsdkserver.rc",
+    "line": 1,
+    "name": "perfsdkserver",
+    "command": [
+      "/system/bin/perfsdkserver"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "readproc"
+      ],
+      [
+        "socket",
+        "perfsdkserver",
+        "seqpacket",
+        "0660",
+        "system",
+        "system"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/poweranim.rc",
+    "line": 1,
+    "name": "poweranim",
+    "command": [
+      "/system/bin/poweranimation"
+    ],
+    "options": [
+      [
+        "class",
+        "core",
+        "animation"
+      ],
+      [
+        "user",
+        "graphics"
+      ],
+      [
+        "group",
+        "graphics",
+        "audio"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "ioprio",
+        "rt",
+        "0"
+      ],
+      [
+        "task_profiles",
+        "MaxPerformance"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/powersnd.rc",
+    "line": 3,
+    "name": "powersnd",
+    "command": [
+      "/system/bin/samsungpowersoundplay"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "audioserver"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/racoon.rc",
+    "line": 1,
+    "name": "racoon",
+    "command": [
+      "/system/bin/racoon"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "socket",
+        "racoon",
+        "stream",
+        "600",
+        "system",
+        "system"
+      ],
+      [
+        "user",
+        "vpn"
+      ],
+      [
+        "group",
+        "vpn",
+        "inet"
+      ],
+      [
+        "capabilities",
+        "NET_ADMIN",
+        "NET_BIND_SERVICE",
+        "NET_RAW"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/rdxd.rc",
+    "line": 1,
+    "name": "rdxd",
+    "command": [
+      "/system/bin/rdxd"
+    ],
+    "options": [
+      [
+        "class",
+        "late_start"
+      ],
+      [
+        "capabilities",
+        "SYS_ADMIN"
+      ],
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/remotedisplay.rc",
+    "line": 1,
+    "name": "remotedisplay",
+    "command": [
+      "/system/bin/remotedisplay"
+    ],
+    "options": [
+      [
+        "disabled"
+      ],
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "oem_5386"
+      ],
+      [
+        "group",
+        "system",
+        "inet",
+        "media_rw",
+        "drmrpc",
+        "uhid",
+        "log",
+        "ext_data_rw"
+      ],
+      [
+        "ioprio",
+        "rt",
+        "4"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/foreground/tasks"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/resetreason.rc",
+    "line": 4,
+    "name": "resetreason",
+    "command": [
+      "/system/bin/resetreason"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "wakelock"
+      ],
+      [
+        "capabilities",
+        "BLOCK_SUSPEND"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/rss_hwm_reset.rc",
+    "line": 15,
+    "name": "rss_hwm_reset",
+    "command": [
+      "/system/bin/rss_hwm_reset"
+    ],
+    "options": [
+      [
+        "class",
+        "late_start"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "user",
+        "nobody"
+      ],
+      [
+        "group",
+        "nobody",
+        "readproc"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/system-background/tasks"
+      ],
+      [
+        "capabilities",
+        "DAC_OVERRIDE"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/servicemanager.rc",
+    "line": 1,
+    "name": "servicemanager",
+    "command": [
+      "/system/bin/servicemanager"
+    ],
+    "options": [
+      [
+        "class",
+        "core",
+        "animation"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system",
+        "readproc"
+      ],
+      [
+        "critical"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "apexd"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "audioserver"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "gatekeeperd"
+      ],
+      [
+        "onrestart",
+        "class_restart",
+        "main"
+      ],
+      [
+        "onrestart",
+        "class_restart",
+        "hal"
+      ],
+      [
+        "onrestart",
+        "class_restart",
+        "early_hal"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/system-background/tasks"
+      ],
+      [
+        "shutdown",
+        "critical"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/spqr_service.rc",
+    "line": 10,
+    "name": "spqr_service",
+    "command": [
+      "/system/bin/spqr_service"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "capabilities",
+        "SETGID",
+        "SETUID",
+        "FOWNER"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/storaged.rc",
+    "line": 1,
+    "name": "storaged",
+    "command": [
+      "/system/bin/storaged"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "capabilities",
+        "DAC_READ_SEARCH"
+      ],
+      [
+        "priority",
+        "10"
+      ],
+      [
+        "file",
+        "/d/mmc0/mmc0:0001/ext_csd",
+        "r"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/system-background/tasks"
+      ],
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "package_info"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/surfaceflinger.rc",
+    "line": 1,
+    "name": "surfaceflinger",
+    "command": [
+      "/system/bin/surfaceflinger"
+    ],
+    "options": [
+      [
+        "class",
+        "core",
+        "animation"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "graphics",
+        "drmrpc",
+        "readproc"
+      ],
+      [
+        "capabilities",
+        "SYS_NICE",
+        "SYS_RESOURCE"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "zygote"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "vndservicemanager"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "vendor.hwcomposer-2-1"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "vendor.hwcomposer-2-2"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "vendor.hwcomposer-2-3"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "vendor.hwcomposer-2-4"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "ExynosHWCServiceTW"
+      ],
+      [
+        "task_profiles",
+        "HighPerformance",
+        "GpisSfCpusetJoin"
+      ],
+      [
+        "socket",
+        "pdx/system/vr/display/client",
+        "stream",
+        "0666",
+        "system",
+        "graphics",
+        "u:object_r:pdx_display_client_endpoint_socket:s0"
+      ],
+      [
+        "socket",
+        "pdx/system/vr/display/manager",
+        "stream",
+        "0666",
+        "system",
+        "graphics",
+        "u:object_r:pdx_display_manager_endpoint_socket:s0"
+      ],
+      [
+        "socket",
+        "pdx/system/vr/display/vsync",
+        "stream",
+        "0666",
+        "system",
+        "graphics",
+        "u:object_r:pdx_display_vsync_endpoint_socket:s0"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/tombstoned.rc",
+    "line": 1,
+    "name": "tombstoned",
+    "command": [
+      "/system/bin/tombstoned"
+    ],
+    "options": [
+      [
+        "user",
+        "tombstoned"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "socket",
+        "tombstoned_crash",
+        "seqpacket",
+        "0666",
+        "system",
+        "system"
+      ],
+      [
+        "socket",
+        "tombstoned_intercept",
+        "seqpacket",
+        "0666",
+        "system",
+        "system"
+      ],
+      [
+        "socket",
+        "tombstoned_java_trace",
+        "seqpacket",
+        "0666",
+        "system",
+        "system"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/system-background/tasks"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/traced_perf.rc",
+    "line": 23,
+    "name": "traced_perf",
+    "command": [
+      "/system/bin/traced_perf"
+    ],
+    "options": [
+      [
+        "class",
+        "late_start"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "socket",
+        "traced_perf",
+        "stream",
+        "0666",
+        "root",
+        "root"
+      ],
+      [
+        "user",
+        "nobody"
+      ],
+      [
+        "group",
+        "nobody",
+        "readproc"
+      ],
+      [
+        "capabilities",
+        "KILL",
+        "DAC_READ_SEARCH"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/foreground/tasks"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/uncrypt.rc",
+    "line": 14,
+    "name": "uncrypt",
+    "command": [
+      "/system/bin/uncrypt"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "socket",
+        "uncrypt",
+        "stream",
+        "600",
+        "system",
+        "system"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/uncrypt.rc",
+    "line": 20,
+    "name": "setup-bcb",
+    "command": [
+      "/system/bin/uncrypt",
+      "--setup-bcb"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "socket",
+        "uncrypt",
+        "stream",
+        "600",
+        "system",
+        "system"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/uncrypt.rc",
+    "line": 26,
+    "name": "clear-bcb",
+    "command": [
+      "/system/bin/uncrypt",
+      "--clear-bcb"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "socket",
+        "uncrypt",
+        "stream",
+        "600",
+        "system",
+        "system"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/uncrypt.rc",
+    "line": 32,
+    "name": "flash_recovery_sec",
+    "command": [
+      "/system/bin/install-recovery.sh"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "root",
+        "system",
+        "cache"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/usbd.rc",
+    "line": 1,
+    "name": "usbd",
+    "command": [
+      "/system/bin/usbd"
+    ],
+    "options": [
+      [
+        "class",
+        "late_start"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "root",
+        "usb",
+        "system"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/vendor.samsung.frameworks.security.dsms@1.0-service.rc",
+    "line": 1,
+    "name": "dsms_service",
+    "command": [
+      "/system/bin/vendor.samsung.frameworks.security.dsms@1.0-service"
+    ],
+    "options": [
+      [
+        "interface",
+        "vendor.samsung.frameworks.security.dsms@1.0::ISehDsms",
+        "default"
+      ],
+      [
+        "class",
+        "hal"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "user",
+        "dsms"
+      ],
+      [
+        "group",
+        "dsms"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/vold.rc",
+    "line": 1,
+    "name": "vold",
+    "command": [
+      "/system/bin/vold",
+      "--blkid_context=u:r:blkid:s0",
+      "--blkid_untrusted_context=u:r:blkid_untrusted:s0",
+      "--fsck_context=u:r:fsck:s0",
+      "--fsck_untrusted_context=u:r:fsck_untrusted:s0"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "ioprio",
+        "be",
+        "2"
+      ],
+      [
+        "socket",
+        "frigate",
+        "stream",
+        "0660",
+        "system",
+        "system"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "zygote"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/foreground/tasks"
+      ],
+      [
+        "shutdown",
+        "critical"
+      ],
+      [
+        "group",
+        "root",
+        "reserved_disk"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/wait_for_keymaster.rc",
+    "line": 1,
+    "name": "wait_for_keymaster",
+    "command": [
+      "/system/bin/wait_for_keymaster"
+    ],
+    "options": [
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "root",
+        "system"
+      ],
+      [
+        "priority",
+        "-20"
+      ],
+      [
+        "ioprio",
+        "rt",
+        "0"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/wificond.rc",
+    "line": 1,
+    "name": "wificond",
+    "command": [
+      "/system/bin/wificond"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "wifi"
+      ],
+      [
+        "group",
+        "wifi",
+        "net_raw",
+        "net_admin"
+      ],
+      [
+        "capabilities",
+        "NET_RAW",
+        "NET_ADMIN"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.rc",
+    "line": 142,
+    "name": "boringssl_self_test32",
+    "command": [
+      "/system/bin/boringssl_self_test32"
+    ],
+    "options": [
+      [
+        "setenv",
+        "BORINGSSL_SELF_TEST_CREATE_FLAG",
+        "true"
+      ],
+      [
+        "reboot_on_failure",
+        "reboot,boringssl-self-check-failed"
+      ],
+      [
+        "stdio_to_kmsg"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.rc",
+    "line": 147,
+    "name": "boringssl_self_test64",
+    "command": [
+      "/system/bin/boringssl_self_test64"
+    ],
+    "options": [
+      [
+        "setenv",
+        "BORINGSSL_SELF_TEST_CREATE_FLAG",
+        "true"
+      ],
+      [
+        "reboot_on_failure",
+        "reboot,boringssl-self-check-failed"
+      ],
+      [
+        "stdio_to_kmsg"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.rc",
+    "line": 152,
+    "name": "boringssl_self_test_apex32",
+    "command": [
+      "/apex/com.android.conscrypt/bin/boringssl_self_test32"
+    ],
+    "options": [
+      [
+        "setenv",
+        "BORINGSSL_SELF_TEST_CREATE_FLAG",
+        "true"
+      ],
+      [
+        "reboot_on_failure",
+        "reboot,boringssl-self-check-failed"
+      ],
+      [
+        "stdio_to_kmsg"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.rc",
+    "line": 157,
+    "name": "boringssl_self_test_apex64",
+    "command": [
+      "/apex/com.android.conscrypt/bin/boringssl_self_test64"
+    ],
+    "options": [
+      [
+        "setenv",
+        "BORINGSSL_SELF_TEST_CREATE_FLAG",
+        "true"
+      ],
+      [
+        "reboot_on_failure",
+        "reboot,boringssl-self-check-failed"
+      ],
+      [
+        "stdio_to_kmsg"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.rc",
+    "line": 2415,
+    "name": "ueventd",
+    "command": [
+      "/system/bin/ueventd"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "critical"
+      ],
+      [
+        "seclabel",
+        "u:r:ueventd:s0"
+      ],
+      [
+        "shutdown",
+        "critical"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.rc",
+    "line": 2421,
+    "name": "console",
+    "command": [
+      "/system/bin/sh"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "console"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "user",
+        "shell"
+      ],
+      [
+        "group",
+        "shell",
+        "log",
+        "readproc"
+      ],
+      [
+        "seclabel",
+        "u:r:shell:s0"
+      ],
+      [
+        "setenv",
+        "HOSTNAME",
+        "console"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.rc",
+    "line": 2431,
+    "name": "storkd",
+    "command": [
+      "/vendor/bin/storkd"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.rc",
+    "line": 2438,
+    "name": "bsd",
+    "command": [
+      "/system/bin/bsd"
+    ],
+    "options": [
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.rc",
+    "line": 2455,
+    "name": "lpm",
+    "command": [
+      "/system/bin/lpm"
+    ],
+    "options": [
+      [
+        "class",
+        "sec-charger"
+      ],
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "system",
+        "radio",
+        "input"
+      ],
+      [
+        "critical"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.rc",
+    "line": 2461,
+    "name": "scs",
+    "command": [
+      "/system/bin/scs"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "root",
+        "system"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.rc",
+    "line": 2469,
+    "name": "charon",
+    "command": [
+      "/system/bin/charon"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "socket",
+        "charon",
+        "stream",
+        "600",
+        "system",
+        "system"
+      ],
+      [
+        "user",
+        "vpn"
+      ],
+      [
+        "group",
+        "vpn",
+        "inet",
+        "shell"
+      ],
+      [
+        "capabilities",
+        "NET_ADMIN",
+        "NET_BIND_SERVICE",
+        "NET_RAW"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.rc",
+    "line": 2514,
+    "name": "ss_conn_daemon2_service",
+    "command": [
+      "/system/bin/ss_conn_daemon2"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "socket",
+        "ss_conn_daemon2",
+        "stream",
+        "0660",
+        "system",
+        "system"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "inet",
+        "net_raw"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.rc",
+    "line": 2533,
+    "name": "iod",
+    "command": [
+      "/vendor/bin/iod"
+    ],
+    "options": [
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "shell"
+      ],
+      [
+        "class",
+        "main"
+      ],
+      [
+        "oneshot"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.rc",
+    "line": 2541,
+    "name": "kap_enable",
+    "command": [
+      "/system/bin/knox_changer",
+      "-e"
+    ],
+    "options": [
+      [
+        "seclabel",
+        "u:r:kapd:s0"
+      ],
+      [
+        "class",
+        "main"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.rc",
+    "line": 2547,
+    "name": "kap_disable",
+    "command": [
+      "/system/bin/knox_changer",
+      "-d"
+    ],
+    "options": [
+      [
+        "seclabel",
+        "u:r:kapd:s0"
+      ],
+      [
+        "class",
+        "main"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.rc",
+    "line": 2560,
+    "name": "ucs_enable",
+    "command": [
+      "/system/bin/knox_changer",
+      "-u"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "seclabel",
+        "u:r:kapd:s0"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.rc",
+    "line": 2566,
+    "name": "ucs_disable",
+    "command": [
+      "/system/bin/knox_changer",
+      "-v"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "seclabel",
+        "u:r:kapd:s0"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.rc",
+    "line": 2572,
+    "name": "ucs_reset",
+    "command": [
+      "/system/bin/knox_changer",
+      "-w"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "seclabel",
+        "u:r:kapd:s0"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "oneshot"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.rc",
+    "line": 2599,
+    "name": "edmaudit",
+    "command": [
+      "/system/bin/edmaudit"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "user",
+        "system"
+      ],
+      [
+        "group",
+        "system"
+      ],
+      [
+        "capabilities",
+        "SYSLOG"
+      ],
+      [
+        "disabled"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.usb.rc",
+    "line": 15,
+    "name": "adbd",
+    "command": [
+      "/system/bin/adbd",
+      "--root_seclabel=u:r:su:s0"
+    ],
+    "options": [
+      [
+        "class",
+        "core"
+      ],
+      [
+        "socket",
+        "adbd",
+        "seqpacket",
+        "660",
+        "system",
+        "system"
+      ],
+      [
+        "disabled"
+      ],
+      [
+        "updatable"
+      ],
+      [
+        "seclabel",
+        "u:r:adbd:s0"
+      ]
+    ]
+  },
+  {
+    "source": "/system/etc/init/hw/init.zygote32.rc",
+    "line": 1,
+    "name": "zygote",
+    "command": [
+      "/system/bin/app_process",
+      "-Xzygote",
+      "/system/bin",
+      "--zygote",
+      "--start-system-server"
+    ],
+    "options": [
+      [
+        "class",
+        "main"
+      ],
+      [
+        "priority",
+        "-20"
+      ],
+      [
+        "user",
+        "root"
+      ],
+      [
+        "group",
+        "root",
+        "readproc",
+        "reserved_disk"
+      ],
+      [
+        "socket",
+        "zygote",
+        "stream",
+        "660",
+        "root",
+        "system"
+      ],
+      [
+        "socket",
+        "usap_pool_primary",
+        "stream",
+        "660",
+        "root",
+        "system"
+      ],
+      [
+        "onrestart",
+        "exec_background",
+        "-",
+        "system",
+        "system",
+        "--",
+        "/system/bin/vdc",
+        "volume",
+        "abort_fuse"
+      ],
+      [
+        "onrestart",
+        "write",
+        "/sys/power/state",
+        "on"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "audioserver"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "cameraserver"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "media"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "netd"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "wificond"
+      ],
+      [
+        "onrestart",
+        "restart",
+        "perfmond"
+      ],
+      [
+        "writepid",
+        "/dev/cpuset/foreground/tasks",
+        "/dev/stune/foreground/tasks"
+      ],
+      [
+        "task_profiles",
+        "SystemServicePerformance",
+        "SystemServiceCapacityHigh"
+      ]
+    ]
+  }
+]

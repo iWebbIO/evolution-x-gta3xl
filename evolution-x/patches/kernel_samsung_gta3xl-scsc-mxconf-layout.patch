@@ -1,0 +1,85 @@
+--- a/drivers/misc/samsung/scsc/mxconf.h
++++ b/drivers/misc/samsung/scsc/mxconf.h
+@@ -45,10 +45,15 @@
+ 
+ /* Types */
+ 
++/*
++ * MXCONF v0.1 uses the natural 32-bit field alignment. Each stream
++ * includes two trailing padding bytes in the layout read by firmware.
++ */
++
+ /**
+  * Maxwell Circular Packet Buffer Configuration.
+  */
+-struct __packed mxcbufconf {
++struct mxcbufconf {
+ 	scsc_mifram_ref buffer_loc;      /**< Location of allocated buffer in DRAM */
+ 	uint32_t        num_packets;     /**< Total number of packets that can be stored in the buffer */
+ 	uint32_t        packet_size;     /**< Size of each individual packet within the buffer */
+@@ -61,7 +66,7 @@
+  *
+  * A circular buffer plus a pair of R/W signaling bits.
+  */
+-struct __packed mxstreamconf {
++struct mxstreamconf {
+ 	/** Circular Packet Buffer configuration */
+ 	struct mxcbufconf buf_conf;
+ 
+@@ -77,7 +82,7 @@
+  *
+  * A pair of simplex streams.
+  */
+-struct __packed mxtransconf {
++struct mxtransconf {
+ 	struct mxstreamconf to_ap_stream_conf;
+ 	struct mxstreamconf from_ap_stream_conf;
+ };
+@@ -85,7 +90,7 @@
+ /**
+  * Maxwell Infrastructure Configuration Version
+  */
+-struct __packed mxconfversion {
++struct mxconfversion {
+ 	uint16_t major;
+ 	uint16_t minor;
+ };
+@@ -95,7 +100,7 @@
+   *
+   * A circular buffer. Size must be a multiple of 2.
+   */
+-struct __packed mxlogconf
++struct mxlogconf
+ {
+ 	struct mxstreamconf stream_conf;
+ };
+@@ -103,7 +108,7 @@
+ /**
+  * Maxwell Infrastructure Configuration
+  */
+-struct __packed mxconf {
++struct mxconf {
+ 	/**
+ 	 * Config Magic Number
+ 	 *
+--- a/drivers/misc/samsung/scsc/mxman.c
++++ b/drivers/misc/samsung/scsc/mxman.c
+@@ -680,6 +680,18 @@
+ 	struct mxconf  *mxconf;
+ 	int            r;
+ 	struct scsc_mx *mx = mxman->mx;
++
++	/* The controller reads these fields directly from shared memory. */
++	BUILD_BUG_ON(sizeof(struct mxcbufconf) != 20);
++	BUILD_BUG_ON(sizeof(struct mxstreamconf) != 24);
++	BUILD_BUG_ON(sizeof(struct mxtransconf) != 48);
++	BUILD_BUG_ON(sizeof(struct mxconf) != 176);
++	BUILD_BUG_ON(offsetof(struct mxstreamconf, read_bit_idx) != 20);
++	BUILD_BUG_ON(offsetof(struct mxtransconf, from_ap_stream_conf) != 24);
++	BUILD_BUG_ON(offsetof(struct mxconf, mx_trans_conf) != 8);
++	BUILD_BUG_ON(offsetof(struct mxconf, mx_trans_conf_gdb_r4) != 56);
++	BUILD_BUG_ON(offsetof(struct mxconf, mx_trans_conf_gdb_m4) != 104);
++	BUILD_BUG_ON(offsetof(struct mxconf, mxlogconf) != 152);
+ 
+ 	/* Initialise mx management stack */
+ 	r = mxmgmt_transport_init(scsc_mx_get_mxmgmt_transport(mx), mx);

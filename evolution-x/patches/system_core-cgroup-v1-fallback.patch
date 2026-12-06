@@ -1,0 +1,80 @@
+diff --git a/libprocessgroup/processgroup.cpp b/libprocessgroup/processgroup.cpp
+index 267e62c..ee1456f 100644
+--- a/libprocessgroup/processgroup.cpp
++++ b/libprocessgroup/processgroup.cpp
+@@ -174,6 +174,28 @@ extern "C" bool android_set_process_profiles(uid_t uid, pid_t pid, size_t num_pr
+     return SetProcessProfiles(uid, pid, profiles_);
+ }
+ 
++// Kernels before 4.5 have no cgroup v2. On those, track process groups in the
++// v1 cpuacct hierarchy, as Android 11 did. *v2 reports which hierarchy is used.
++static bool GetProcessGroupRoot(std::string* path, bool* v2 = nullptr) {
++    auto controller = CgroupMap::GetInstance().FindController(CGROUPV2_CONTROLLER_NAME);
++    bool unified = true;
++    if (!controller.IsUsable()) {
++        auto legacy = CgroupMap::GetInstance().FindController("cpuacct");
++        if (legacy.IsUsable()) {
++            controller = legacy;
++            unified = false;
++        }
++    }
++    if (!controller.HasValue()) {
++        return false;
++    }
++    *path = controller.path();
++    if (v2) {
++        *v2 = unified;
++    }
++    return true;
++}
++
+ static std::string ConvertUidToPath(const char* cgroup, uid_t uid) {
+     return StringPrintf("%s/uid_%d", cgroup, uid);
+ }
+@@ -246,7 +268,7 @@ void removeAllProcessGroupsInternal(bool empty_only) {
+     std::vector<std::string> cgroups;
+     std::string path, memcg_apps_path;
+ 
+-    if (CgroupGetControllerPath(CGROUPV2_CONTROLLER_NAME, &path)) {
++    if (GetProcessGroupRoot(&path)) {
+         cgroups.push_back(path);
+     }
+     if (CgroupGetMemcgAppsPath(&memcg_apps_path) && memcg_apps_path != path) {
+@@ -418,7 +440,7 @@ static int DoKillProcessGroupOnce(const char* cgroup, uid_t uid, int initialPid,
+ static int KillProcessGroup(uid_t uid, int initialPid, int signal, int retries,
+                             int* max_processes) {
+     std::string hierarchy_root_path;
+-    CgroupGetControllerPath(CGROUPV2_CONTROLLER_NAME, &hierarchy_root_path);
++    GetProcessGroupRoot(&hierarchy_root_path);
+     const char* cgroup = hierarchy_root_path.c_str();
+ 
+     std::chrono::steady_clock::time_point start = std::chrono::steady_clock::now();
+@@ -558,8 +580,9 @@ int createProcessGroup(uid_t uid, int initialPid, bool memControl) {
+         }
+     }
+ 
+-    CgroupGetControllerPath(CGROUPV2_CONTROLLER_NAME, &cgroup);
+-    return createProcessGroupInternal(uid, initialPid, cgroup, true);
++    bool v2 = true;
++    GetProcessGroupRoot(&cgroup, &v2);
++    return createProcessGroupInternal(uid, initialPid, cgroup, v2);
+ }
+ 
+ static bool SetProcessGroupValue(int tid, const std::string& attr_name, int64_t value) {
+diff --git a/libprocessgroup/profiles/cgroups.json b/libprocessgroup/profiles/cgroups.json
+index 3e4393d..71e9884 100644
+--- a/libprocessgroup/profiles/cgroups.json
++++ b/libprocessgroup/profiles/cgroups.json
+@@ -7,6 +7,12 @@
+       "UID": "system",
+       "GID": "system"
+     },
++    {
++      "Controller": "cpuacct",
++      "Path": "/acct",
++      "Mode": "0555",
++      "Optional": true
++    },
+     {
+       "Controller": "cpu",
+       "Path": "/dev/cpuctl",

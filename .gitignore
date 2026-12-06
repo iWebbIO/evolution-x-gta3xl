@@ -1,0 +1,11 @@
+__pycache__/
+*.apk
+*.img
+*.raw
+*.tar
+*.tar.md5
+*.zip
+*.log
+*.pk8
+*.pem
+/android.hardware.radio

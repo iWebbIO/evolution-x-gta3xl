@@ -1,0 +1,23 @@
+--- a/security/selinux/selinuxfs.c
++++ b/security/selinux/selinuxfs.c
+@@ -139,6 +139,8 @@
+ }
+ 
+ #ifdef CONFIG_SECURITY_SELINUX_DEVELOP
++extern bool evo_diag_force_permissive;
++
+ static ssize_t sel_write_enforce(struct file *file, const char __user *buf,
+ 				 size_t count, loff_t *ppos)
+ 
+@@ -169,6 +171,11 @@
+ 	if (sscanf(page, "%d", &new_value) != 1)
+ 		goto out;
+ 
++	if (evo_diag_force_permissive && new_value) {
++		pr_emerg("SELinux: evo-diag keeps permissive mode\n");
++		new_value = 0;
++	}
++
+ // [ SEC_SELINUX_PORTING_COMMON
+ #ifdef CONFIG_ALWAYS_ENFORCE
+ 	// If build is user build and enforce option is set, selinux is always enforcing

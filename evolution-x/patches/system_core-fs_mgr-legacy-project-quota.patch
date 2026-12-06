@@ -1,0 +1,65 @@
+diff --git a/fs_mgr/fs_mgr.cpp b/fs_mgr/fs_mgr.cpp
+index f1ec0bb..50ca247 100644
+--- a/fs_mgr/fs_mgr.cpp
++++ b/fs_mgr/fs_mgr.cpp
+@@ -30,6 +30,7 @@
+ #include <sys/stat.h>
+ #include <sys/swap.h>
+ #include <sys/types.h>
++#include <sys/utsname.h>
+ #include <sys/wait.h>
+ #include <time.h>
+ #include <unistd.h>
+@@ -359,13 +360,22 @@ static bool run_command(const char* argv[], int argc) {
+     return ret == 0;
+ }
+ 
++bool fs_mgr_kernel_supports_project_quota() {
++    struct utsname uts;
++    unsigned int major, minor;
++    if (uname(&uts) != 0 || sscanf(uts.release, "%u.%u", &major, &minor) != 2) {
++        return true;
++    }
++    return major > 4 || (major == 4 && minor >= 5);
++}
++
+ // Enable/disable quota support on the filesystem if needed.
+ static void tune_quota(const std::string& blk_device, const FstabEntry& entry,
+                        const struct ext4_super_block* sb, int* fs_stat) {
+     bool has_quota = (sb->s_feature_ro_compat & cpu_to_le32(EXT4_FEATURE_RO_COMPAT_QUOTA)) != 0;
+     bool want_quota = entry.fs_mgr_flags.quota;
+-    // Enable projid support by default
+-    bool want_projid = true;
++    // Enable projid support by default, where the kernel supports it
++    bool want_projid = fs_mgr_kernel_supports_project_quota();
+     if (has_quota == want_quota) {
+         return;
+     }
+diff --git a/fs_mgr/fs_mgr_format.cpp b/fs_mgr/fs_mgr_format.cpp
+index 6f59ed3..93d0c96 100644
+--- a/fs_mgr/fs_mgr_format.cpp
++++ b/fs_mgr/fs_mgr_format.cpp
+@@ -156,7 +156,7 @@ int fs_mgr_do_format(const FstabEntry& entry) {
+     LERROR << __FUNCTION__ << ": Format " << entry.blk_device << " as '" << entry.fs_type << "'";
+ 
+     bool needs_casefold = false;
+-    bool needs_projid = true;
++    bool needs_projid = fs_mgr_kernel_supports_project_quota();
+ 
+     if (entry.mount_point == "/data") {
+         needs_casefold = android::base::GetBoolProperty("external_storage.casefold.enabled", false);
+diff --git a/fs_mgr/include/fs_mgr.h b/fs_mgr/include/fs_mgr.h
+index 29a5e60..e264038 100644
+--- a/fs_mgr/include/fs_mgr.h
++++ b/fs_mgr/include/fs_mgr.h
+@@ -106,6 +106,10 @@ bool fs_mgr_verity_is_check_at_most_once(const android::fs_mgr::FstabEntry& entr
+ 
+ int fs_mgr_do_format(const android::fs_mgr::FstabEntry& entry);
+ 
++// ext4 project quota needs Linux 4.5 or later; older kernels refuse a
++// read-write mount of a filesystem that has the feature.
++bool fs_mgr_kernel_supports_project_quota();
++
+ #define FS_MGR_SETUP_VERITY_SKIPPED  (-3)
+ #define FS_MGR_SETUP_VERITY_DISABLED (-2)
+ #define FS_MGR_SETUP_VERITY_FAIL (-1)
